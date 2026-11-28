@@ -157,15 +157,19 @@ def main():
             home = code(ht["abbreviation"])
             away = code(at["abbreviation"])
             game_id = str(event["id"])
-            bookmaker = odds_pair(comp)
+            # ESPN scoreboard may omit odds; summary usually exposes pickcenter.
+            try:
+                summary = get_json(SUMMARY + "?event=" + urllib.parse.quote(game_id))
+            except (OSError, ValueError, KeyError):
+                rejection["missing_espn_summary"] += 1
+                continue
+            bookmaker = (odds_pair(comp) or
+                         odds_pair({"odds": summary.get("pickcenter") or []}) or
+                         odds_pair({"odds": (summary.get("header") or {}).get("odds") or []}))
             if bookmaker is None:
                 rejection["missing_bookmaker_moneylines"] += 1
                 continue
-            try:
-                summary = get_json(SUMMARY + "?event=" + urllib.parse.quote(game_id))
-                fpi = projected(summary)
-            except (OSError, ValueError, KeyError):
-                fpi = None
+            fpi = projected(summary)
             if fpi is None:
                 rejection["missing_espn_projection"] += 1
                 continue
