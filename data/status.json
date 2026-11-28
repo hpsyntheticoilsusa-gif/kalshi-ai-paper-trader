@@ -20,14 +20,14 @@
     }
   },
   "saved_filtered_markets": 7152,
-  "paper_trades": 0,
-  "note": "EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.",
+  "paper_trades": 1,
+  "note": "1 exploratory, unvalidated hypothetical baseline ticket recorded 2026-11-28T18:59:23.823Z. Separate from zero strategy-qualified forecasts. 3 YES at observed 69c, assumed 3c fee each, no guaranteed fill; no real-money trades. Automated eligibility remains guarded.",
   "settled_trades": 0,
   "wins": 0,
   "losses": 0,
   "estimated_paper_net_pnl_cents": 0,
-  "available_cash_cents": 100000,
-  "open_risk_cents": 0,
+  "available_cash_cents": 99784,
+  "open_risk_cents": 216,
   "realized_bankroll_cents": 100000,
   "settled_brier": null,
   "forecast_inputs": 0,
@@ -45,5 +45,6 @@
   "weather_brier_score": 0.1629,
   "market_reference_brier_score": 0.0964,
   "weather_outcome_errors": 0,
-  "weather_validation": "Exploratory only: station/window/rounding and calibration not verified; correlated contracts are NOT independent observations"
+  "weather_validation": "Exploratory only: station/window/rounding and calibration not verified; correlated contracts are NOT independent observations",
+  "exploratory_baseline_paper_trades": 1
 }
