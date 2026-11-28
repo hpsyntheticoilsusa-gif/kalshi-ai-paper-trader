@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-11-28T18:46:44.553847+00:00",
-  "source_available": false,
+  "generated_utc": "2026-11-28T18:48:50.614201+00:00",
+  "source_available": true,
   "source": "ESPN public NFL scoreboard and game summary; Kalshi public market API",
+  "scoreboard_days_succeeded": 4,
   "status": "EXPERIMENTAL_NOT_CALIBRATED",
   "confirmed_paper_entries": 0,
   "qualifying_forecasts": 0,
@@ -10,7 +11,7 @@
   "minimum_illustrative_edge_cents": 8.0,
   "fee_assumption_cents": 3.0,
   "rejected_reasons": {
-    "scoreboard_unavailable": 1
+    "missing_bookmaker_moneylines": 11
   },
   "signals": [],
   "audited": []
