@@ -116,15 +116,26 @@ def main():
     audited = []
     selected = []
     starts = now.astimezone(ZoneInfo("America/New_York")).date()
-    ends = starts + dt.timedelta(days=3)
-    url = SCOREBOARD + "?dates=" + starts.strftime("%Y%m%d") + "-" + ends.strftime("%Y%m%d") + "&limit=100"
-    try:
-        events = get_json(url).get("events", [])
-        source_available = True
-    except (OSError, ValueError, KeyError) as exc:
-        print("ESPN scoreboard unavailable", type(exc).__name__)
-        events = []
-        source_available = False
+    # ESPN NFL Site v2 returns HTTP 400 for date ranges; fetch single days
+    # individually and de-duplicate by stable ESPN event ID.
+    by_id = {}
+    successful_days = 0
+    for day_offset in range(4):
+        date = starts + dt.timedelta(days=day_offset)
+        url = SCOREBOARD + "?dates=" + date.strftime("%Y%m%d") + "&limit=100"
+        try:
+            daily = get_json(url).get("events", [])
+            successful_days += 1
+            for event in daily:
+                event_id = str(event.get("id") or "")
+                if event_id:
+                    by_id[event_id] = event
+        except (OSError, ValueError, KeyError) as exc:
+            print("ESPN single-day scoreboard unavailable:", date.isoformat(), type(exc).__name__)
+            rejection["scoreboard_day_unavailable"] += 1
+    events = list(by_id.values())
+    source_available = successful_days > 0
+    if not source_available:
         rejection["scoreboard_unavailable"] += 1
 
     for event in events:
@@ -224,6 +235,7 @@ def main():
         writer.writerows(rows)
     report = {"generated_utc": now.isoformat(), "source_available": source_available,
               "source": "ESPN public NFL scoreboard and game summary; Kalshi public market API",
+              "scoreboard_days_succeeded": successful_days,
               "status": "EXPERIMENTAL_NOT_CALIBRATED",
               "confirmed_paper_entries": 0,
               "qualifying_forecasts": len(rows),
