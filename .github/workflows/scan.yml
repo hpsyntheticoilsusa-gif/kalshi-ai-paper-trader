@@ -1,6 +1,12 @@
 name: Scan Kalshi paper markets
 on:
   workflow_dispatch:
+  # Evaluate a new documented forecast as soon as it is committed.
+  # The scanner's generated snapshots do not match this path, preventing loops.
+  push:
+    branches: [main]
+    paths:
+      - 'data/forecasts.csv'
   schedule:
     - cron: '17 * * * *'
 permissions:
