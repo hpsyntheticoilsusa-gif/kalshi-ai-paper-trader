@@ -11,7 +11,7 @@ This repository runs an hourly **read-only market scanner** and publishes a mobi
 - Record paper entries for forecasts with a conservative estimated margin; check settlement on later runs.
 
 ## What is NOT automated
-- AI has **not** independently forecast event probabilities.
+- No validated or independently calibrated profitable forecast model exists yet. The experimental NFL path uses ESPN FPI plus a separately quoted sportsbook line; these can still be wrong or stale.
 - A paper entry is **not proof of an executable fill**. Order book depth, latency and exact fee schedule must be verified before a serious performance study.
 - The fee assumption in the journal is **3 cents per contract total** for illustration, not a quoted Kalshi fee.
 
@@ -61,3 +61,10 @@ Paper tickets are stored **only in that device/browser's localStorage**, not in 
 The GitHub Pages dashboard now provides a manifest, 192/512px neon-green chart PNG icons, `display: standalone`, and a network-first service worker. After the **next successful GitHub Actions run** generates and publishes the PNG files, open the Pages URL in **Chrome** on Android, use Chrome's ⋮ menu and select **Install app** (or **Add to Home screen** where offered). Launch from the new installed icon. The old Shortcut Maker icon still launches DuckDuckGo and should be removed only after testing the Chrome-installed app.
 
 Offline is limited to previously loaded app pages. Market data remains network-dependent, so do not rely on cached prices. Paper ticket data is browser-local: orders saved previously through DuckDuckGo or Shortcut Maker **will not automatically transfer** into Chrome's installed app. Export CSV from the old browser if needed. This is still read-only research and locally simulated orders.
+
+
+## Experimental NFL paper research (November 28, 2026)
+
+The scheduled scanner now runs `nfl_experimental_forecasts.py` before `paper_engine.py`. This research-only generator restricts itself to exact NFL game-winner tickers, upcoming unstarted games, ESPN public matchup projections, an ESPN-listed bookmaker's two-sided moneyline (vig normalized), and the public Kalshi market's current YES ask and displayed ask size. An experimental candidate requires ESPN model and bookmaker probabilities within 7.5 percentage points and an illustrative after-3-cent edge of at least 8 percentage points. The lower of the two independent probabilities is recorded; a game produces at most one candidate. Missing data or mismatches result in no entry, never guessed values.
+
+Any qualifying virtual position is marked `EXPERIMENTAL` in the GitHub paper journal. There is no calibrated forecast edge, exchange order, real-money risk, proven liquidity, or guaranteed fill. Exact market-level fee exceptions, model updates after injury announcements, sportsbook timestamp reliability, and settlement-source matching still require further verification. The existing max $5 per-position and max $100 open-risk limits apply. See `docs/nfl_experimental_forecasts.json` for candidate rejections. New manual entries in `data/forecasts.csv` also trigger a scan; no private credentials are needed.
