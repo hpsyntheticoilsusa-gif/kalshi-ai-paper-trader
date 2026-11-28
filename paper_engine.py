@@ -38,7 +38,10 @@ def quantity_for(price,depth,cash,risk):
     return max(0,min(math.floor(depth),math.floor(min(MAX_POSITION_CENTS,cash,MAX_OPEN_CENTS-risk)/(price+3))))
 def run():
     fpath=DATA/"forecasts.csv"; jpath=DATA/"paper_trades.csv"
-    forecasts=rows(fpath) if fpath.exists() else []
+    manual_forecasts=rows(fpath) if fpath.exists() else []
+    experimental_path=DATA/"nfl_experimental_forecasts.csv"
+    experimental_forecasts=rows(experimental_path) if experimental_path.exists() else []
+    forecasts=manual_forecasts+experimental_forecasts
     journal=rows(jpath) if jpath.exists() else []
     existing={x["ticker"]+"|"+x["side"]+"|"+x["forecast_utc"] if "forecast_utc" in x else x["ticker"]+"|"+x["side"]+"|"+x["entry_utc"] for x in journal}
     # No fabricated probabilities: only independently authored, timestamped forecasts.
@@ -91,7 +94,12 @@ def run():
     settled=[x for x in journal if x["status"]=="SETTLED"]
     statuspath=DATA/"status.json"
     state=json.loads(statuspath.read_text()) if statuspath.exists() else {}
-    state.update(metrics(journal),forecast_inputs=len(forecasts),note="Experimental forecast-led paper simulations. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified.")
+    state.update(metrics(journal),forecast_inputs=len(forecasts),
+                 manual_forecast_inputs=len(manual_forecasts),
+                 experimental_forecast_inputs=len(experimental_forecasts),
+                 experimental_paper_trades=sum(str(z.get("source","")).startswith("EXPERIMENTAL") for z in journal),
+                 validated_paper_trades=0,
+                 note="EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.")
     statuspath.write_text(json.dumps(state,indent=2),encoding="utf-8")
     print("Paper journal:",len(journal),"entries,",len(settled),"settled")
 if __name__=="__main__":run()
