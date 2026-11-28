@@ -101,5 +101,26 @@ def run():
                  validated_paper_trades=0,
                  note="EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.")
     statuspath.write_text(json.dumps(state,indent=2),encoding="utf-8")
+    # The mobile dashboard must reflect the actual paper journal, not a static zero.
+    dashboard=ROOT/"docs"/"index.html"
+    if dashboard.exists():
+        page=dashboard.read_text(encoding="utf-8")
+        page=page.replace("No eligible paper trade forecasts have been entered yet.",
+                          "Only independently sourced and gated hypothetical tickets appear in the GitHub paper journal.")
+        page=page.replace("Research-only weather ensemble model active; no validated trade signals or paper fills.",
+                          "Unvalidated experimental paper simulations only; no demonstrated trading edge or real fills.")
+        section=("<section id='paper-journal-status' style='background:#1c2c42;border-radius:14px;"
+                 "padding:18px;margin:18px 0'><h2>Paper journal (hypothetical only)</h2><p>"
+                 "<strong>"+str(len(journal))+"</strong> simulated entries · "
+                 "<strong>"+str(sum(z.get('status')=='OPEN' for z in journal))+"</strong> open · "
+                 "<strong>"+str(len(settled))+"</strong> settled</p><p>"
+                 "Experimental positions are not validated trades or guaranteed fills. "
+                 "No real orders are transmitted.</p><p>"
+                 "<a href='https://github.com/hpsyntheticoilsusa-gif/kalshi-ai-paper-trader/blob/main/data/paper_trades.csv'>"
+                 "View timestamped GitHub paper journal</a> · "
+                 "<a href='./nfl_experimental_forecasts.json'>View NFL forecast decisions and rejects</a>"
+                 "</p></section>")
+        page=page.replace("</body></html>",section+"</body></html>")
+        dashboard.write_text(page,encoding="utf-8")
     print("Paper journal:",len(journal),"entries,",len(settled),"settled")
 if __name__=="__main__":run()
