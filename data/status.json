@@ -1,7 +1,7 @@
 {
-  "last_scan_utc": "2026-11-28T18:56:51.390314+00:00",
+  "last_scan_utc": "2026-11-29T00:37:34.602870+00:00",
   "fetched": 120000,
-  "passing_filters": 7152,
+  "passing_filters": 6431,
   "pages_fetched": 120,
   "discovery_cap_markets": 120000,
   "more_pages_possible": true,
@@ -19,15 +19,15 @@
       "stop": "page_cap"
     }
   },
-  "saved_filtered_markets": 7152,
+  "saved_filtered_markets": 6431,
   "paper_trades": 1,
-  "note": "1 exploratory, unvalidated hypothetical baseline ticket recorded 2026-11-28T18:59:23.823Z. Separate from zero strategy-qualified forecasts. 3 YES at observed 69c, assumed 3c fee each, no guaranteed fill; no real-money trades. Automated eligibility remains guarded.",
+  "note": "EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.",
   "settled_trades": 0,
   "wins": 0,
   "losses": 0,
   "estimated_paper_net_pnl_cents": 0,
-  "available_cash_cents": 99784,
-  "open_risk_cents": 216,
+  "available_cash_cents": 99784.0,
+  "open_risk_cents": 216.0,
   "realized_bankroll_cents": 100000,
   "settled_brier": null,
   "forecast_inputs": 0,
@@ -35,7 +35,7 @@
   "experimental_forecast_inputs": 0,
   "experimental_paper_trades": 0,
   "validated_paper_trades": 0,
-  "weather_research_observations": 2112,
+  "weather_research_observations": 2052,
   "new_weather_observations": 12,
   "verified_weather_signals": 0,
   "weather_paper_trades": 0,
@@ -45,6 +45,5 @@
   "weather_brier_score": 0.1629,
   "market_reference_brier_score": 0.0964,
   "weather_outcome_errors": 0,
-  "weather_validation": "Exploratory only: station/window/rounding and calibration not verified; correlated contracts are NOT independent observations",
-  "exploratory_baseline_paper_trades": 1
+  "weather_validation": "Exploratory only: station/window/rounding and calibration not verified; correlated contracts are NOT independent observations"
 }
