@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T17:52:09.566197+00:00",
+  "generated_utc": "2026-11-30T00:15:14.145324+00:00",
   "source_available": true,
   "source": "ESPN public NFL scoreboard and game summary; Kalshi public market API",
   "scoreboard_days_succeeded": 4,
@@ -11,93 +11,20 @@
   "minimum_illustrative_edge_cents": 8.0,
   "fee_assumption_cents": 3.0,
   "rejected_reasons": {
-    "outside_pregame_window": 6,
-    "model_book_disagree": 4,
-    "insufficient_edge": 6
+    "not_scheduled": 9,
+    "insufficient_edge": 4
   },
   "signals": [],
   "audited": [
-    {
-      "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
-      "game": "New England Patriots at Los Angeles Chargers",
-      "side": "home",
-      "ESPN_FPI": 0.565,
-      "bookmaker_no_vig": 0.3845,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 38.0,
-      "top_ask_depth": 3009955.37,
-      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "model_book_disagree"
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NELAC-NE",
-      "game": "New England Patriots at Los Angeles Chargers",
-      "side": "away",
-      "ESPN_FPI": 0.432,
-      "bookmaker_no_vig": 0.6155,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 63.0,
-      "top_ask_depth": 2318945.51,
-      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "model_book_disagree"
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29WASARI-ARI",
-      "game": "Washington Commanders at Arizona Cardinals",
-      "side": "home",
-      "ESPN_FPI": 0.359,
-      "bookmaker_no_vig": 0.2715,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 27.0,
-      "top_ask_depth": 47412.18,
-      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "model_book_disagree"
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29WASARI-WAS",
-      "game": "Washington Commanders at Arizona Cardinals",
-      "side": "away",
-      "ESPN_FPI": 0.638,
-      "bookmaker_no_vig": 0.7285,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 74.0,
-      "top_ask_depth": 2877542.64,
-      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "model_book_disagree"
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
-      "game": "Seattle Seahawks at San Francisco 49ers",
-      "side": "home",
-      "ESPN_FPI": 0.453,
-      "bookmaker_no_vig": 0.477,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 48.0,
-      "top_ask_depth": 895449.9,
-      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "insufficient_edge"
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SEA",
-      "game": "Seattle Seahawks at San Francisco 49ers",
-      "side": "away",
-      "ESPN_FPI": 0.543,
-      "bookmaker_no_vig": 0.523,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 53.0,
-      "top_ask_depth": 2385801.62,
-      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "insufficient_edge"
-    },
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
       "game": "Las Vegas Raiders at Cleveland Browns",
       "side": "home",
       "ESPN_FPI": 0.669,
-      "bookmaker_no_vig": 0.6889,
+      "bookmaker_no_vig": 0.6978,
       "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 70.0,
-      "top_ask_depth": 1681615.38,
+      "kalshi_yes_ask_cents": 71.0,
+      "top_ask_depth": 68829.75,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -106,10 +33,10 @@
       "game": "Las Vegas Raiders at Cleveland Browns",
       "side": "away",
       "ESPN_FPI": 0.328,
-      "bookmaker_no_vig": 0.3111,
+      "bookmaker_no_vig": 0.3022,
       "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 31.0,
-      "top_ask_depth": 3564813.38,
+      "kalshi_yes_ask_cents": 30.0,
+      "top_ask_depth": 5160832.11,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -121,7 +48,7 @@
       "bookmaker_no_vig": 0.6047,
       "bookmaker_provider": "Draft Kings",
       "kalshi_yes_ask_cents": 61.0,
-      "top_ask_depth": 528311.96,
+      "top_ask_depth": 564987.25,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -133,7 +60,7 @@
       "bookmaker_no_vig": 0.3953,
       "bookmaker_provider": "Draft Kings",
       "kalshi_yes_ask_cents": 40.0,
-      "top_ask_depth": 1005228.34,
+      "top_ask_depth": 1979475.23,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     }
