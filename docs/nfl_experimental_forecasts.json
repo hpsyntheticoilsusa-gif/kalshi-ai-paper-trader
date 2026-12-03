@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T10:53:08.154986+00:00",
+  "generated_utc": "2026-12-03T13:24:33.979185+00:00",
   "source_available": true,
   "source": "ESPN public NFL scoreboard and game summary; Kalshi public market API",
   "scoreboard_days_succeeded": 4,
@@ -11,7 +11,8 @@
   "minimum_illustrative_edge_cents": 8.0,
   "fee_assumption_cents": 3.0,
   "rejected_reasons": {
-    "model_book_disagree": 2
+    "insufficient_edge": 2,
+    "outside_pregame_window": 12
   },
   "signals": [],
   "audited": [
@@ -20,24 +21,24 @@
       "game": "Kansas City Chiefs at Los Angeles Rams",
       "side": "home",
       "ESPN_FPI": 0.537,
-      "bookmaker_no_vig": 0.4573,
+      "bookmaker_no_vig": 0.4814,
       "bookmaker_provider": "DraftKings",
-      "kalshi_yes_ask_cents": 45.0,
-      "top_ask_depth": 211498.48,
+      "kalshi_yes_ask_cents": 48.0,
+      "top_ask_depth": 1826432.08,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "model_book_disagree"
+      "decision": "insufficient_edge"
     },
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
       "game": "Kansas City Chiefs at Los Angeles Rams",
       "side": "away",
       "ESPN_FPI": 0.459,
-      "bookmaker_no_vig": 0.5427,
+      "bookmaker_no_vig": 0.5186,
       "bookmaker_provider": "DraftKings",
-      "kalshi_yes_ask_cents": 56.0,
-      "top_ask_depth": 1804221.9,
+      "kalshi_yes_ask_cents": 53.0,
+      "top_ask_depth": 2331210.58,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
-      "decision": "model_book_disagree"
+      "decision": "insufficient_edge"
     }
   ]
 }
