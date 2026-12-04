@@ -10,6 +10,9 @@ on:
       - '.github/workflows/scan.yml'
       - 'nfl_experimental_forecasts.py'
       - 'test_nfl_experimental_forecasts.py'
+      - 'nba_experimental_forecasts.py'
+      - 'test_nba_experimental_forecasts.py'
+      - 'paper_engine.py'
   schedule:
     - cron: '17 * * * *'
 permissions:
@@ -34,6 +37,7 @@ jobs:
         run: |
           python -m unittest -v test_nfl_research.py
           python -m unittest -v test_nfl_experimental_forecasts.py
+          python -m unittest -v test_nba_experimental_forecasts.py
       - name: Scan public markets
         run: |
           python scanner.py
@@ -47,6 +51,7 @@ jobs:
           python nba_market_validation.py
           python nba_scoring_audit.py
           python nba_forward.py
+          python nba_experimental_forecasts.py
           python paper_engine.py
       - name: Independent weather ensemble research
         run: |
@@ -65,7 +70,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/nfl_experimental_forecasts.csv docs/nfl_experimental_forecasts.json data/nba_forward_predictions.csv data/nba_quote_history.csv data/nba_games_history.json data/latest_markets.csv data/status.json data/paper_trades.csv data/weather_research.csv data/weather_candidates.csv data/weather_history.csv data/weather_outcomes.csv docs/settlements.json docs/forecast_accuracy.json docs/market_categories.json docs/research_directions.json docs/market-decisions.html docs/research_priority.json docs/forecast_input_audit.json docs/nba_research.json docs/nba_history.json docs/nba_market_validation.json docs/nba_scoring_audit.json docs/nba_forward_audit.json docs/nfl_research.json docs/index.html docs/icon-192.png docs/icon-512.png
+          git add data/nfl_experimental_forecasts.csv docs/nfl_experimental_forecasts.json data/nba_experimental_forecasts.csv docs/nba_experimental_forecasts.json data/nba_forward_predictions.csv data/nba_quote_history.csv data/nba_games_history.json data/latest_markets.csv data/status.json data/paper_trades.csv data/weather_research.csv data/weather_candidates.csv data/weather_history.csv data/weather_outcomes.csv docs/settlements.json docs/forecast_accuracy.json docs/market_categories.json docs/research_directions.json docs/market-decisions.html docs/research_priority.json docs/forecast_input_audit.json docs/nba_research.json docs/nba_history.json docs/nba_market_validation.json docs/nba_scoring_audit.json docs/nba_forward_audit.json docs/nfl_research.json docs/index.html docs/icon-192.png docs/icon-512.png
           if ! git diff --cached --quiet; then
             git commit -m "Update paper market watchlist"
             for attempt in 1 2 3; do
