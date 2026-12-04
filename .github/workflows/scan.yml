@@ -78,9 +78,10 @@ jobs:
             git commit -m "Update paper market watchlist"
             for attempt in 1 2 3; do
               git fetch origin main
-              if git rebase origin/main && git push origin HEAD:main; then
+              if git rebase -X theirs origin/main && git push origin HEAD:main; then
                 break
               fi
+              git rebase --abort 2>/dev/null || true
               if [ "$attempt" -eq 3 ]; then
                 echo "Failed to publish snapshot after 3 attempts"
                 exit 1
