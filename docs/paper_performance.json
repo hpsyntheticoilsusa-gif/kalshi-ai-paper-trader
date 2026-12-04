@@ -1,0 +1,47 @@
+{
+  "generated_utc": "2026-12-04T16:29:35.372236+00:00",
+  "starting_bankroll_dollars": 1000,
+  "ending_realized_bankroll_dollars": 1000.84,
+  "groups": {
+    "validated": {
+      "entries": 0,
+      "open": 0,
+      "settled": 0,
+      "wins": 0,
+      "losses": 0,
+      "estimated_fees_dollars": 0.0,
+      "realized_net_pnl_dollars": 0,
+      "realized_sequence_max_drawdown_dollars": 0,
+      "settled_brier": null
+    },
+    "experimental": {
+      "entries": 0,
+      "open": 0,
+      "settled": 0,
+      "wins": 0,
+      "losses": 0,
+      "estimated_fees_dollars": 0.0,
+      "realized_net_pnl_dollars": 0,
+      "realized_sequence_max_drawdown_dollars": 0,
+      "settled_brier": null
+    },
+    "exploratory_baseline": {
+      "entries": 1,
+      "open": 0,
+      "settled": 1,
+      "wins": 1,
+      "losses": 0,
+      "estimated_fees_dollars": 0.09,
+      "realized_net_pnl_dollars": 0.84,
+      "realized_sequence_max_drawdown_dollars": 0,
+      "settled_brier": 0.09425
+    }
+  },
+  "caveats": [
+    "Paper fills are hypothetical, not exchange executions",
+    "Fees are estimates and may differ by market or size",
+    "Drawdown is measured only along settled trades ordered by their recorded close time, not intraday account equity",
+    "Baseline simulations without documented edge are not evidence-backed strategies",
+    "A single settlement cannot validate profitability"
+  ]
+}
