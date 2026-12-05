@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T17:59:05.479471+00:00",
+  "generated_utc": "2026-12-05T00:59:09.103333+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 15,
@@ -7,46 +7,23 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "insufficient_edge": 8,
+    "not_scheduled": 1,
+    "insufficient_edge": 10,
     "missing_independent_projection_or_book": 7,
-    "outside_pregame_window": 4
+    "outside_pregame_window": 2
   },
   "signals": [],
   "audited": [
-    {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
-      "espn_game_id": "401909450",
-      "game": "Philadelphia 76ers at Atlanta Hawks",
-      "side": "home",
-      "ESPN_FPI": 0.504,
-      "bookmaker_no_vig": 0.489,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 49.0,
-      "observed_ask_size": 512748.47,
-      "decision": "insufficient_edge"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
-      "espn_game_id": "401909450",
-      "game": "Philadelphia 76ers at Atlanta Hawks",
-      "side": "away",
-      "ESPN_FPI": 0.496,
-      "bookmaker_no_vig": 0.511,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 52.0,
-      "observed_ask_size": 605297.5,
-      "decision": "insufficient_edge"
-    },
     {
       "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
       "espn_game_id": "401909451",
       "game": "San Antonio Spurs at Dallas Mavericks",
       "side": "home",
-      "ESPN_FPI": 0.241,
+      "ESPN_FPI": 0.237,
       "bookmaker_no_vig": 0.2646,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 26.0,
-      "observed_ask_size": 19308.56,
+      "observed_ask_size": 621189.31,
       "decision": "insufficient_edge"
     },
     {
@@ -54,11 +31,11 @@
       "espn_game_id": "401909451",
       "game": "San Antonio Spurs at Dallas Mavericks",
       "side": "away",
-      "ESPN_FPI": 0.759,
+      "ESPN_FPI": 0.763,
       "bookmaker_no_vig": 0.7354,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 75.0,
-      "observed_ask_size": 628375.07,
+      "observed_ask_size": 761353.35,
       "decision": "insufficient_edge"
     },
     {
@@ -66,11 +43,11 @@
       "espn_game_id": "401909452",
       "game": "Boston Celtics at Detroit Pistons",
       "side": "home",
-      "ESPN_FPI": 0.427,
-      "bookmaker_no_vig": 0.4279,
+      "ESPN_FPI": 0.42,
+      "bookmaker_no_vig": 0.3766,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 43.0,
-      "observed_ask_size": 191.0,
+      "yes_ask_cents": 39.0,
+      "observed_ask_size": 9978.58,
       "decision": "insufficient_edge"
     },
     {
@@ -78,11 +55,11 @@
       "espn_game_id": "401909452",
       "game": "Boston Celtics at Detroit Pistons",
       "side": "away",
-      "ESPN_FPI": 0.573,
-      "bookmaker_no_vig": 0.5721,
+      "ESPN_FPI": 0.58,
+      "bookmaker_no_vig": 0.6234,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 59.0,
-      "observed_ask_size": 1470.15,
+      "yes_ask_cents": 63.0,
+      "observed_ask_size": 7153.62,
       "decision": "insufficient_edge"
     },
     {
@@ -90,11 +67,11 @@
       "espn_game_id": "401909453",
       "game": "Memphis Grizzlies at Portland Trail Blazers",
       "side": "home",
-      "ESPN_FPI": 0.607,
+      "ESPN_FPI": 0.603,
       "bookmaker_no_vig": 0.6456,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 65.0,
-      "observed_ask_size": 1264.75,
+      "observed_ask_size": 6873.38,
       "decision": "insufficient_edge"
     },
     {
@@ -102,11 +79,59 @@
       "espn_game_id": "401909453",
       "game": "Memphis Grizzlies at Portland Trail Blazers",
       "side": "away",
-      "ESPN_FPI": 0.393,
+      "ESPN_FPI": 0.397,
       "bookmaker_no_vig": 0.3544,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 37.0,
-      "observed_ask_size": 208.83,
+      "yes_ask_cents": 36.0,
+      "observed_ask_size": 343.22,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC06PHXHOU-HOU",
+      "espn_game_id": "401937096",
+      "game": "Phoenix Suns at Houston Rockets",
+      "side": "home",
+      "ESPN_FPI": 0.766,
+      "bookmaker_no_vig": 0.7598,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 76.0,
+      "observed_ask_size": 51.0,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC06PHXHOU-PHX",
+      "espn_game_id": "401937096",
+      "game": "Phoenix Suns at Houston Rockets",
+      "side": "away",
+      "ESPN_FPI": 0.234,
+      "bookmaker_no_vig": 0.2402,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 24.0,
+      "observed_ask_size": 62.8,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC06LALOKC-OKC",
+      "espn_game_id": "401937101",
+      "game": "Los Angeles Lakers at Oklahoma City Thunder",
+      "side": "home",
+      "ESPN_FPI": 0.512,
+      "bookmaker_no_vig": 0.4466,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 45.0,
+      "observed_ask_size": 11284.93,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC06LALOKC-LAL",
+      "espn_game_id": "401937101",
+      "game": "Los Angeles Lakers at Oklahoma City Thunder",
+      "side": "away",
+      "ESPN_FPI": 0.488,
+      "bookmaker_no_vig": 0.5534,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 56.0,
+      "observed_ask_size": 208.51,
       "decision": "insufficient_edge"
     }
   ],
