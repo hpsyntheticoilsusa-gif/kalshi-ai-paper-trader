@@ -1,7 +1,7 @@
 {
-  "last_scan_utc": "2026-12-07T08:08:08.959143+00:00",
+  "last_scan_utc": "2026-12-07T21:52:40.892702+00:00",
   "fetched": 120000,
-  "passing_filters": 3931,
+  "passing_filters": 5138,
   "pages_fetched": 120,
   "discovery_cap_markets": 120000,
   "more_pages_possible": true,
@@ -19,7 +19,7 @@
       "stop": "page_cap"
     }
   },
-  "saved_filtered_markets": 3931,
+  "saved_filtered_markets": 5138,
   "paper_trades": 1,
   "note": "EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.",
   "settled_trades": 1,
@@ -36,15 +36,15 @@
   "nba_experimental_forecast_inputs": 0,
   "experimental_paper_trades": 0,
   "validated_paper_trades": 0,
-  "weather_research_observations": 798,
-  "new_weather_observations": 0,
+  "weather_research_observations": 762,
+  "new_weather_observations": 12,
   "verified_weather_signals": 0,
   "weather_paper_trades": 0,
   "forecast_calibration": "NOT MEASURED: no verified station settlement observations collected",
-  "outcomes_checked": 684,
-  "outcomes_finalized": 660,
-  "weather_brier_score": 0.1619,
-  "market_reference_brier_score": 0.0956,
+  "outcomes_checked": 696,
+  "outcomes_finalized": 672,
+  "weather_brier_score": 0.1625,
+  "market_reference_brier_score": 0.0948,
   "weather_outcome_errors": 0,
   "weather_validation": "Exploratory only: station/window/rounding and calibration not verified; correlated contracts are NOT independent observations"
 }
