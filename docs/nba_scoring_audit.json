@@ -1,36 +1,16 @@
 {
-  "generated_utc": "2026-12-08T20:26:32.484181+00:00",
-  "regular_season_games": 1575,
-  "chronological_scoring_tests": 1492,
+  "generated_utc": "2026-12-09T05:45:36.231961+00:00",
+  "regular_season_games": 1577,
+  "chronological_scoring_tests": 1494,
   "margin_mean_absolute_error_points": 12.14,
-  "total_mean_absolute_error_points": 15.46,
+  "total_mean_absolute_error_points": 15.45,
   "margin_zero_baseline_mae": 13.14,
-  "paired_total_games": 1492,
-  "paired_model_total_mae": 15.46,
-  "paired_baseline_total_mae": 15.93,
+  "paired_total_games": 1494,
+  "paired_model_total_mae": 15.45,
+  "paired_baseline_total_mae": 15.95,
   "test_gate": "RESEARCH_ONLY",
   "limitations": "Prior five regular-season games per team. No injuries, opponent adjustment, rest, pace, market lines, fees, or verified Kalshi game matching. Errors describe score projections only, NOT profitable spread/total trades.",
   "examples": [
-    {
-      "baseline_margin": 0.0,
-      "baseline_total": 229.61,
-      "game_id": "401909453",
-      "date": "2026-12-06T03:00Z",
-      "projected_margin": 2.9,
-      "actual_margin": -14,
-      "projected_total": 212.1,
-      "actual_total": 190
-    },
-    {
-      "baseline_margin": 0.0,
-      "baseline_total": 229.61,
-      "game_id": "401937096",
-      "date": "2026-12-06T20:30Z",
-      "projected_margin": 9.0,
-      "actual_margin": 11,
-      "projected_total": 218.6,
-      "actual_total": 231
-    },
     {
       "baseline_margin": 0.0,
       "baseline_total": 229.61,
@@ -130,6 +110,26 @@
       "actual_margin": -1,
       "projected_total": 219.8,
       "actual_total": 239
+    },
+    {
+      "baseline_margin": 0.0,
+      "baseline_total": 229.56,
+      "game_id": "401937079",
+      "date": "2026-12-09T00:00Z",
+      "projected_margin": -0.1,
+      "actual_margin": -14,
+      "projected_total": 212.3,
+      "actual_total": 208
+    },
+    {
+      "baseline_margin": 0.0,
+      "baseline_total": 229.56,
+      "game_id": "401937080",
+      "date": "2026-12-09T02:30Z",
+      "projected_margin": -3.8,
+      "actual_margin": -18,
+      "projected_total": 216.0,
+      "actual_total": 200
     }
   ]
 }
