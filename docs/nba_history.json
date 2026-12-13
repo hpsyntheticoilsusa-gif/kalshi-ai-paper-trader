@@ -1,127 +1,85 @@
 {
-  "generated_utc": "2026-12-13T02:54:04.812298+00:00",
+  "generated_utc": "2026-12-13T17:40:44.733772+00:00",
   "source": "ESPN public scoreboard; not Kalshi settlement source",
   "historical_dates_checked": 438,
   "historical_dates_target": 438,
-  "dates_requested_this_run": 1,
+  "dates_requested_this_run": 3,
   "failed_daily_fetches": 0,
-  "completed_games": 1822,
+  "completed_games": 1828,
   "by_phase": {
     "preseason": 138,
-    "regular": 1593,
+    "regular": 1599,
     "postseason": 85,
     "unknown": 6
   },
-  "backtest_games": 1510,
-  "model_brier": 0.2293,
+  "backtest_games": 1516,
+  "model_brier": 0.2292,
   "neutral_50_50_brier": 0.25,
-  "paired_backtest_games": 1434,
+  "paired_backtest_games": 1440,
   "chronological_holdout": {
-    "games": 287,
-    "form_brier": 0.2328,
-    "elo_brier": 0.2337,
+    "games": 288,
+    "form_brier": 0.2323,
+    "elo_brier": 0.2344,
     "neutral_brier": 0.25,
-    "first_game_date": "2026-10-30T23:00Z"
+    "first_game_date": "2026-10-31T00:00Z"
   },
   "elo_holdout_calibration": [
     {
       "bin": "0-0.2",
-      "games": 12,
-      "mean_predicted": 0.17,
-      "actual_home_win_rate": 0.25
+      "games": 11,
+      "mean_predicted": 0.171,
+      "actual_home_win_rate": 0.273
     },
     {
       "bin": "0.2-0.4",
       "games": 62,
-      "mean_predicted": 0.299,
-      "actual_home_win_rate": 0.306
+      "mean_predicted": 0.3,
+      "actual_home_win_rate": 0.29
     },
     {
       "bin": "0.4-0.6",
-      "games": 72,
-      "mean_predicted": 0.499,
-      "actual_home_win_rate": 0.542
+      "games": 74,
+      "mean_predicted": 0.5,
+      "actual_home_win_rate": 0.527
     },
     {
       "bin": "0.6-0.8",
-      "games": 92,
+      "games": 93,
       "mean_predicted": 0.698,
-      "actual_home_win_rate": 0.554
+      "actual_home_win_rate": 0.548
     },
     {
       "bin": "0.8-1.0",
-      "games": 49,
+      "games": 48,
       "mean_predicted": 0.856,
-      "actual_home_win_rate": 0.735
+      "actual_home_win_rate": 0.729
     }
   ],
   "calibration_experiment": {
     "status": "RETROSPECTIVE_RESEARCH_ONLY",
-    "training_games": 860,
-    "validation_games": 287,
-    "evaluation_games": 287,
+    "training_games": 864,
+    "validation_games": 288,
+    "evaluation_games": 288,
     "selected_log_odds_slope": 1.4,
     "selected_log_odds_offset": -0.25,
-    "evaluation_raw_elo_brier": 0.2337,
-    "evaluation_calibrated_brier": 0.2432,
+    "evaluation_raw_elo_brier": 0.2344,
+    "evaluation_calibrated_brier": 0.2428,
     "note": "Parameters selected using middle 20% only; final 20% used for evaluation. Both historical periods were previously examined during development. Not untouched prospective validation and not live probabilities."
   },
   "calibration_diagnostics": {
     "minimum_bin_games": 20,
-    "weighted_absolute_gap": 0.0826,
-    "largest_bin_gap": 0.144,
+    "weighted_absolute_gap": 0.0818,
+    "largest_bin_gap": 0.15,
     "validation": "DESCRIPTIVE_ONLY_NO_RECALIBRATION"
   },
-  "paired_form_brier": 0.229,
-  "paired_elo_brier": 0.2163,
+  "paired_form_brier": 0.2289,
+  "paired_elo_brier": 0.2166,
   "historical_backfill_complete": true,
-  "elo_backtest_games": 1434,
-  "elo_brier": 0.2163,
+  "elo_backtest_games": 1440,
+  "elo_brier": 0.2166,
   "status": "EXPLORATORY_NOT_VALIDATED",
   "warning": "Regular-season-only strictly chronological simple form model, with backfill potentially incomplete. No market odds, injuries, opponent adjustments, game matching or validated profitability.",
   "examples": [
-    {
-      "game_id": "401937105",
-      "date": "2026-12-08T01:00Z",
-      "predicted_home_win": 0.5786,
-      "actual_home_win": 0,
-      "brier": 0.33474
-    },
-    {
-      "game_id": "401937106",
-      "date": "2026-12-08T01:00Z",
-      "predicted_home_win": 0.4214,
-      "actual_home_win": 0,
-      "brier": 0.1776
-    },
-    {
-      "game_id": "401937079",
-      "date": "2026-12-09T00:00Z",
-      "predicted_home_win": 0.5,
-      "actual_home_win": 0,
-      "brier": 0.25
-    },
-    {
-      "game_id": "401937080",
-      "date": "2026-12-09T02:30Z",
-      "predicted_home_win": 0.3429,
-      "actual_home_win": 0,
-      "brier": 0.11755
-    },
-    {
-      "game_id": "401937107",
-      "date": "2026-12-11T00:00Z",
-      "predicted_home_win": 0.5786,
-      "actual_home_win": 0,
-      "brier": 0.33474
-    },
-    {
-      "game_id": "401937108",
-      "date": "2026-12-11T00:00Z",
-      "predicted_home_win": 0.5786,
-      "actual_home_win": 0,
-      "brier": 0.33474
-    },
     {
       "game_id": "401937109",
       "date": "2026-12-11T00:00Z",
@@ -219,51 +177,51 @@
       "predicted_home_win": 0.5786,
       "actual_home_win": 0,
       "brier": 0.33474
+    },
+    {
+      "game_id": "401910092",
+      "date": "2026-12-13T00:30Z",
+      "predicted_home_win": 0.3429,
+      "actual_home_win": 0,
+      "brier": 0.11755
+    },
+    {
+      "game_id": "401910093",
+      "date": "2026-12-13T01:00Z",
+      "predicted_home_win": 0.3429,
+      "actual_home_win": 0,
+      "brier": 0.11755
+    },
+    {
+      "game_id": "401910094",
+      "date": "2026-12-13T01:30Z",
+      "predicted_home_win": 0.7357,
+      "actual_home_win": 1,
+      "brier": 0.06985
+    },
+    {
+      "game_id": "401910095",
+      "date": "2026-12-13T02:00Z",
+      "predicted_home_win": 0.2643,
+      "actual_home_win": 0,
+      "brier": 0.06985
+    },
+    {
+      "game_id": "401910096",
+      "date": "2026-12-13T02:30Z",
+      "predicted_home_win": 0.7357,
+      "actual_home_win": 0,
+      "brier": 0.54128
+    },
+    {
+      "game_id": "401910097",
+      "date": "2026-12-13T03:00Z",
+      "predicted_home_win": 0.5,
+      "actual_home_win": 0,
+      "brier": 0.25
     }
   ],
   "elo_examples": [
-    {
-      "game_id": "401937105",
-      "date": "2026-12-08T01:00Z",
-      "predicted_home_win": 0.6851,
-      "actual_home_win": 0,
-      "brier": 0.46933
-    },
-    {
-      "game_id": "401937106",
-      "date": "2026-12-08T01:00Z",
-      "predicted_home_win": 0.4748,
-      "actual_home_win": 0,
-      "brier": 0.22546
-    },
-    {
-      "game_id": "401937079",
-      "date": "2026-12-09T00:00Z",
-      "predicted_home_win": 0.5165,
-      "actual_home_win": 0,
-      "brier": 0.26681
-    },
-    {
-      "game_id": "401937080",
-      "date": "2026-12-09T02:30Z",
-      "predicted_home_win": 0.2628,
-      "actual_home_win": 0,
-      "brier": 0.06907
-    },
-    {
-      "game_id": "401937107",
-      "date": "2026-12-11T00:00Z",
-      "predicted_home_win": 0.4583,
-      "actual_home_win": 0,
-      "brier": 0.21003
-    },
-    {
-      "game_id": "401937108",
-      "date": "2026-12-11T00:00Z",
-      "predicted_home_win": 0.7691,
-      "actual_home_win": 0,
-      "brier": 0.59151
-    },
     {
       "game_id": "401937109",
       "date": "2026-12-11T00:00Z",
@@ -361,6 +319,48 @@
       "predicted_home_win": 0.429,
       "actual_home_win": 0,
       "brier": 0.18402
+    },
+    {
+      "game_id": "401910092",
+      "date": "2026-12-13T00:30Z",
+      "predicted_home_win": 0.6673,
+      "actual_home_win": 0,
+      "brier": 0.44529
+    },
+    {
+      "game_id": "401910093",
+      "date": "2026-12-13T01:00Z",
+      "predicted_home_win": 0.6546,
+      "actual_home_win": 0,
+      "brier": 0.42852
+    },
+    {
+      "game_id": "401910094",
+      "date": "2026-12-13T01:30Z",
+      "predicted_home_win": 0.5867,
+      "actual_home_win": 1,
+      "brier": 0.17078
+    },
+    {
+      "game_id": "401910095",
+      "date": "2026-12-13T02:00Z",
+      "predicted_home_win": 0.4492,
+      "actual_home_win": 0,
+      "brier": 0.20176
+    },
+    {
+      "game_id": "401910096",
+      "date": "2026-12-13T02:30Z",
+      "predicted_home_win": 0.2678,
+      "actual_home_win": 0,
+      "brier": 0.0717
+    },
+    {
+      "game_id": "401910097",
+      "date": "2026-12-13T03:00Z",
+      "predicted_home_win": 0.5627,
+      "actual_home_win": 0,
+      "brier": 0.31661
     }
   ]
 }
