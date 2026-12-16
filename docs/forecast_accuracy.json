@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-16T12:25:23.458248+00:00",
-  "finalized_contracts": 768,
-  "independent_city_days": 128,
-  "model_brier": 0.1877,
-  "rough_market_baseline_brier": 0.1281,
+  "generated_utc": "2026-12-16T21:45:32.563047+00:00",
+  "finalized_contracts": 774,
+  "independent_city_days": 129,
+  "model_brier": 0.1862,
+  "rough_market_baseline_brier": 0.1271,
   "enough_data_for_conclusions": false,
   "sample_size_gate_passed": true,
   "additional_independent_city_days_needed": 0,
@@ -15,9 +15,9 @@
   "reliability_bins": [
     {
       "range": "0%\u201320%",
-      "count": 64,
-      "mean_predicted": 0.086,
-      "observed_yes_rate": 0.219
+      "count": 65,
+      "mean_predicted": 0.085,
+      "observed_yes_rate": 0.215
     },
     {
       "range": "20%\u201340%",
