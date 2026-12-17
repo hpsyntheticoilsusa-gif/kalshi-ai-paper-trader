@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T02:25:52.588749+00:00",
+  "generated_utc": "2026-12-17T09:50:04.880046+00:00",
   "source_available": true,
   "source": "ESPN public NFL scoreboard and game summary; Kalshi public market API",
   "scoreboard_days_succeeded": 4,
@@ -11,7 +11,8 @@
   "minimum_illustrative_edge_cents": 8.0,
   "fee_assumption_cents": 3.0,
   "rejected_reasons": {
-    "insufficient_edge": 6
+    "insufficient_edge": 6,
+    "outside_pregame_window": 12
   },
   "signals": [],
   "audited": [
@@ -20,10 +21,10 @@
       "game": "San Francisco 49ers at Los Angeles Chargers",
       "side": "home",
       "ESPN_FPI": 0.139,
-      "bookmaker_no_vig": 0.1652,
+      "bookmaker_no_vig": 0.1684,
       "bookmaker_provider": "Draft Kings",
       "kalshi_yes_ask_cents": 16.0,
-      "top_ask_depth": 7270528.18,
+      "top_ask_depth": 5156723.65,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -32,10 +33,10 @@
       "game": "San Francisco 49ers at Los Angeles Chargers",
       "side": "away",
       "ESPN_FPI": 0.86,
-      "bookmaker_no_vig": 0.8348,
+      "bookmaker_no_vig": 0.8316,
       "bookmaker_provider": "Draft Kings",
       "kalshi_yes_ask_cents": 85.0,
-      "top_ask_depth": 7685687.47,
+      "top_ask_depth": 6888797.07,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -44,10 +45,10 @@
       "game": "Seattle Seahawks at Philadelphia Eagles",
       "side": "home",
       "ESPN_FPI": 0.114,
-      "bookmaker_no_vig": 0.1696,
+      "bookmaker_no_vig": 0.1671,
       "bookmaker_provider": "Draft Kings",
       "kalshi_yes_ask_cents": 16.0,
-      "top_ask_depth": 626270.85,
+      "top_ask_depth": 207682.08,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -56,10 +57,10 @@
       "game": "Seattle Seahawks at Philadelphia Eagles",
       "side": "away",
       "ESPN_FPI": 0.885,
-      "bookmaker_no_vig": 0.8304,
+      "bookmaker_no_vig": 0.8329,
       "bookmaker_provider": "Draft Kings",
       "kalshi_yes_ask_cents": 85.0,
-      "top_ask_depth": 192995.13,
+      "top_ask_depth": 118955.56,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -68,10 +69,10 @@
       "game": "Chicago Bears at Buffalo Bills",
       "side": "home",
       "ESPN_FPI": 0.602,
-      "bookmaker_no_vig": 0.5749,
+      "bookmaker_no_vig": 0.5807,
       "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 59.0,
-      "top_ask_depth": 377732.78,
+      "kalshi_yes_ask_cents": 60.0,
+      "top_ask_depth": 170066.68,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -80,10 +81,10 @@
       "game": "Chicago Bears at Buffalo Bills",
       "side": "away",
       "ESPN_FPI": 0.395,
-      "bookmaker_no_vig": 0.4251,
+      "bookmaker_no_vig": 0.4193,
       "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 42.0,
-      "top_ask_depth": 655471.94,
+      "kalshi_yes_ask_cents": 41.0,
+      "top_ask_depth": 6109.64,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     }
