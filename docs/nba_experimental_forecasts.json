@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T16:35:20.623069+00:00",
+  "generated_utc": "2026-12-17T21:14:38.350985+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 29,
@@ -7,9 +7,10 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "insufficient_edge": 6,
-    "missing_independent_projection_or_book": 16,
-    "outside_pregame_window": 10
+    "insufficient_edge": 10,
+    "model_book_disagree": 4,
+    "missing_independent_projection_or_book": 15,
+    "outside_pregame_window": 7
   },
   "signals": [],
   "audited": [
@@ -18,11 +19,11 @@
       "espn_game_id": "401910130",
       "game": "Portland Trail Blazers at Indiana Pacers",
       "side": "home",
-      "ESPN_FPI": 0.477,
+      "ESPN_FPI": 0.395,
       "bookmaker_no_vig": 0.4593,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 46.0,
-      "observed_ask_size": 26351.23,
+      "observed_ask_size": 459188.17,
       "decision": "insufficient_edge"
     },
     {
@@ -30,11 +31,11 @@
       "espn_game_id": "401910130",
       "game": "Portland Trail Blazers at Indiana Pacers",
       "side": "away",
-      "ESPN_FPI": 0.523,
+      "ESPN_FPI": 0.605,
       "bookmaker_no_vig": 0.5407,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 56.0,
-      "observed_ask_size": 318236.56,
+      "yes_ask_cents": 55.0,
+      "observed_ask_size": 362304.08,
       "decision": "insufficient_edge"
     },
     {
@@ -42,11 +43,11 @@
       "espn_game_id": "401910131",
       "game": "Dallas Mavericks at Philadelphia 76ers",
       "side": "home",
-      "ESPN_FPI": 0.7,
-      "bookmaker_no_vig": 0.7339,
+      "ESPN_FPI": 0.706,
+      "bookmaker_no_vig": 0.7333,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 74.0,
-      "observed_ask_size": 197.91,
+      "observed_ask_size": 181909.85,
       "decision": "insufficient_edge"
     },
     {
@@ -54,11 +55,11 @@
       "espn_game_id": "401910131",
       "game": "Dallas Mavericks at Philadelphia 76ers",
       "side": "away",
-      "ESPN_FPI": 0.3,
-      "bookmaker_no_vig": 0.2661,
+      "ESPN_FPI": 0.294,
+      "bookmaker_no_vig": 0.2667,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 27.0,
-      "observed_ask_size": 160190.78,
+      "observed_ask_size": 403260.87,
       "decision": "insufficient_edge"
     },
     {
@@ -70,7 +71,7 @@
       "bookmaker_no_vig": 0.6145,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 63.0,
-      "observed_ask_size": 73159.16,
+      "observed_ask_size": 409812.32,
       "decision": "insufficient_edge"
     },
     {
@@ -81,9 +82,105 @@
       "ESPN_FPI": 0.438,
       "bookmaker_no_vig": 0.3855,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 39.0,
-      "observed_ask_size": 215190.2,
+      "yes_ask_cents": 38.0,
+      "observed_ask_size": 243112.13,
       "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18OKCCHA-CHA",
+      "espn_game_id": "401910133",
+      "game": "Oklahoma City Thunder at Charlotte Hornets",
+      "side": "home",
+      "ESPN_FPI": 0.317,
+      "bookmaker_no_vig": 0.4269,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 41.0,
+      "observed_ask_size": 1420.97,
+      "decision": "model_book_disagree"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18OKCCHA-OKC",
+      "espn_game_id": "401910133",
+      "game": "Oklahoma City Thunder at Charlotte Hornets",
+      "side": "away",
+      "ESPN_FPI": 0.683,
+      "bookmaker_no_vig": 0.5731,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 61.0,
+      "observed_ask_size": 6750.07,
+      "decision": "model_book_disagree"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18NYKWAS-WAS",
+      "espn_game_id": "401910135",
+      "game": "New York Knicks at Washington Wizards",
+      "side": "home",
+      "ESPN_FPI": 0.277,
+      "bookmaker_no_vig": 0.3099,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 29.0,
+      "observed_ask_size": 2864.37,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18NYKWAS-NYK",
+      "espn_game_id": "401910135",
+      "game": "New York Knicks at Washington Wizards",
+      "side": "away",
+      "ESPN_FPI": 0.723,
+      "bookmaker_no_vig": 0.6901,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 71.0,
+      "observed_ask_size": 1724.15,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18HOUMEM-MEM",
+      "espn_game_id": "401910140",
+      "game": "Houston Rockets at Memphis Grizzlies",
+      "side": "home",
+      "ESPN_FPI": 0.422,
+      "bookmaker_no_vig": 0.412,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 39.0,
+      "observed_ask_size": 263.69,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18HOUMEM-HOU",
+      "espn_game_id": "401910140",
+      "game": "Houston Rockets at Memphis Grizzlies",
+      "side": "away",
+      "ESPN_FPI": 0.578,
+      "bookmaker_no_vig": 0.588,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 62.0,
+      "observed_ask_size": 5194.72,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18LALMIN-MIN",
+      "espn_game_id": "401910142",
+      "game": "Los Angeles Lakers at Minnesota Timberwolves",
+      "side": "home",
+      "ESPN_FPI": 0.597,
+      "bookmaker_no_vig": 0.5022,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 51.0,
+      "observed_ask_size": 65977.36,
+      "decision": "model_book_disagree"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18LALMIN-LAL",
+      "espn_game_id": "401910142",
+      "game": "Los Angeles Lakers at Minnesota Timberwolves",
+      "side": "away",
+      "ESPN_FPI": 0.403,
+      "bookmaker_no_vig": 0.4978,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 51.0,
+      "observed_ask_size": 14465.44,
+      "decision": "model_book_disagree"
     }
   ],
   "warning": "Only accepted forecasts go to paper engine. No exchange orders, exact series fees or executable fills verified."
