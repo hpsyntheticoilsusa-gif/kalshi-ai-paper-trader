@@ -1,75 +1,282 @@
 {
-  "generated_utc": "2026-12-18T13:52:39.824191+00:00",
+  "generated_utc": "2026-12-18T18:56:07.725435+00:00",
   "independent_feed_available": true,
   "independent_source": "ESPN public NBA scoreboard (not a settlement authority)",
-  "qualifying_nba_markets": 679,
+  "qualifying_nba_markets": 1290,
   "scoreboard_games": [
     {
-      "event_id": "401910130",
-      "date": "2026-12-18T00:00Z",
-      "name": "Portland Trail Blazers at Indiana Pacers",
-      "status": "STATUS_FINAL",
+      "event_id": "401910133",
+      "date": "2026-12-19T00:00Z",
+      "name": "Oklahoma City Thunder at Charlotte Hornets",
+      "status": "STATUS_SCHEDULED",
       "season_type": 2,
       "teams": [
         {
-          "team_id": "11",
-          "team": "Indiana Pacers",
-          "abbreviation": "IND",
+          "team_id": "30",
+          "team": "Charlotte Hornets",
+          "abbreviation": "CHA",
           "home_away": "home",
-          "score": "100"
+          "score": "0"
         },
         {
-          "team_id": "22",
-          "team": "Portland Trail Blazers",
-          "abbreviation": "POR",
+          "team_id": "25",
+          "team": "Oklahoma City Thunder",
+          "abbreviation": "OKC",
           "home_away": "away",
-          "score": "108"
+          "score": "0"
         }
       ]
     },
     {
-      "event_id": "401910131",
-      "date": "2026-12-18T00:00Z",
-      "name": "Dallas Mavericks at Philadelphia 76ers",
-      "status": "STATUS_FINAL",
+      "event_id": "401910135",
+      "date": "2026-12-19T00:00Z",
+      "name": "New York Knicks at Washington Wizards",
+      "status": "STATUS_SCHEDULED",
       "season_type": 2,
       "teams": [
         {
-          "team_id": "20",
-          "team": "Philadelphia 76ers",
-          "abbreviation": "PHI",
+          "team_id": "27",
+          "team": "Washington Wizards",
+          "abbreviation": "WSH",
           "home_away": "home",
-          "score": "111"
+          "score": "0"
         },
         {
-          "team_id": "6",
-          "team": "Dallas Mavericks",
-          "abbreviation": "DAL",
+          "team_id": "18",
+          "team": "New York Knicks",
+          "abbreviation": "NY",
           "home_away": "away",
-          "score": "108"
+          "score": "0"
         }
       ]
     },
     {
-      "event_id": "401910132",
-      "date": "2026-12-18T02:00Z",
-      "name": "Atlanta Hawks at Denver Nuggets",
-      "status": "STATUS_FINAL",
+      "event_id": "401910139",
+      "date": "2026-12-19T00:00Z",
+      "name": "Golden State Warriors at Toronto Raptors",
+      "status": "STATUS_SCHEDULED",
       "season_type": 2,
       "teams": [
         {
-          "team_id": "7",
-          "team": "Denver Nuggets",
-          "abbreviation": "DEN",
+          "team_id": "28",
+          "team": "Toronto Raptors",
+          "abbreviation": "TOR",
           "home_away": "home",
-          "score": "115"
+          "score": "0"
         },
         {
-          "team_id": "1",
-          "team": "Atlanta Hawks",
-          "abbreviation": "ATL",
+          "team_id": "9",
+          "team": "Golden State Warriors",
+          "abbreviation": "GS",
           "home_away": "away",
-          "score": "122"
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910136",
+      "date": "2026-12-19T00:30Z",
+      "name": "Utah Jazz at Boston Celtics",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "2",
+          "team": "Boston Celtics",
+          "abbreviation": "BOS",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "26",
+          "team": "Utah Jazz",
+          "abbreviation": "UTAH",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910137",
+      "date": "2026-12-19T00:30Z",
+      "name": "Orlando Magic at Brooklyn Nets",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "17",
+          "team": "Brooklyn Nets",
+          "abbreviation": "BKN",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "19",
+          "team": "Orlando Magic",
+          "abbreviation": "ORL",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910138",
+      "date": "2026-12-19T00:30Z",
+      "name": "Cleveland Cavaliers at Detroit Pistons",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "8",
+          "team": "Detroit Pistons",
+          "abbreviation": "DET",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "5",
+          "team": "Cleveland Cavaliers",
+          "abbreviation": "CLE",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910134",
+      "date": "2026-12-19T01:00Z",
+      "name": "LA Clippers at Miami Heat",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "14",
+          "team": "Miami Heat",
+          "abbreviation": "MIA",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "12",
+          "team": "LA Clippers",
+          "abbreviation": "LAC",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910140",
+      "date": "2026-12-19T01:00Z",
+      "name": "Houston Rockets at Memphis Grizzlies",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "29",
+          "team": "Memphis Grizzlies",
+          "abbreviation": "MEM",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "10",
+          "team": "Houston Rockets",
+          "abbreviation": "HOU",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910141",
+      "date": "2026-12-19T01:00Z",
+      "name": "Phoenix Suns at Milwaukee Bucks",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "15",
+          "team": "Milwaukee Bucks",
+          "abbreviation": "MIL",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "21",
+          "team": "Phoenix Suns",
+          "abbreviation": "PHX",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910142",
+      "date": "2026-12-19T01:00Z",
+      "name": "Los Angeles Lakers at Minnesota Timberwolves",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "16",
+          "team": "Minnesota Timberwolves",
+          "abbreviation": "MIN",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "13",
+          "team": "Los Angeles Lakers",
+          "abbreviation": "LAL",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910143",
+      "date": "2026-12-19T01:00Z",
+      "name": "Sacramento Kings at New Orleans Pelicans",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "3",
+          "team": "New Orleans Pelicans",
+          "abbreviation": "NO",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "23",
+          "team": "Sacramento Kings",
+          "abbreviation": "SAC",
+          "home_away": "away",
+          "score": "0"
+        }
+      ]
+    },
+    {
+      "event_id": "401910144",
+      "date": "2026-12-19T01:00Z",
+      "name": "Chicago Bulls at San Antonio Spurs",
+      "status": "STATUS_SCHEDULED",
+      "season_type": 2,
+      "teams": [
+        {
+          "team_id": "24",
+          "team": "San Antonio Spurs",
+          "abbreviation": "SA",
+          "home_away": "home",
+          "score": "0"
+        },
+        {
+          "team_id": "4",
+          "team": "Chicago Bulls",
+          "abbreviation": "CHI",
+          "home_away": "away",
+          "score": "0"
         }
       ]
     }
@@ -82,57 +289,57 @@
       "yes_ask_cents": "17.0",
       "no_ask_cents": "84.0",
       "spread_cents": "1.0",
-      "volume_24h": "130112.3",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18LACMIA-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNBAGAME-26DEC18LACMIA",
-      "yes_ask_cents": "82.0",
-      "no_ask_cents": "19.0",
-      "spread_cents": "1.0",
-      "volume_24h": "106726.38",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18GSWTOR-TOR",
-      "title": "Toronto wins",
-      "event_ticker": "KXNBAGAME-26DEC18GSWTOR",
-      "yes_ask_cents": "51.0",
-      "no_ask_cents": "50.0",
-      "spread_cents": "1.0",
-      "volume_24h": "102576.54",
-      "close_time": "2026-12-21T00:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18LALMIN-LAL",
-      "title": "Los Angeles L wins",
-      "event_ticker": "KXNBAGAME-26DEC18LALMIN",
-      "yes_ask_cents": "45.0",
-      "no_ask_cents": "56.0",
-      "spread_cents": "1.0",
-      "volume_24h": "89696.2",
+      "volume_24h": "204672.36",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC18GSWTOR-GSW",
       "title": "Golden State wins",
       "event_ticker": "KXNBAGAME-26DEC18GSWTOR",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "51.0",
+      "yes_ask_cents": "57.0",
+      "no_ask_cents": "44.0",
       "spread_cents": "1.0",
-      "volume_24h": "83491.15",
+      "volume_24h": "143693.36",
       "close_time": "2026-12-21T00:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18GSWTOR-TOR",
+      "title": "Toronto wins",
+      "event_ticker": "KXNBAGAME-26DEC18GSWTOR",
+      "yes_ask_cents": "45.0",
+      "no_ask_cents": "56.0",
+      "spread_cents": "1.0",
+      "volume_24h": "138232.17",
+      "close_time": "2026-12-21T00:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18LALMIN-LAL",
+      "title": "Los Angeles L wins",
+      "event_ticker": "KXNBAGAME-26DEC18LALMIN",
+      "yes_ask_cents": "43.0",
+      "no_ask_cents": "59.0",
+      "spread_cents": "2.0",
+      "volume_24h": "125115.71",
+      "close_time": "2026-12-21T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18LACMIA-MIA",
+      "title": "Miami wins",
+      "event_ticker": "KXNBAGAME-26DEC18LACMIA",
+      "yes_ask_cents": "79.0",
+      "no_ask_cents": "22.0",
+      "spread_cents": "1.0",
+      "volume_24h": "118234.74",
+      "close_time": "2026-12-21T01:00:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC18LALMIN-MIN",
       "title": "Minnesota wins",
       "event_ticker": "KXNBAGAME-26DEC18LALMIN",
-      "yes_ask_cents": "56.0",
-      "no_ask_cents": "45.0",
-      "spread_cents": "1.0",
-      "volume_24h": "72930.51",
+      "yes_ask_cents": "59.0",
+      "no_ask_cents": "43.0",
+      "spread_cents": "2.0",
+      "volume_24h": "95962.57",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
@@ -142,58 +349,68 @@
       "yes_ask_cents": "84.0",
       "no_ask_cents": "17.0",
       "spread_cents": "1.0",
-      "volume_24h": "56552.02",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18HOUMEM-HOU",
-      "title": "Houston wins",
-      "event_ticker": "KXNBAGAME-26DEC18HOUMEM",
-      "yes_ask_cents": "65.0",
-      "no_ask_cents": "36.0",
-      "spread_cents": "1.0",
-      "volume_24h": "41876.78",
+      "volume_24h": "91320.19",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC18CLEDET-CLE",
       "title": "Cleveland wins",
       "event_ticker": "KXNBAGAME-26DEC18CLEDET",
-      "yes_ask_cents": "51.0",
-      "no_ask_cents": "50.0",
+      "yes_ask_cents": "50.0",
+      "no_ask_cents": "51.0",
       "spread_cents": "1.0",
-      "volume_24h": "41025.81",
+      "volume_24h": "58279.53",
       "close_time": "2026-12-21T00:30:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC18UTABOS-BOS",
       "title": "Boston wins",
       "event_ticker": "KXNBAGAME-26DEC18UTABOS",
-      "yes_ask_cents": "85.0",
-      "no_ask_cents": "16.0",
+      "yes_ask_cents": "84.0",
+      "no_ask_cents": "17.0",
       "spread_cents": "1.0",
-      "volume_24h": "39197.55",
+      "volume_24h": "54374.16",
+      "close_time": "2026-12-21T00:30:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18HOUMEM-HOU",
+      "title": "Houston wins",
+      "event_ticker": "KXNBAGAME-26DEC18HOUMEM",
+      "yes_ask_cents": "67.0",
+      "no_ask_cents": "34.0",
+      "spread_cents": "1.0",
+      "volume_24h": "51384.98",
+      "close_time": "2026-12-21T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18UTABOS-UTA",
+      "title": "Utah wins",
+      "event_ticker": "KXNBAGAME-26DEC18UTABOS",
+      "yes_ask_cents": "17.0",
+      "no_ask_cents": "84.0",
+      "spread_cents": "1.0",
+      "volume_24h": "49911.57",
       "close_time": "2026-12-21T00:30:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC18OKCCHA-OKC",
       "title": "Oklahoma City wins",
       "event_ticker": "KXNBAGAME-26DEC18OKCCHA",
-      "yes_ask_cents": "63.0",
-      "no_ask_cents": "38.0",
+      "yes_ask_cents": "61.0",
+      "no_ask_cents": "40.0",
       "spread_cents": "1.0",
-      "volume_24h": "34609.27",
+      "volume_24h": "47941.07",
       "close_time": "2026-12-21T00:00:00Z"
     },
     {
-      "ticker": "KXNBAGAME-26DEC18UTABOS-UTA",
-      "title": "Utah wins",
-      "event_ticker": "KXNBAGAME-26DEC18UTABOS",
-      "yes_ask_cents": "16.0",
-      "no_ask_cents": "85.0",
+      "ticker": "KXNBASPREAD-26DEC18HOUMEM-HOU3",
+      "title": "Houston wins by over 2.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18HOUMEM",
+      "yes_ask_cents": "61.0",
+      "no_ask_cents": "40.0",
       "spread_cents": "1.0",
-      "volume_24h": "33372.69",
-      "close_time": "2026-12-21T00:30:00Z"
+      "volume_24h": "46028.89",
+      "close_time": "2026-12-21T01:00:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC18NYKWAS-WAS",
@@ -202,7 +419,7 @@
       "yes_ask_cents": "31.0",
       "no_ask_cents": "71.0",
       "spread_cents": "2.0",
-      "volume_24h": "26496.52",
+      "volume_24h": "32734.96",
       "close_time": "2026-12-21T00:00:00Z"
     },
     {
@@ -210,149 +427,19 @@
       "title": "New York wins",
       "event_ticker": "KXNBAGAME-26DEC18NYKWAS",
       "yes_ask_cents": "71.0",
-      "no_ask_cents": "30.0",
-      "spread_cents": "1.0",
-      "volume_24h": "21873.48",
-      "close_time": "2026-12-21T00:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18SACNOP-NOP9",
-      "title": "New Orleans wins by over 8.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18SACNOP",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "52.0",
+      "no_ask_cents": "31.0",
       "spread_cents": "2.0",
-      "volume_24h": "15383.15",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18OKCCHA-CHA",
-      "title": "Charlotte wins",
-      "event_ticker": "KXNBAGAME-26DEC18OKCCHA",
-      "yes_ask_cents": "39.0",
-      "no_ask_cents": "62.0",
-      "spread_cents": "1.0",
-      "volume_24h": "13339.94",
+      "volume_24h": "32204.91",
       "close_time": "2026-12-21T00:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18ORLBKN-ORL",
-      "title": "Orlando wins",
-      "event_ticker": "KXNBAGAME-26DEC18ORLBKN",
-      "yes_ask_cents": "63.0",
-      "no_ask_cents": "38.0",
-      "spread_cents": "1.0",
-      "volume_24h": "12157.95",
-      "close_time": "2026-12-21T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18CHISAS-SAS14",
-      "title": "San Antonio wins by over 13.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18CHISAS",
-      "yes_ask_cents": "47.0",
-      "no_ask_cents": "54.0",
-      "spread_cents": "1.0",
-      "volume_24h": "12142.43",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18CLEDET-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNBAGAME-26DEC18CLEDET",
-      "yes_ask_cents": "51.0",
-      "no_ask_cents": "51.0",
-      "spread_cents": "2.0",
-      "volume_24h": "12037.76",
-      "close_time": "2026-12-21T00:30:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC18LACMIA-LAC",
       "title": "Los Angeles C wins",
       "event_ticker": "KXNBAGAME-26DEC18LACMIA",
-      "yes_ask_cents": "19.0",
-      "no_ask_cents": "82.0",
+      "yes_ask_cents": "22.0",
+      "no_ask_cents": "79.0",
       "spread_cents": "1.0",
-      "volume_24h": "11208.72",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18HOUMEM-MEM",
-      "title": "Memphis wins",
-      "event_ticker": "KXNBAGAME-26DEC18HOUMEM",
-      "yes_ask_cents": "37.0",
-      "no_ask_cents": "64.0",
-      "spread_cents": "1.0",
-      "volume_24h": "10287.96",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18UTABOS-BOS13",
-      "title": "Boston wins by over 12.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18UTABOS",
-      "yes_ask_cents": "52.0",
-      "no_ask_cents": "49.0",
-      "spread_cents": "1.0",
-      "volume_24h": "9935.84",
-      "close_time": "2026-12-21T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18OKCCHA-OKC5",
-      "title": "Oklahoma City wins by over 4.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18OKCCHA",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "51.0",
-      "spread_cents": "1.0",
-      "volume_24h": "9848.69",
-      "close_time": "2026-12-21T00:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18HOUMEM-MEM18",
-      "title": "Memphis wins by over 17.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18HOUMEM",
-      "yes_ask_cents": "6.0",
-      "no_ask_cents": "95.0",
-      "spread_cents": "1.0",
-      "volume_24h": "9836.3",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18GSWTOR-TOR20",
-      "title": "Toronto wins by over 19.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18GSWTOR",
-      "yes_ask_cents": "8.0",
-      "no_ask_cents": "93.0",
-      "spread_cents": "1.0",
-      "volume_24h": "9352.64",
-      "close_time": "2026-12-21T00:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC19LALDEN-DEN",
-      "title": "Denver wins",
-      "event_ticker": "KXNBAGAME-26DEC19LALDEN",
-      "yes_ask_cents": "53.0",
-      "no_ask_cents": "48.0",
-      "spread_cents": "1.0",
-      "volume_24h": "9096.74",
-      "close_time": "2026-12-22T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18LALMIN-MIN3",
-      "title": "Minnesota wins by over 2.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18LALMIN",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "51.0",
-      "spread_cents": "1.0",
-      "volume_24h": "8690.23",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC18PHXMIL-PHX",
-      "title": "Phoenix wins",
-      "event_ticker": "KXNBAGAME-26DEC18PHXMIL",
-      "yes_ask_cents": "69.0",
-      "no_ask_cents": "32.0",
-      "spread_cents": "1.0",
-      "volume_24h": "7909.22",
+      "volume_24h": "31241.28",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
@@ -362,117 +449,237 @@
       "yes_ask_cents": "52.0",
       "no_ask_cents": "49.0",
       "spread_cents": "1.0",
-      "volume_24h": "7233.55",
+      "volume_24h": "27397.7",
       "close_time": "2026-12-21T00:00:00Z"
     },
     {
-      "ticker": "KXNBAGAME-26DEC19LALDEN-LAL",
-      "title": "Los Angeles L wins",
-      "event_ticker": "KXNBAGAME-26DEC19LALDEN",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "52.0",
-      "spread_cents": "2.0",
-      "volume_24h": "6983.41",
-      "close_time": "2026-12-22T02:00:00Z"
+      "ticker": "KXNBAGAME-26DEC18HOUMEM-MEM",
+      "title": "Memphis wins",
+      "event_ticker": "KXNBAGAME-26DEC18HOUMEM",
+      "yes_ask_cents": "35.0",
+      "no_ask_cents": "66.0",
+      "spread_cents": "1.0",
+      "volume_24h": "24949.87",
+      "close_time": "2026-12-21T01:00:00Z"
     },
     {
-      "ticker": "KXNBASPREAD-26DEC18GSWTOR-TOR2",
-      "title": "Toronto wins by over 1.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18GSWTOR",
+      "ticker": "KXNBATOTAL-26DEC18NYKWAS-221",
+      "title": "Full Game: Over 220.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC18NYKWAS",
       "yes_ask_cents": "47.0",
       "no_ask_cents": "54.0",
       "spread_cents": "1.0",
-      "volume_24h": "6311.44",
+      "volume_24h": "24513.55",
       "close_time": "2026-12-21T00:00:00Z"
     },
     {
-      "ticker": "KXNBAPTS-26DEC18ORLBKN-ORLTDASILVA23-15",
-      "title": "Tristan da Silva: 15+ points",
-      "event_ticker": "KXNBAPTS-26DEC18ORLBKN",
+      "ticker": "KXNBASPREAD-26DEC18LACMIA-MIA11",
+      "title": "Miami wins by over 10.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18LACMIA",
+      "yes_ask_cents": "49.0",
+      "no_ask_cents": "52.0",
+      "spread_cents": "1.0",
+      "volume_24h": "22683.23",
+      "close_time": "2026-12-21T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC18NYKWAS-219",
+      "title": "Full Game: Over 218.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC18NYKWAS",
+      "yes_ask_cents": "52.0",
+      "no_ask_cents": "49.0",
+      "spread_cents": "1.0",
+      "volume_24h": "21684.35",
+      "close_time": "2026-12-21T00:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18CLEDET-DET",
+      "title": "Detroit wins",
+      "event_ticker": "KXNBAGAME-26DEC18CLEDET",
+      "yes_ask_cents": "51.0",
+      "no_ask_cents": "50.0",
+      "spread_cents": "1.0",
+      "volume_24h": "19950.15",
+      "close_time": "2026-12-21T00:30:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC18ORLBKN-ORL",
+      "title": "Orlando wins",
+      "event_ticker": "KXNBAGAME-26DEC18ORLBKN",
+      "yes_ask_cents": "62.0",
+      "no_ask_cents": "39.0",
+      "spread_cents": "1.0",
+      "volume_24h": "18411.79",
+      "close_time": "2026-12-21T00:30:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC18SACNOP-NOP9",
+      "title": "New Orleans wins by over 8.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18SACNOP",
+      "yes_ask_cents": "49.0",
+      "no_ask_cents": "52.0",
+      "spread_cents": "1.0",
+      "volume_24h": "17399.82",
+      "close_time": "2026-12-21T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC18CHISAS-SAS14",
+      "title": "San Antonio wins by over 13.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18CHISAS",
       "yes_ask_cents": "48.0",
       "no_ask_cents": "53.0",
       "spread_cents": "1.0",
-      "volume_24h": "6000.34",
-      "close_time": "2026-12-21T00:30:00Z"
+      "volume_24h": "17289.45",
+      "close_time": "2026-12-21T01:00:00Z"
     },
     {
-      "ticker": "KXNBAAST-26DEC18NYKWAS-WASTYOUNG3-8",
-      "title": "Trae Young: 8+ assists",
-      "event_ticker": "KXNBAAST-26DEC18NYKWAS",
-      "yes_ask_cents": "59.0",
-      "no_ask_cents": "42.0",
+      "ticker": "KXNBASPREAD-26DEC18NYKWAS-NYK8",
+      "title": "New York wins by over 7.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18NYKWAS",
+      "yes_ask_cents": "49.0",
+      "no_ask_cents": "52.0",
       "spread_cents": "1.0",
-      "volume_24h": "5903.9",
+      "volume_24h": "17078.75",
       "close_time": "2026-12-21T00:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC18LALMIN-228",
-      "title": "Full Game: Over 227.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC18LALMIN",
-      "yes_ask_cents": "45.0",
-      "no_ask_cents": "56.0",
+      "ticker": "KXNBAGAME-26DEC18OKCCHA-CHA",
+      "title": "Charlotte wins",
+      "event_ticker": "KXNBAGAME-26DEC18OKCCHA",
+      "yes_ask_cents": "40.0",
+      "no_ask_cents": "61.0",
       "spread_cents": "1.0",
-      "volume_24h": "5646.74",
+      "volume_24h": "14859.67",
+      "close_time": "2026-12-21T00:00:00Z"
+    },
+    {
+      "ticker": "KXNBA1HSPREAD-26DEC18LACMIA-MIA2",
+      "title": "Miami wins the 1st half by over 1.5 points",
+      "event_ticker": "KXNBA1HSPREAD-26DEC18LACMIA",
+      "yes_ask_cents": "68.0",
+      "no_ask_cents": "33.0",
+      "spread_cents": "1.0",
+      "volume_24h": "13747.84",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC18LALMIN-224",
-      "title": "Full Game: Over 223.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC18LALMIN",
-      "yes_ask_cents": "54.0",
-      "no_ask_cents": "47.0",
-      "spread_cents": "1.0",
-      "volume_24h": "5632.93",
-      "close_time": "2026-12-21T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC18CHISAS-SAS13",
-      "title": "San Antonio wins by over 12.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18CHISAS",
+      "ticker": "KXNBASPREAD-26DEC18LALMIN-MIN3",
+      "title": "Minnesota wins by over 2.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18LALMIN",
       "yes_ask_cents": "53.0",
       "no_ask_cents": "49.0",
       "spread_cents": "2.0",
-      "volume_24h": "5374.87",
+      "volume_24h": "13598.84",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC18LACMIA-228",
-      "title": "Full Game: Over 227.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC18LACMIA",
-      "yes_ask_cents": "57.0",
-      "no_ask_cents": "44.0",
-      "spread_cents": "1.0",
-      "volume_24h": "5342.54",
+      "ticker": "KXNBAGAME-26DEC18PHXMIL-PHX",
+      "title": "Phoenix wins",
+      "event_ticker": "KXNBAGAME-26DEC18PHXMIL",
+      "yes_ask_cents": "70.0",
+      "no_ask_cents": "32.0",
+      "spread_cents": "2.0",
+      "volume_24h": "13303.43",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC18ORLBKN-215",
-      "title": "Full Game: Over 214.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC18ORLBKN",
-      "yes_ask_cents": "47.0",
-      "no_ask_cents": "54.0",
+      "ticker": "KXNBASPREAD-26DEC18OKCCHA-OKC5",
+      "title": "Oklahoma City wins by over 4.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18OKCCHA",
+      "yes_ask_cents": "49.0",
+      "no_ask_cents": "52.0",
       "spread_cents": "1.0",
-      "volume_24h": "5310.58",
+      "volume_24h": "12597.09",
+      "close_time": "2026-12-21T00:00:00Z"
+    },
+    {
+      "ticker": "KXNBAPTS-26DEC18CHISAS-SASVWEMBANYAMA1-25",
+      "title": "Victor Wembanyama: 25+ points",
+      "event_ticker": "KXNBAPTS-26DEC18CHISAS",
+      "yes_ask_cents": "79.0",
+      "no_ask_cents": "22.0",
+      "spread_cents": "1.0",
+      "volume_24h": "12470.62",
+      "close_time": "2026-12-21T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC18OKCCHA-OKC4",
+      "title": "Oklahoma City wins by over 3.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18OKCCHA",
+      "yes_ask_cents": "53.0",
+      "no_ask_cents": "49.0",
+      "spread_cents": "2.0",
+      "volume_24h": "12174.46",
+      "close_time": "2026-12-21T00:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC18UTABOS-BOS13",
+      "title": "Boston wins by over 12.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18UTABOS",
+      "yes_ask_cents": "50.0",
+      "no_ask_cents": "51.0",
+      "spread_cents": "1.0",
+      "volume_24h": "11328.29",
       "close_time": "2026-12-21T00:30:00Z"
     },
     {
-      "ticker": "KXNBAGAME-26DEC18SACNOP-SAC",
-      "title": "Sacramento wins",
-      "event_ticker": "KXNBAGAME-26DEC18SACNOP",
-      "yes_ask_cents": "27.0",
-      "no_ask_cents": "74.0",
+      "ticker": "KXNBAGAME-26DEC18ORLBKN-BKN",
+      "title": "Brooklyn wins",
+      "event_ticker": "KXNBAGAME-26DEC18ORLBKN",
+      "yes_ask_cents": "40.0",
+      "no_ask_cents": "61.0",
       "spread_cents": "1.0",
-      "volume_24h": "5101.32",
+      "volume_24h": "10436.44",
+      "close_time": "2026-12-21T00:30:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC18HOUMEM-MEM18",
+      "title": "Memphis wins by over 17.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18HOUMEM",
+      "yes_ask_cents": "5.0",
+      "no_ask_cents": "96.0",
+      "spread_cents": "1.0",
+      "volume_24h": "9836.3",
       "close_time": "2026-12-21T01:00:00Z"
     },
     {
-      "ticker": "KXNBASPREAD-26DEC18LACMIA-MIA7",
-      "title": "Miami wins by over 6.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC18LACMIA",
-      "yes_ask_cents": "67.0",
-      "no_ask_cents": "34.0",
+      "ticker": "KXNBASPREAD-26DEC18GSWTOR-TOR20",
+      "title": "Toronto wins by over 19.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC18GSWTOR",
+      "yes_ask_cents": "6.0",
+      "no_ask_cents": "95.0",
       "spread_cents": "1.0",
-      "volume_24h": "5055.21",
+      "volume_24h": "9401.64",
+      "close_time": "2026-12-21T00:00:00Z"
+    },
+    {
+      "ticker": "KXNBASTL-26DEC18CLEDET-DETATHOMPSON9-2",
+      "title": "Ausar Thompson: 2+ steals",
+      "event_ticker": "KXNBASTL-26DEC18CLEDET",
+      "yes_ask_cents": "53.0",
+      "no_ask_cents": "48.0",
+      "spread_cents": "1.0",
+      "volume_24h": "9192.06",
+      "close_time": "2026-12-21T00:30:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC19LALDEN-DEN",
+      "title": "Denver wins",
+      "event_ticker": "KXNBAGAME-26DEC19LALDEN",
+      "yes_ask_cents": "52.0",
+      "no_ask_cents": "49.0",
+      "spread_cents": "1.0",
+      "volume_24h": "9066.2",
+      "close_time": "2026-12-22T02:00:00Z"
+    },
+    {
+      "ticker": "KXNBA2D-26DEC18LALMIN-LALAREAVES15",
+      "title": "Austin Reaves: Double Double",
+      "event_ticker": "KXNBA2D-26DEC18LALMIN",
+      "yes_ask_cents": "12.0",
+      "no_ask_cents": "89.0",
+      "spread_cents": "1.0",
+      "volume_24h": "8343.48",
       "close_time": "2026-12-21T01:00:00Z"
     }
   ],

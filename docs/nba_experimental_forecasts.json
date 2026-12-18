@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T13:52:41.089029+00:00",
+  "generated_utc": "2026-12-18T18:56:09.471897+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 36,
@@ -7,8 +7,8 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "model_book_disagree": 6,
-    "insufficient_edge": 15,
+    "model_book_disagree": 8,
+    "insufficient_edge": 13,
     "missing_exact_contract": 2,
     "contract_title_or_status_mismatch": 1,
     "missing_independent_projection_or_book": 14,
@@ -22,10 +22,10 @@
       "game": "Oklahoma City Thunder at Charlotte Hornets",
       "side": "home",
       "ESPN_FPI": 0.291,
-      "bookmaker_no_vig": 0.3923,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 39.0,
-      "observed_ask_size": 43592.01,
+      "bookmaker_no_vig": 0.4014,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 40.0,
+      "observed_ask_size": 82866.22,
       "decision": "model_book_disagree"
     },
     {
@@ -34,10 +34,10 @@
       "game": "Oklahoma City Thunder at Charlotte Hornets",
       "side": "away",
       "ESPN_FPI": 0.709,
-      "bookmaker_no_vig": 0.6077,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 63.0,
-      "observed_ask_size": 153064.17,
+      "bookmaker_no_vig": 0.5986,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 61.0,
+      "observed_ask_size": 118247.72,
       "decision": "model_book_disagree"
     },
     {
@@ -46,10 +46,10 @@
       "game": "New York Knicks at Washington Wizards",
       "side": "home",
       "ESPN_FPI": 0.275,
-      "bookmaker_no_vig": 0.304,
-      "bookmaker_provider": "DraftKings",
+      "bookmaker_no_vig": 0.3088,
+      "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 31.0,
-      "observed_ask_size": 41883.79,
+      "observed_ask_size": 187593.79,
       "decision": "insufficient_edge"
     },
     {
@@ -58,10 +58,10 @@
       "game": "New York Knicks at Washington Wizards",
       "side": "away",
       "ESPN_FPI": 0.725,
-      "bookmaker_no_vig": 0.696,
-      "bookmaker_provider": "DraftKings",
+      "bookmaker_no_vig": 0.6912,
+      "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 71.0,
-      "observed_ask_size": 28550.96,
+      "observed_ask_size": 129299.18,
       "decision": "insufficient_edge"
     },
     {
@@ -70,11 +70,11 @@
       "game": "Golden State Warriors at Toronto Raptors",
       "side": "home",
       "ESPN_FPI": 0.522,
-      "bookmaker_no_vig": 0.5077,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 51.0,
-      "observed_ask_size": 56722.48,
-      "decision": "insufficient_edge"
+      "bookmaker_no_vig": 0.4402,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 45.0,
+      "observed_ask_size": 317685.21,
+      "decision": "model_book_disagree"
     },
     {
       "ticker": "KXNBAGAME-26DEC18GSWTOR-GSW",
@@ -82,11 +82,11 @@
       "game": "Golden State Warriors at Toronto Raptors",
       "side": "away",
       "ESPN_FPI": 0.478,
-      "bookmaker_no_vig": 0.4923,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 50.0,
-      "observed_ask_size": 40178.54,
-      "decision": "insufficient_edge"
+      "bookmaker_no_vig": 0.5598,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 57.0,
+      "observed_ask_size": 3742.62,
+      "decision": "model_book_disagree"
     },
     {
       "ticker": "KXNBAGAME-26DEC18ORLBKN-BKN",
@@ -94,10 +94,10 @@
       "game": "Orlando Magic at Brooklyn Nets",
       "side": "home",
       "ESPN_FPI": 0.436,
-      "bookmaker_no_vig": 0.3855,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 39.0,
-      "observed_ask_size": 49765.76,
+      "bookmaker_no_vig": 0.3869,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 40.0,
+      "observed_ask_size": 100956.47,
       "decision": "insufficient_edge"
     },
     {
@@ -106,10 +106,10 @@
       "game": "Orlando Magic at Brooklyn Nets",
       "side": "away",
       "ESPN_FPI": 0.564,
-      "bookmaker_no_vig": 0.6145,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 63.0,
-      "observed_ask_size": 44429.84,
+      "bookmaker_no_vig": 0.6131,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 62.0,
+      "observed_ask_size": 101552.76,
       "decision": "insufficient_edge"
     },
     {
@@ -119,9 +119,9 @@
       "side": "home",
       "ESPN_FPI": 0.598,
       "bookmaker_no_vig": 0.5033,
-      "bookmaker_provider": "DraftKings",
+      "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 51.0,
-      "observed_ask_size": 28045.53,
+      "observed_ask_size": 119328.04,
       "decision": "model_book_disagree"
     },
     {
@@ -131,9 +131,9 @@
       "side": "away",
       "ESPN_FPI": 0.402,
       "bookmaker_no_vig": 0.4967,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 51.0,
-      "observed_ask_size": 45504.58,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 50.0,
+      "observed_ask_size": 160415.44,
       "decision": "model_book_disagree"
     },
     {
@@ -142,10 +142,10 @@
       "game": "LA Clippers at Miami Heat",
       "side": "home",
       "ESPN_FPI": 0.788,
-      "bookmaker_no_vig": 0.7912,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 82.0,
-      "observed_ask_size": 43142.56,
+      "bookmaker_no_vig": 0.776,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 79.0,
+      "observed_ask_size": 94852.39,
       "decision": "insufficient_edge"
     },
     {
@@ -154,10 +154,10 @@
       "game": "Houston Rockets at Memphis Grizzlies",
       "side": "home",
       "ESPN_FPI": 0.419,
-      "bookmaker_no_vig": 0.3652,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 37.0,
-      "observed_ask_size": 30625.64,
+      "bookmaker_no_vig": 0.3466,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 35.0,
+      "observed_ask_size": 288881.67,
       "decision": "insufficient_edge"
     },
     {
@@ -166,10 +166,10 @@
       "game": "Houston Rockets at Memphis Grizzlies",
       "side": "away",
       "ESPN_FPI": 0.581,
-      "bookmaker_no_vig": 0.6348,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 65.0,
-      "observed_ask_size": 148.44,
+      "bookmaker_no_vig": 0.6534,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 67.0,
+      "observed_ask_size": 72122.71,
       "decision": "insufficient_edge"
     },
     {
@@ -178,10 +178,10 @@
       "game": "Phoenix Suns at Milwaukee Bucks",
       "side": "home",
       "ESPN_FPI": 0.276,
-      "bookmaker_no_vig": 0.3313,
-      "bookmaker_provider": "DraftKings",
+      "bookmaker_no_vig": 0.3242,
+      "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 32.0,
-      "observed_ask_size": 448.81,
+      "observed_ask_size": 29355.2,
       "decision": "insufficient_edge"
     },
     {
@@ -190,10 +190,10 @@
       "game": "Phoenix Suns at Milwaukee Bucks",
       "side": "away",
       "ESPN_FPI": 0.724,
-      "bookmaker_no_vig": 0.6687,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 69.0,
-      "observed_ask_size": 1741.12,
+      "bookmaker_no_vig": 0.6758,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 70.0,
+      "observed_ask_size": 4637.23,
       "decision": "insufficient_edge"
     },
     {
@@ -202,10 +202,10 @@
       "game": "Los Angeles Lakers at Minnesota Timberwolves",
       "side": "home",
       "ESPN_FPI": 0.694,
-      "bookmaker_no_vig": 0.5514,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 56.0,
-      "observed_ask_size": 31700.38,
+      "bookmaker_no_vig": 0.5824,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 59.0,
+      "observed_ask_size": 68664.71,
       "decision": "model_book_disagree"
     },
     {
@@ -214,10 +214,10 @@
       "game": "Los Angeles Lakers at Minnesota Timberwolves",
       "side": "away",
       "ESPN_FPI": 0.306,
-      "bookmaker_no_vig": 0.4486,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 45.0,
-      "observed_ask_size": 46143.06,
+      "bookmaker_no_vig": 0.4176,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 43.0,
+      "observed_ask_size": 50159.72,
       "decision": "model_book_disagree"
     },
     {
@@ -226,10 +226,10 @@
       "game": "Sacramento Kings at New Orleans Pelicans",
       "side": "home",
       "ESPN_FPI": 0.709,
-      "bookmaker_no_vig": 0.7389,
-      "bookmaker_provider": "DraftKings",
+      "bookmaker_no_vig": 0.7254,
+      "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 74.0,
-      "observed_ask_size": 29612.02,
+      "observed_ask_size": 93556.17,
       "decision": "insufficient_edge"
     },
     {
@@ -238,10 +238,10 @@
       "game": "Sacramento Kings at New Orleans Pelicans",
       "side": "away",
       "ESPN_FPI": 0.291,
-      "bookmaker_no_vig": 0.2611,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 27.0,
-      "observed_ask_size": 29208.44,
+      "bookmaker_no_vig": 0.2746,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 28.0,
+      "observed_ask_size": 154104.64,
       "decision": "insufficient_edge"
     },
     {
@@ -250,10 +250,10 @@
       "game": "Chicago Bulls at San Antonio Spurs",
       "side": "home",
       "ESPN_FPI": 0.876,
-      "bookmaker_no_vig": 0.8234,
-      "bookmaker_provider": "DraftKings",
+      "bookmaker_no_vig": 0.823,
+      "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 84.0,
-      "observed_ask_size": 39100.83,
+      "observed_ask_size": 972.22,
       "decision": "insufficient_edge"
     },
     {
@@ -262,10 +262,10 @@
       "game": "Chicago Bulls at San Antonio Spurs",
       "side": "away",
       "ESPN_FPI": 0.124,
-      "bookmaker_no_vig": 0.1766,
-      "bookmaker_provider": "DraftKings",
+      "bookmaker_no_vig": 0.177,
+      "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 17.0,
-      "observed_ask_size": 33392.89,
+      "observed_ask_size": 702.15,
       "decision": "insufficient_edge"
     }
   ],
