@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T00:35:47.104836+00:00",
+  "generated_utc": "2026-12-18T06:35:35.536740+00:00",
   "source_available": true,
   "source": "ESPN public NFL scoreboard and game summary; Kalshi public market API",
   "scoreboard_days_succeeded": 4,
@@ -11,9 +11,9 @@
   "minimum_illustrative_edge_cents": 8.0,
   "fee_assumption_cents": 3.0,
   "rejected_reasons": {
-    "outside_pregame_window": 2,
     "insufficient_edge": 20,
-    "model_book_disagree": 6
+    "model_book_disagree": 8,
+    "outside_pregame_window": 1
   },
   "signals": [],
   "audited": [
@@ -22,10 +22,10 @@
       "game": "Seattle Seahawks at Philadelphia Eagles",
       "side": "home",
       "ESPN_FPI": 0.114,
-      "bookmaker_no_vig": 0.1676,
+      "bookmaker_no_vig": 0.1674,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 16.0,
-      "top_ask_depth": 1987573.87,
+      "top_ask_depth": 1623493.41,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -34,10 +34,10 @@
       "game": "Seattle Seahawks at Philadelphia Eagles",
       "side": "away",
       "ESPN_FPI": 0.885,
-      "bookmaker_no_vig": 0.8324,
+      "bookmaker_no_vig": 0.8326,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 85.0,
-      "top_ask_depth": 1354541.84,
+      "top_ask_depth": 2860915.41,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -48,8 +48,8 @@
       "ESPN_FPI": 0.602,
       "bookmaker_no_vig": 0.5912,
       "bookmaker_provider": "DraftKings",
-      "kalshi_yes_ask_cents": 60.0,
-      "top_ask_depth": 1139617.41,
+      "kalshi_yes_ask_cents": 61.0,
+      "top_ask_depth": 3286856.69,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -60,8 +60,8 @@
       "ESPN_FPI": 0.395,
       "bookmaker_no_vig": 0.4088,
       "bookmaker_provider": "DraftKings",
-      "kalshi_yes_ask_cents": 41.0,
-      "top_ask_depth": 3158023.35,
+      "kalshi_yes_ask_cents": 40.0,
+      "top_ask_depth": 3149432.32,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -70,10 +70,10 @@
       "game": "Miami Dolphins at Green Bay Packers",
       "side": "home",
       "ESPN_FPI": 0.871,
-      "bookmaker_no_vig": 0.8619,
+      "bookmaker_no_vig": 0.8624,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 89.0,
-      "top_ask_depth": 146812.44,
+      "top_ask_depth": 182079.05,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -82,10 +82,10 @@
       "game": "Miami Dolphins at Green Bay Packers",
       "side": "away",
       "ESPN_FPI": 0.128,
-      "bookmaker_no_vig": 0.1381,
+      "bookmaker_no_vig": 0.1376,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 12.0,
-      "top_ask_depth": 541351.32,
+      "top_ask_depth": 608933.23,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -97,7 +97,7 @@
       "bookmaker_no_vig": 0.4834,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 49.0,
-      "top_ask_depth": 304116.13,
+      "top_ask_depth": 563464.95,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -109,7 +109,7 @@
       "bookmaker_no_vig": 0.5166,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 52.0,
-      "top_ask_depth": 40111.48,
+      "top_ask_depth": 37562.27,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -118,10 +118,10 @@
       "game": "Cleveland Browns at New York Giants",
       "side": "home",
       "ESPN_FPI": 0.622,
-      "bookmaker_no_vig": 0.5766,
+      "bookmaker_no_vig": 0.5783,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 59.0,
-      "top_ask_depth": 29639.75,
+      "top_ask_depth": 25325.02,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -130,10 +130,10 @@
       "game": "Cleveland Browns at New York Giants",
       "side": "away",
       "ESPN_FPI": 0.375,
-      "bookmaker_no_vig": 0.4234,
+      "bookmaker_no_vig": 0.4217,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 42.0,
-      "top_ask_depth": 867098.95,
+      "top_ask_depth": 1678321.06,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -145,7 +145,7 @@
       "bookmaker_no_vig": 0.5553,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 58.0,
-      "top_ask_depth": 678613.26,
+      "top_ask_depth": 1479905.6,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "model_book_disagree"
     },
@@ -156,8 +156,8 @@
       "ESPN_FPI": 0.323,
       "bookmaker_no_vig": 0.4447,
       "bookmaker_provider": "DraftKings",
-      "kalshi_yes_ask_cents": 43.0,
-      "top_ask_depth": 529341.0,
+      "kalshi_yes_ask_cents": 44.0,
+      "top_ask_depth": 1422151.46,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "model_book_disagree"
     },
@@ -166,10 +166,10 @@
       "game": "New Orleans Saints at Tampa Bay Buccaneers",
       "side": "home",
       "ESPN_FPI": 0.775,
-      "bookmaker_no_vig": 0.736,
+      "bookmaker_no_vig": 0.7366,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 74.0,
-      "top_ask_depth": 482831.67,
+      "top_ask_depth": 760641.03,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -178,10 +178,10 @@
       "game": "New Orleans Saints at Tampa Bay Buccaneers",
       "side": "away",
       "ESPN_FPI": 0.224,
-      "bookmaker_no_vig": 0.264,
+      "bookmaker_no_vig": 0.2634,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 28.0,
-      "top_ask_depth": 414596.7,
+      "top_ask_depth": 124422.79,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -193,7 +193,7 @@
       "bookmaker_no_vig": 0.6859,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 71.0,
-      "top_ask_depth": 437726.18,
+      "top_ask_depth": 636074.97,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "model_book_disagree"
     },
@@ -204,8 +204,8 @@
       "ESPN_FPI": 0.221,
       "bookmaker_no_vig": 0.3141,
       "bookmaker_provider": "DraftKings",
-      "kalshi_yes_ask_cents": 31.0,
-      "top_ask_depth": 515941.37,
+      "kalshi_yes_ask_cents": 30.0,
+      "top_ask_depth": 200130.5,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "model_book_disagree"
     },
@@ -217,7 +217,7 @@
       "bookmaker_no_vig": 0.3721,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 38.0,
-      "top_ask_depth": 551461.33,
+      "top_ask_depth": 1661821.9,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -229,7 +229,7 @@
       "bookmaker_no_vig": 0.6279,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 64.0,
-      "top_ask_depth": 681060.05,
+      "top_ask_depth": 1797584.18,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -241,7 +241,7 @@
       "bookmaker_no_vig": 0.6062,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 62.0,
-      "top_ask_depth": 409397.1,
+      "top_ask_depth": 99314.51,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -253,7 +253,7 @@
       "bookmaker_no_vig": 0.3938,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 40.0,
-      "top_ask_depth": 55118.31,
+      "top_ask_depth": 36170.54,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -265,7 +265,7 @@
       "bookmaker_no_vig": 0.3248,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 32.0,
-      "top_ask_depth": 399905.69,
+      "top_ask_depth": 7913.48,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -277,7 +277,7 @@
       "bookmaker_no_vig": 0.6752,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 69.0,
-      "top_ask_depth": 77075.17,
+      "top_ask_depth": 103528.73,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -286,10 +286,10 @@
       "game": "Denver Broncos at Las Vegas Raiders",
       "side": "home",
       "ESPN_FPI": 0.172,
-      "bookmaker_no_vig": 0.2777,
+      "bookmaker_no_vig": 0.2771,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 26.0,
-      "top_ask_depth": 98027.77,
+      "top_ask_depth": 119056.47,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "model_book_disagree"
     },
@@ -298,10 +298,10 @@
       "game": "Denver Broncos at Las Vegas Raiders",
       "side": "away",
       "ESPN_FPI": 0.826,
-      "bookmaker_no_vig": 0.7223,
+      "bookmaker_no_vig": 0.7229,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 74.0,
-      "top_ask_depth": 46376.33,
+      "top_ask_depth": 36654.09,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "model_book_disagree"
     },
@@ -313,7 +313,7 @@
       "bookmaker_no_vig": 0.6492,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 66.0,
-      "top_ask_depth": 620892.93,
+      "top_ask_depth": 631979.4,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -325,9 +325,33 @@
       "bookmaker_no_vig": 0.3508,
       "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 35.0,
-      "top_ask_depth": 624771.11,
+      "top_ask_depth": 617175.04,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
+      "game": "Detroit Lions at Minnesota Vikings",
+      "side": "home",
+      "ESPN_FPI": 0.499,
+      "bookmaker_no_vig": 0.6468,
+      "bookmaker_provider": "DraftKings",
+      "kalshi_yes_ask_cents": 66.0,
+      "top_ask_depth": 1698.96,
+      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
+      "decision": "model_book_disagree"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC20DETMIN-DET",
+      "game": "Detroit Lions at Minnesota Vikings",
+      "side": "away",
+      "ESPN_FPI": 0.497,
+      "bookmaker_no_vig": 0.3532,
+      "bookmaker_provider": "DraftKings",
+      "kalshi_yes_ask_cents": 35.0,
+      "top_ask_depth": 571799.21,
+      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
+      "decision": "model_book_disagree"
     }
   ]
 }
