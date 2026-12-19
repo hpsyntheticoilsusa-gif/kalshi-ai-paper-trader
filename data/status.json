@@ -1,7 +1,7 @@
 {
-  "last_scan_utc": "2026-12-19T18:24:54.262925+00:00",
+  "last_scan_utc": "2026-12-19T21:31:12.810083+00:00",
   "fetched": 120000,
-  "passing_filters": 7166,
+  "passing_filters": 6890,
   "pages_fetched": 120,
   "discovery_cap_markets": 120000,
   "more_pages_possible": true,
@@ -19,7 +19,7 @@
       "stop": "page_cap"
     }
   },
-  "saved_filtered_markets": 7166,
+  "saved_filtered_markets": 6890,
   "paper_trades": 1,
   "note": "EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.",
   "settled_trades": 1,
@@ -31,12 +31,17 @@
   "realized_bankroll_cents": 100084.0,
   "settled_brier": 0.09425,
   "forecast_inputs": 0,
+  "sports_contracts_audited": {
+    "nfl": 28,
+    "nba": 8
+  },
+  "sports_forward_observations": 36,
   "manual_forecast_inputs": 0,
   "experimental_forecast_inputs": 0,
   "nba_experimental_forecast_inputs": 0,
   "experimental_paper_trades": 0,
   "validated_paper_trades": 0,
-  "weather_research_observations": 618,
+  "weather_research_observations": 630,
   "new_weather_observations": 12,
   "verified_weather_signals": 0,
   "weather_paper_trades": 0,
@@ -46,5 +51,10 @@
   "weather_brier_score": 0.1624,
   "market_reference_brier_score": 0.0941,
   "weather_outcome_errors": 0,
-  "weather_validation": "Exploratory only: station/window/rounding and calibration not verified; correlated contracts are NOT independent observations"
+  "weather_validation": "Exploratory only: station/window/rounding and calibration not verified; correlated contracts are NOT independent observations",
+  "weather_representative_city_days": 135,
+  "weather_city_day_brier": 0.1895,
+  "weather_city_day_market_brier": 0.1287,
+  "weather_brier_score_scope": "all finalized contracts; correlated brackets",
+  "weather_city_day_brier_scope": "one earliest contract per city-day"
 }
