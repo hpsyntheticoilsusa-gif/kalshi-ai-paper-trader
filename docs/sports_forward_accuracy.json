@@ -1,0 +1,98 @@
+{
+  "generated_utc": "2026-12-19T21:37:00.731143+00:00",
+  "observations": 36,
+  "leagues": {
+    "NFL": {
+      "unique_games": 14,
+      "finalized_games": 0,
+      "pending_games": 14,
+      "espn_brier": null,
+      "book_brier": null,
+      "espn_log_loss": null,
+      "book_log_loss": null,
+      "minimum_30_game_preliminary_sample": false,
+      "reliability_bins": [
+        {
+          "range": "0%\u201320%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "20%\u201340%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "40%\u201360%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "60%\u201380%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "80%\u2013100%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        }
+      ]
+    },
+    "NBA": {
+      "unique_games": 4,
+      "finalized_games": 0,
+      "pending_games": 4,
+      "espn_brier": null,
+      "book_brier": null,
+      "espn_log_loss": null,
+      "book_log_loss": null,
+      "minimum_30_game_preliminary_sample": false,
+      "reliability_bins": [
+        {
+          "range": "0%\u201320%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "20%\u201340%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "40%\u201360%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "60%\u201380%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        },
+        {
+          "range": "80%\u2013100%",
+          "count": 0,
+          "mean_model": null,
+          "observed_yes_rate": null
+        }
+      ]
+    }
+  },
+  "classification": "FORWARD_OBSERVATION_ONLY",
+  "calibration_validated": false,
+  "official_settlement_source_verified": false,
+  "warnings": [
+    "One deterministic earliest pregame contract per ESPN game; opposite teams are not independent samples.",
+    "Only final exact ticker YES/NO results are scored; source alignment remains unverified.",
+    "No benchmark execution, calibrated trading edge, or profitable strategy is established."
+  ]
+}
