@@ -1,5 +1,7 @@
 """Evaluate independently entered forecasts, log paper entries, settle via Kalshi public API. Never trade."""
-import csv,json,urllib.request,urllib.parse,pathlib,datetime,math,collections
+import csv,json,urllib.request,urllib.parse,pathlib,datetime,math,collections,re
+from nfl_experimental_forecasts import get_json,build_ticker,SUMMARY as NFL_SUMMARY
+from nba_experimental_forecasts import ticker_for,SUMMARY as NBA_SUMMARY
 ROOT=pathlib.Path(__file__).parent; DATA=ROOT/"data";DATA.mkdir(exist_ok=True)
 NOW=datetime.datetime.now(datetime.timezone.utc)
 FIELDS=["ticker","side","forecast_probability","ask_cents","quantity","entry_utc","source","rationale","market_close","status","result","net_pnl_cents","estimated_fees_cents"]
@@ -36,6 +38,74 @@ def metrics(journal):
 def quantity_for(price,depth,cash,risk):
     if not all(math.isfinite(x) for x in (price,depth,cash,risk)):return 0
     return max(0,min(math.floor(depth),math.floor(min(MAX_POSITION_CENTS,cash,MAX_OPEN_CENTS-risk)/(price+3))))
+def sport_key(ticker):
+    """One exposure per outright sports event, including opposite team tickers."""
+    if ticker.startswith(("KXNFLGAME-","KXNBAGAME-")):
+        return ticker.rsplit("-",1)[0]
+    return ticker
+
+def pregame_confirmed(ticker, reason, issued, now, fetch=get_json):
+    """Require the live independent schedule, precise ticker and unstarted status.
+    Market close can occur days after kickoff. Missing evidence fails closed.
+    """
+    if not ticker.startswith(("KXNFLGAME-","KXNBAGAME-")):
+        return True
+    eid=re.search(r"(?:^|;\s*)espn_event_id=(\d+)(?:;|$)",reason)
+    stamp=re.search(r"(?:^|;\s*)event_start_utc=([^;]+)(?:;|$)",reason)
+    if not eid or not stamp:return False
+    try:
+        start=datetime.datetime.fromisoformat(stamp.group(1).strip().replace("Z","+00:00"))
+        if start.tzinfo is None or not issued<start or not now<start:return False
+        nfl=ticker.startswith("KXNFLGAME-")
+        summary=fetch((NFL_SUMMARY if nfl else NBA_SUMMARY)+"?event="+eid.group(1))
+        header=summary["header"]
+        if str(header["id"])!=eid.group(1):return False
+        comp=header["competitions"][0]
+        if comp["status"]["type"]["name"]!="STATUS_SCHEDULED":return False
+        actual=datetime.datetime.fromisoformat(comp["date"].replace("Z","+00:00"))
+        if actual!=start or actual<=now:return False
+        teams={s["homeAway"]:s["team"]["abbreviation"] for s in comp["competitors"]}
+        builder=build_ticker if nfl else ticker_for
+        return ticker in {builder(actual,teams["away"],teams["home"],team) for team in teams.values()}
+    except (OSError,KeyError,ValueError,TypeError,IndexError,AttributeError,OverflowError):
+        return False
+
+def options_for(ticker,p,yes,no,source):
+    # Generator probabilities are lower bounds for YES, NOT calibrated point
+    # estimates. Their complements are upper bounds on NO; never trade those.
+    if ticker.startswith(("KXNFLGAME-","KXNBAGAME-")) and source.startswith("EXPERIMENTAL ESPN"):
+        return [("yes",p,yes)]
+    return [("yes",p,yes),("no",1-p,no)]
+
+def archive_sports_observations():
+    """Preserve first contemporaneous mapped observation per ticker for later scoring.
+    Rejections are observations, not orders or forecasts admitted to the engine."""
+    dest=DATA/"sports_forecast_observations.csv"
+    fields=["ticker","observed_utc","event_start_utc","espn_game_id","espn_probability","book_probability","book_provider","yes_ask_cents","ask_depth","decision"]
+    history={r["ticker"]:r for r in (rows(dest) if dest.exists() else [])}
+    counts={}
+    for league in ("nfl","nba"):
+        path=ROOT/"docs"/(league+"_experimental_forecasts.json")
+        if not path.exists():continue
+        report=json.loads(path.read_text(encoding="utf-8"))
+        counts[league]=len(report.get("audited",[]))
+        for a in report.get("audited",[]):
+            ticker=a.get("ticker")
+            if not ticker or ticker in history or not a.get("espn_game_id") or not a.get("event_start_utc"):continue
+            try:
+                observed=datetime.datetime.fromisoformat(report["generated_utc"].replace("Z","+00:00"))
+                start=datetime.datetime.fromisoformat(a["event_start_utc"].replace("Z","+00:00"))
+                if not observed<start:continue
+            except (ValueError,TypeError,KeyError):continue
+            history[ticker]={"ticker":ticker,"observed_utc":report["generated_utc"],
+                "event_start_utc":a["event_start_utc"],"espn_game_id":a["espn_game_id"],
+                "espn_probability":a["ESPN_FPI"],"book_probability":a["bookmaker_no_vig"],
+                "book_provider":a["bookmaker_provider"],
+                "yes_ask_cents":a.get("kalshi_yes_ask_cents",a.get("yes_ask_cents")),
+                "ask_depth":a.get("top_ask_depth",a.get("observed_ask_size")),"decision":a["decision"]}
+    write(dest,fields,sorted(history.values(),key=lambda x:(x["observed_utc"],x["ticker"])))
+    return counts,len(history)
+
 def run():
     fpath=DATA/"forecasts.csv"; jpath=DATA/"paper_trades.csv"
     manual_forecasts=rows(fpath) if fpath.exists() else []
@@ -57,16 +127,20 @@ def run():
             if t.tzinfo is None or t>NOW or (NOW-t).total_seconds()>7200 or not .01<=p<=.99:continue
         except (ValueError,TypeError):continue
         # Conservative policy: no duplicate positions per ticker, no retrospective signals.
-        if any(x["ticker"]==ticker for x in journal):continue
+        if any(sport_key(x["ticker"])==sport_key(ticker) for x in journal):continue
         try:
             m=market(ticker)
-            if m.get("status") not in ("active","open"):continue
+            if m.get("ticker")!=ticker or m.get("status") not in ("active","open"):continue
+            now=datetime.datetime.now(datetime.timezone.utc)
+            if not pregame_confirmed(ticker,reason,t,now):
+                print("Skipped forecast",ticker,"unverified or started sports event")
+                continue
             close=datetime.datetime.fromisoformat(m["close_time"].replace("Z","+00:00"))
             if close<=NOW+datetime.timedelta(hours=1):continue
             occurrence=m.get("occurrence_datetime")
             if occurrence and datetime.datetime.fromisoformat(occurrence.replace("Z","+00:00"))<=NOW:continue
             yes=numeric(m,"yes_ask");no=numeric(m,"no_ask")
-            options=[("yes",p,yes),("no",1-p,no)]
+            options=options_for(ticker,p,yes,no,source)
             # Simple conservative fees estimate (not an exact Kalshi fee quote): 3 cents / contract round trip.
             eligible=[(s,prob,price,prob*100-price-3) for s,prob,price in options if price is not None and 1<=price<=99]
             if not eligible:continue
@@ -76,7 +150,7 @@ def run():
             state=metrics(journal)
             qty=quantity_for(price,depth,state["available_cash_cents"],state["open_risk_cents"])
             if qty<1:continue
-            journal.append({"ticker":ticker,"side":side,"forecast_probability":round(prob,4),"ask_cents":price,"quantity":qty,"entry_utc":NOW.isoformat(),"source":source,"rationale":reason,"market_close":m["close_time"],"status":"OPEN","result":"","net_pnl_cents":"","estimated_fees_cents":3*qty})
+            journal.append({"ticker":ticker,"side":side,"forecast_probability":round(prob,4),"ask_cents":price,"quantity":qty,"entry_utc":now.isoformat(),"source":source,"rationale":reason,"market_close":m["close_time"],"status":"OPEN","result":"","net_pnl_cents":"","estimated_fees_cents":3*qty})
         except (OSError,KeyError,ValueError,TimeoutError) as e:
             print("Skipped forecast",ticker,type(e).__name__)
     for x in journal:
@@ -96,7 +170,9 @@ def run():
     settled=[x for x in journal if x["status"]=="SETTLED"]
     statuspath=DATA/"status.json"
     state=json.loads(statuspath.read_text()) if statuspath.exists() else {}
+    sports_counts,sports_history=archive_sports_observations()
     state.update(metrics(journal),forecast_inputs=len(forecasts),
+                 sports_contracts_audited=sports_counts,sports_forward_observations=sports_history,
                  manual_forecast_inputs=len(manual_forecasts),
                  experimental_forecast_inputs=len(experimental_forecasts)+len(nba_forecasts),
                  nba_experimental_forecast_inputs=len(nba_forecasts),

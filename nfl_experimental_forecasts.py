@@ -199,6 +199,7 @@ def main():
                     depth = 0
                 choice, why = one_side_projection(fpi[side], bookmaker[side], ask, depth)
                 item = {"ticker": ticker, "game": event.get("name"), "side": side,
+                        "espn_game_id": game_id, "event_start_utc": kickoff.isoformat(),
                         "ESPN_FPI": round(fpi[side], 4), "bookmaker_no_vig": round(bookmaker[side], 4),
                         "bookmaker_provider": bookmaker["provider"],
                         "kalshi_yes_ask_cents": round(ask, 3) if math.isfinite(ask) else None,
@@ -221,7 +222,7 @@ def main():
     rows = []
     for signal in selected:
         rationale = (
-            f"EXPERIMENTAL ONLY; ESPN event {signal['source_event_id']}; "
+            f"EXPERIMENTAL ONLY; espn_event_id={signal['source_event_id']}; event_start_utc={signal['event_start_utc']}; "
             f"ESPN FPI {signal['ESPN_FPI']:.4f}; {signal['bookmaker_provider']} no-vig "
             f"{signal['bookmaker_no_vig']:.4f}; conservative minimum "
             f"{signal['probability']:.4f}; observed Kalshi YES ask "

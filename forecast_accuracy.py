@@ -44,6 +44,15 @@ def main():
        "caution":"Uncalibrated GFS hourly ensemble differs from Kalshi settlement stations/products. Market benchmark is normalized two-sided asks, not executable probability. City-days overlap across markets. Scores are exploratory, not a proven edge.",
        "reliability_bins":buckets}
     (DOCS/"forecast_accuracy.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
+    statuspath=DATA/"status.json"
+    if statuspath.exists():
+        status=json.loads(statuspath.read_text(encoding="utf-8"))
+        status.update(weather_representative_city_days=len(sample),
+                      weather_city_day_brier=report["model_brier"],
+                      weather_city_day_market_brier=report["rough_market_baseline_brier"],
+                      weather_brier_score_scope="all finalized contracts; correlated brackets",
+                      weather_city_day_brier_scope="one earliest contract per city-day")
+        statuspath.write_text(json.dumps(status,indent=2),encoding="utf-8")
     def display(v):return "Not available" if v is None else str(v)
     p='<section style="padding:16px;background:#21354b;border-radius:12px;margin:20px 0"><h2 id="forecast-accuracy">Forecast accuracy audit (Step 8B)</h2>'
     p+='<p>Finalized contracts: '+str(len(finalized))+'; representative city-days: '+str(len(sample))+'. Model Brier: '+display(report["model_brier"])+'; approximate market baseline Brier: '+display(report["rough_market_baseline_brier"])+'. Lower is better.</p>'

@@ -78,7 +78,7 @@ def main():
                 except (ValueError,TypeError):depth=0
                 result,why=one_side_projection(fpi[side],book[side],ask,depth)
                 audit={"ticker":ticker,"espn_game_id":eid,"game":game.get("name"),"side":side,
-                       "ESPN_FPI":round(fpi[side],4),"bookmaker_no_vig":round(book[side],4),
+                       "event_start_utc":tip.isoformat(),"ESPN_FPI":round(fpi[side],4),"bookmaker_no_vig":round(book[side],4),
                        "bookmaker_provider":book["provider"],
                        "yes_ask_cents":round(ask,3) if math.isfinite(ask) else None,
                        "observed_ask_size":depth,"decision":why or "EXPERIMENTAL_FORECAST"}
@@ -93,7 +93,7 @@ def main():
     chosen.sort(key=lambda c:(-c["estimated_net_edge_cents"],c["ticker"]))
     records=[]
     for c in chosen:
-        reason=("EXPERIMENTAL ONLY; exact ESPN game "+c["espn_game_id"]+
+        reason=("EXPERIMENTAL ONLY; espn_event_id="+c["espn_game_id"]+"; event_start_utc="+c["event_start_utc"]+
                 "; ESPN FPI "+str(c["ESPN_FPI"])+"; "+c["bookmaker_provider"]+
                 " no-vig "+str(c["bookmaker_no_vig"])+
                 "; conservative probability "+str(round(c["probability"],4))+
