@@ -7,6 +7,8 @@ on:
       - 'nba_experimental_forecasts.py'
       - 'paper_engine.py'
       - 'test_sports_pregame_gate.py'
+      - 'sports_forward_score.py'
+      - 'test_sports_forward_score.py'
       - 'test_nfl_research.py'
       - '.github/workflows/scan.yml'
       - '.github/workflows/nfl-checks.yml'
@@ -22,7 +24,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify NFL observation gate
-        run: python -m unittest -v test_nfl_research.py test_nfl_experimental_forecasts.py test_nba_experimental_forecasts.py test_paper_accounting.py test_paper_performance.py test_sports_pregame_gate.py
+        run: python -m unittest -v test_nfl_research.py test_nfl_experimental_forecasts.py test_nba_experimental_forecasts.py test_paper_accounting.py test_paper_performance.py test_sports_pregame_gate.py test_sports_forward_score.py
       - name: Generate NFL observation report
         run: python nfl_research.py
       - name: Assert no paper trades or actionable picks
