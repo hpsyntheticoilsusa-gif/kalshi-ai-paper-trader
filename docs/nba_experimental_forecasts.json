@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T16:46:46.528264+00:00",
+  "generated_utc": "2026-12-22T21:58:56.984608+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 23,
@@ -7,9 +7,10 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "insufficient_edge": 6,
+    "insufficient_edge": 8,
+    "model_book_disagree": 2,
     "missing_independent_projection_or_book": 15,
-    "outside_pregame_window": 5
+    "outside_pregame_window": 3
   },
   "signals": [],
   "audited": [
@@ -23,7 +24,7 @@
       "bookmaker_no_vig": 0.5176,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 52.0,
-      "observed_ask_size": 15612.73,
+      "observed_ask_size": 235027.66,
       "decision": "insufficient_edge"
     },
     {
@@ -36,7 +37,7 @@
       "bookmaker_no_vig": 0.4824,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 50.0,
-      "observed_ask_size": 736.27,
+      "observed_ask_size": 270803.87,
       "decision": "insufficient_edge"
     },
     {
@@ -46,10 +47,10 @@
       "side": "home",
       "event_start_utc": "2026-12-23T01:00:00+00:00",
       "ESPN_FPI": 0.518,
-      "bookmaker_no_vig": 0.5273,
+      "bookmaker_no_vig": 0.5198,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 53.0,
-      "observed_ask_size": 100.0,
+      "observed_ask_size": 305358.03,
       "decision": "insufficient_edge"
     },
     {
@@ -59,10 +60,10 @@
       "side": "away",
       "event_start_utc": "2026-12-23T01:00:00+00:00",
       "ESPN_FPI": 0.482,
-      "bookmaker_no_vig": 0.4727,
+      "bookmaker_no_vig": 0.4802,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 48.0,
-      "observed_ask_size": 74630.78,
+      "observed_ask_size": 111788.61,
       "decision": "insufficient_edge"
     },
     {
@@ -71,12 +72,12 @@
       "game": "Dallas Mavericks at Golden State Warriors",
       "side": "home",
       "event_start_utc": "2026-12-23T03:30:00+00:00",
-      "ESPN_FPI": 0.592,
-      "bookmaker_no_vig": 0.5738,
+      "ESPN_FPI": 0.515,
+      "bookmaker_no_vig": 0.4311,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 59.0,
-      "observed_ask_size": 69870.52,
-      "decision": "insufficient_edge"
+      "yes_ask_cents": 44.0,
+      "observed_ask_size": 118172.09,
+      "decision": "model_book_disagree"
     },
     {
       "ticker": "KXNBAGAME-26DEC22DALGSW-DAL",
@@ -84,11 +85,63 @@
       "game": "Dallas Mavericks at Golden State Warriors",
       "side": "away",
       "event_start_utc": "2026-12-23T03:30:00+00:00",
-      "ESPN_FPI": 0.408,
-      "bookmaker_no_vig": 0.4262,
+      "ESPN_FPI": 0.485,
+      "bookmaker_no_vig": 0.5689,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 42.0,
-      "observed_ask_size": 25757.47,
+      "yes_ask_cents": 58.0,
+      "observed_ask_size": 166455.32,
+      "decision": "model_book_disagree"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC25SASNYK-NYK",
+      "espn_game_id": "401909097",
+      "game": "San Antonio Spurs at New York Knicks",
+      "side": "home",
+      "event_start_utc": "2026-12-25T17:00:00+00:00",
+      "ESPN_FPI": 0.392,
+      "bookmaker_no_vig": 0.412,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 39.0,
+      "observed_ask_size": 251.04,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC25SASNYK-SAS",
+      "espn_game_id": "401909097",
+      "game": "San Antonio Spurs at New York Knicks",
+      "side": "away",
+      "event_start_utc": "2026-12-25T17:00:00+00:00",
+      "ESPN_FPI": 0.608,
+      "bookmaker_no_vig": 0.588,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 62.0,
+      "observed_ask_size": 1602.24,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
+      "espn_game_id": "401909098",
+      "game": "Miami Heat at Boston Celtics",
+      "side": "home",
+      "event_start_utc": "2026-12-25T19:30:00+00:00",
+      "ESPN_FPI": 0.712,
+      "bookmaker_no_vig": 0.6701,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 67.0,
+      "observed_ask_size": 748.81,
+      "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC25MIABOS-MIA",
+      "espn_game_id": "401909098",
+      "game": "Miami Heat at Boston Celtics",
+      "side": "away",
+      "event_start_utc": "2026-12-25T19:30:00+00:00",
+      "ESPN_FPI": 0.288,
+      "bookmaker_no_vig": 0.3299,
+      "bookmaker_provider": "Draft Kings",
+      "yes_ask_cents": 35.0,
+      "observed_ask_size": 1695.12,
       "decision": "insufficient_edge"
     }
   ],
