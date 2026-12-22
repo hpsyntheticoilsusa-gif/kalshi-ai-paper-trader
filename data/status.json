@@ -1,7 +1,7 @@
 {
-  "last_scan_utc": "2026-12-21T18:56:11.044752+00:00",
+  "last_scan_utc": "2026-12-22T01:24:00.312375+00:00",
   "fetched": 120000,
-  "passing_filters": 5948,
+  "passing_filters": 7233,
   "pages_fetched": 120,
   "discovery_cap_markets": 120000,
   "more_pages_possible": true,
@@ -19,7 +19,7 @@
       "stop": "page_cap"
     }
   },
-  "saved_filtered_markets": 5948,
+  "saved_filtered_markets": 7233,
   "paper_trades": 1,
   "note": "EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.",
   "settled_trades": 1,
@@ -33,9 +33,9 @@
   "forecast_inputs": 0,
   "sports_contracts_audited": {
     "nfl": 2,
-    "nba": 19
+    "nba": 3
   },
-  "sports_forward_observations": 72,
+  "sports_forward_observations": 74,
   "manual_forecast_inputs": 0,
   "experimental_forecast_inputs": 0,
   "nba_experimental_forecast_inputs": 0,
@@ -43,7 +43,7 @@
   "validated_paper_trades": 0,
   "sports_forward_scoring": {
     "NFL": {
-      "unique_games": 14,
+      "unique_games": 15,
       "finalized_games": 12,
       "espn_brier": 0.26584,
       "book_brier": 0.26256
