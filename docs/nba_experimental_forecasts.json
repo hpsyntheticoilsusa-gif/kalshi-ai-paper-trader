@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T17:18:22.044565+00:00",
+  "generated_utc": "2026-12-23T21:59:59.610819+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 28,
@@ -7,11 +7,12 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "insufficient_edge": 31,
+    "insufficient_edge": 33,
     "missing_exact_contract": 2,
-    "model_book_disagree": 6,
+    "model_book_disagree": 4,
     "contract_title_or_status_mismatch": 1,
-    "outside_pregame_window": 8
+    "missing_independent_projection_or_book": 2,
+    "outside_pregame_window": 6
   },
   "signals": [],
   "audited": [
@@ -21,11 +22,11 @@
       "game": "Detroit Pistons at Atlanta Hawks",
       "side": "home",
       "event_start_utc": "2026-12-24T00:00:00+00:00",
-      "ESPN_FPI": 0.514,
-      "bookmaker_no_vig": 0.5507,
+      "ESPN_FPI": 0.542,
+      "bookmaker_no_vig": 0.5475,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 57.0,
-      "observed_ask_size": 41306.6,
+      "observed_ask_size": 18650.59,
       "decision": "insufficient_edge"
     },
     {
@@ -34,11 +35,11 @@
       "game": "Detroit Pistons at Atlanta Hawks",
       "side": "away",
       "event_start_utc": "2026-12-24T00:00:00+00:00",
-      "ESPN_FPI": 0.486,
-      "bookmaker_no_vig": 0.4493,
+      "ESPN_FPI": 0.458,
+      "bookmaker_no_vig": 0.4525,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 44.0,
-      "observed_ask_size": 31489.72,
+      "observed_ask_size": 529924.73,
       "decision": "insufficient_edge"
     },
     {
@@ -48,10 +49,10 @@
       "side": "home",
       "event_start_utc": "2026-12-24T00:00:00+00:00",
       "ESPN_FPI": 0.631,
-      "bookmaker_no_vig": 0.5918,
+      "bookmaker_no_vig": 0.5996,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 61.0,
-      "observed_ask_size": 61099.86,
+      "observed_ask_size": 386464.93,
       "decision": "insufficient_edge"
     },
     {
@@ -61,10 +62,10 @@
       "side": "away",
       "event_start_utc": "2026-12-24T00:00:00+00:00",
       "ESPN_FPI": 0.369,
-      "bookmaker_no_vig": 0.4082,
+      "bookmaker_no_vig": 0.4004,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 40.0,
-      "observed_ask_size": 337212.79,
+      "observed_ask_size": 460682.32,
       "decision": "insufficient_edge"
     },
     {
@@ -73,11 +74,11 @@
       "game": "Cleveland Cavaliers at Washington Wizards",
       "side": "home",
       "event_start_utc": "2026-12-24T00:00:00+00:00",
-      "ESPN_FPI": 0.355,
-      "bookmaker_no_vig": 0.2816,
+      "ESPN_FPI": 0.316,
+      "bookmaker_no_vig": 0.2596,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 30.0,
-      "observed_ask_size": 55878.35,
+      "yes_ask_cents": 26.0,
+      "observed_ask_size": 4787.36,
       "decision": "insufficient_edge"
     },
     {
@@ -86,11 +87,11 @@
       "game": "Cleveland Cavaliers at Washington Wizards",
       "side": "away",
       "event_start_utc": "2026-12-24T00:00:00+00:00",
-      "ESPN_FPI": 0.645,
-      "bookmaker_no_vig": 0.7184,
+      "ESPN_FPI": 0.684,
+      "bookmaker_no_vig": 0.7404,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 72.0,
-      "observed_ask_size": 107454.76,
+      "yes_ask_cents": 75.0,
+      "observed_ask_size": 90353.18,
       "decision": "insufficient_edge"
     },
     {
@@ -100,10 +101,10 @@
       "side": "home",
       "event_start_utc": "2026-12-24T00:30:00+00:00",
       "ESPN_FPI": 0.768,
-      "bookmaker_no_vig": 0.7811,
+      "bookmaker_no_vig": 0.7902,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 81.0,
-      "observed_ask_size": 94738.13,
+      "observed_ask_size": 231481.69,
       "decision": "insufficient_edge"
     },
     {
@@ -113,10 +114,10 @@
       "side": "away",
       "event_start_utc": "2026-12-24T00:30:00+00:00",
       "ESPN_FPI": 0.232,
-      "bookmaker_no_vig": 0.2189,
+      "bookmaker_no_vig": 0.2098,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 21.0,
-      "observed_ask_size": 106116.14,
+      "yes_ask_cents": 20.0,
+      "observed_ask_size": 73755.73,
       "decision": "insufficient_edge"
     },
     {
@@ -125,11 +126,11 @@
       "game": "San Antonio Spurs at Brooklyn Nets",
       "side": "home",
       "event_start_utc": "2026-12-24T00:30:00+00:00",
-      "ESPN_FPI": 0.148,
-      "bookmaker_no_vig": 0.1907,
+      "ESPN_FPI": 0.168,
+      "bookmaker_no_vig": 0.1953,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 18.0,
-      "observed_ask_size": 298.05,
+      "yes_ask_cents": 19.0,
+      "observed_ask_size": 269003.14,
       "decision": "insufficient_edge"
     },
     {
@@ -138,11 +139,11 @@
       "game": "San Antonio Spurs at Brooklyn Nets",
       "side": "away",
       "event_start_utc": "2026-12-24T00:30:00+00:00",
-      "ESPN_FPI": 0.852,
-      "bookmaker_no_vig": 0.8093,
+      "ESPN_FPI": 0.832,
+      "bookmaker_no_vig": 0.8047,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 83.0,
-      "observed_ask_size": 255514.62,
+      "yes_ask_cents": 82.0,
+      "observed_ask_size": 324184.72,
       "decision": "insufficient_edge"
     },
     {
@@ -155,7 +156,7 @@
       "bookmaker_no_vig": 0.7446,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 76.0,
-      "observed_ask_size": 104.8,
+      "observed_ask_size": 94154.84,
       "decision": "insufficient_edge"
     },
     {
@@ -167,8 +168,8 @@
       "ESPN_FPI": 0.242,
       "bookmaker_no_vig": 0.2554,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 25.0,
-      "observed_ask_size": 2336.0,
+      "yes_ask_cents": 26.0,
+      "observed_ask_size": 217374.03,
       "decision": "insufficient_edge"
     },
     {
@@ -181,7 +182,7 @@
       "bookmaker_no_vig": 0.3417,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 35.0,
-      "observed_ask_size": 70297.87,
+      "observed_ask_size": 366709.29,
       "decision": "insufficient_edge"
     },
     {
@@ -194,7 +195,7 @@
       "bookmaker_no_vig": 0.6583,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 66.0,
-      "observed_ask_size": 63370.46,
+      "observed_ask_size": 9938.28,
       "decision": "insufficient_edge"
     },
     {
@@ -203,11 +204,11 @@
       "game": "Toronto Raptors at Memphis Grizzlies",
       "side": "home",
       "event_start_utc": "2026-12-24T01:00:00+00:00",
-      "ESPN_FPI": 0.658,
-      "bookmaker_no_vig": 0.6969,
+      "ESPN_FPI": 0.661,
+      "bookmaker_no_vig": 0.687,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 71.0,
-      "observed_ask_size": 64547.62,
+      "yes_ask_cents": 69.0,
+      "observed_ask_size": 641.21,
       "decision": "insufficient_edge"
     },
     {
@@ -216,11 +217,11 @@
       "game": "Toronto Raptors at Memphis Grizzlies",
       "side": "away",
       "event_start_utc": "2026-12-24T01:00:00+00:00",
-      "ESPN_FPI": 0.342,
-      "bookmaker_no_vig": 0.3031,
+      "ESPN_FPI": 0.339,
+      "bookmaker_no_vig": 0.313,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 31.0,
-      "observed_ask_size": 87940.16,
+      "yes_ask_cents": 32.0,
+      "observed_ask_size": 103256.74,
       "decision": "insufficient_edge"
     },
     {
@@ -229,12 +230,12 @@
       "game": "Minnesota Timberwolves at Milwaukee Bucks",
       "side": "home",
       "event_start_utc": "2026-12-24T01:00:00+00:00",
-      "ESPN_FPI": 0.138,
-      "bookmaker_no_vig": 0.2235,
+      "ESPN_FPI": 0.134,
+      "bookmaker_no_vig": 0.2018,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 21.0,
-      "observed_ask_size": 13115.72,
-      "decision": "model_book_disagree"
+      "yes_ask_cents": 19.0,
+      "observed_ask_size": 333409.54,
+      "decision": "insufficient_edge"
     },
     {
       "ticker": "KXNBAGAME-26DEC23MINMIL-MIN",
@@ -242,12 +243,12 @@
       "game": "Minnesota Timberwolves at Milwaukee Bucks",
       "side": "away",
       "event_start_utc": "2026-12-24T01:00:00+00:00",
-      "ESPN_FPI": 0.862,
-      "bookmaker_no_vig": 0.7765,
+      "ESPN_FPI": 0.866,
+      "bookmaker_no_vig": 0.7982,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 80.0,
-      "observed_ask_size": 77906.39,
-      "decision": "model_book_disagree"
+      "yes_ask_cents": 82.0,
+      "observed_ask_size": 146865.31,
+      "decision": "insufficient_edge"
     },
     {
       "ticker": "KXNBAGAME-26DEC23OKCNOP-NOP",
@@ -255,11 +256,11 @@
       "game": "Oklahoma City Thunder at New Orleans Pelicans",
       "side": "home",
       "event_start_utc": "2026-12-24T01:00:00+00:00",
-      "ESPN_FPI": 0.343,
-      "bookmaker_no_vig": 0.5088,
+      "ESPN_FPI": 0.238,
+      "bookmaker_no_vig": 0.4402,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 51.0,
-      "observed_ask_size": 47382.49,
+      "yes_ask_cents": 44.0,
+      "observed_ask_size": 147846.62,
       "decision": "model_book_disagree"
     },
     {
@@ -268,11 +269,11 @@
       "game": "Oklahoma City Thunder at New Orleans Pelicans",
       "side": "away",
       "event_start_utc": "2026-12-24T01:00:00+00:00",
-      "ESPN_FPI": 0.657,
-      "bookmaker_no_vig": 0.4912,
+      "ESPN_FPI": 0.762,
+      "bookmaker_no_vig": 0.5598,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 50.0,
-      "observed_ask_size": 914.48,
+      "yes_ask_cents": 57.0,
+      "observed_ask_size": 228848.14,
       "decision": "model_book_disagree"
     },
     {
@@ -281,11 +282,11 @@
       "game": "Indiana Pacers at Phoenix Suns",
       "side": "home",
       "event_start_utc": "2026-12-24T02:00:00+00:00",
-      "ESPN_FPI": 0.627,
-      "bookmaker_no_vig": 0.5514,
+      "ESPN_FPI": 0.624,
+      "bookmaker_no_vig": 0.5316,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 56.0,
-      "observed_ask_size": 71810.25,
+      "yes_ask_cents": 54.0,
+      "observed_ask_size": 87478.19,
       "decision": "model_book_disagree"
     },
     {
@@ -294,11 +295,11 @@
       "game": "Indiana Pacers at Phoenix Suns",
       "side": "away",
       "event_start_utc": "2026-12-24T02:00:00+00:00",
-      "ESPN_FPI": 0.373,
-      "bookmaker_no_vig": 0.4486,
+      "ESPN_FPI": 0.376,
+      "bookmaker_no_vig": 0.4684,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 45.0,
-      "observed_ask_size": 2398.57,
+      "yes_ask_cents": 47.0,
+      "observed_ask_size": 246.03,
       "decision": "model_book_disagree"
     },
     {
@@ -308,10 +309,10 @@
       "side": "home",
       "event_start_utc": "2026-12-24T03:00:00+00:00",
       "ESPN_FPI": 0.655,
-      "bookmaker_no_vig": 0.6082,
+      "bookmaker_no_vig": 0.5986,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 62.0,
-      "observed_ask_size": 239030.96,
+      "yes_ask_cents": 60.0,
+      "observed_ask_size": 176534.88,
       "decision": "insufficient_edge"
     },
     {
@@ -321,10 +322,10 @@
       "side": "away",
       "event_start_utc": "2026-12-24T03:00:00+00:00",
       "ESPN_FPI": 0.345,
-      "bookmaker_no_vig": 0.3918,
+      "bookmaker_no_vig": 0.4014,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 40.0,
-      "observed_ask_size": 163282.11,
+      "yes_ask_cents": 41.0,
+      "observed_ask_size": 218175.03,
       "decision": "insufficient_edge"
     },
     {
@@ -334,10 +335,10 @@
       "side": "home",
       "event_start_utc": "2026-12-24T03:00:00+00:00",
       "ESPN_FPI": 0.238,
-      "bookmaker_no_vig": 0.281,
+      "bookmaker_no_vig": 0.2992,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 29.0,
-      "observed_ask_size": 106048.78,
+      "yes_ask_cents": 30.0,
+      "observed_ask_size": 13491.9,
       "decision": "insufficient_edge"
     },
     {
@@ -347,10 +348,10 @@
       "side": "away",
       "event_start_utc": "2026-12-24T03:00:00+00:00",
       "ESPN_FPI": 0.762,
-      "bookmaker_no_vig": 0.719,
+      "bookmaker_no_vig": 0.7008,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 73.0,
-      "observed_ask_size": 36653.28,
+      "yes_ask_cents": 71.0,
+      "observed_ask_size": 69207.62,
       "decision": "insufficient_edge"
     },
     {
@@ -362,8 +363,8 @@
       "ESPN_FPI": 0.556,
       "bookmaker_no_vig": 0.6097,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 61.0,
-      "observed_ask_size": 53854.9,
+      "yes_ask_cents": 63.0,
+      "observed_ask_size": 38630.41,
       "decision": "insufficient_edge"
     },
     {
@@ -375,8 +376,8 @@
       "ESPN_FPI": 0.388,
       "bookmaker_no_vig": 0.412,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 38.0,
-      "observed_ask_size": 580.4,
+      "yes_ask_cents": 39.0,
+      "observed_ask_size": 5732.86,
       "decision": "insufficient_edge"
     },
     {
@@ -389,7 +390,7 @@
       "bookmaker_no_vig": 0.588,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 63.0,
-      "observed_ask_size": 5388.11,
+      "observed_ask_size": 6301.97,
       "decision": "insufficient_edge"
     },
     {
@@ -402,7 +403,7 @@
       "bookmaker_no_vig": 0.6701,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 67.0,
-      "observed_ask_size": 1057.21,
+      "observed_ask_size": 1914.81,
       "decision": "insufficient_edge"
     },
     {
@@ -415,7 +416,7 @@
       "bookmaker_no_vig": 0.3299,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 34.0,
-      "observed_ask_size": 476.0,
+      "observed_ask_size": 198.8,
       "decision": "insufficient_edge"
     },
     {
@@ -428,7 +429,7 @@
       "bookmaker_no_vig": 0.7238,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 71.0,
-      "observed_ask_size": 1524.37,
+      "observed_ask_size": 14651.97,
       "decision": "insufficient_edge"
     },
     {
@@ -440,8 +441,8 @@
       "ESPN_FPI": 0.284,
       "bookmaker_no_vig": 0.2762,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 30.0,
-      "observed_ask_size": 180.0,
+      "yes_ask_cents": 31.0,
+      "observed_ask_size": 1616.27,
       "decision": "insufficient_edge"
     },
     {
@@ -450,11 +451,11 @@
       "game": "Oklahoma City Thunder at Minnesota Timberwolves",
       "side": "home",
       "event_start_utc": "2026-12-26T01:00:00+00:00",
-      "ESPN_FPI": 0.642,
+      "ESPN_FPI": 0.654,
       "bookmaker_no_vig": 0.595,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 62.0,
-      "observed_ask_size": 3190.0,
+      "observed_ask_size": 3570.6,
       "decision": "insufficient_edge"
     },
     {
@@ -463,11 +464,11 @@
       "game": "Oklahoma City Thunder at Minnesota Timberwolves",
       "side": "away",
       "event_start_utc": "2026-12-26T01:00:00+00:00",
-      "ESPN_FPI": 0.358,
+      "ESPN_FPI": 0.346,
       "bookmaker_no_vig": 0.405,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 40.0,
-      "observed_ask_size": 1290.04,
+      "observed_ask_size": 2867.89,
       "decision": "insufficient_edge"
     },
     {
@@ -480,7 +481,7 @@
       "bookmaker_no_vig": 0.4868,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 47.0,
-      "observed_ask_size": 1431.3,
+      "observed_ask_size": 1384.54,
       "decision": "insufficient_edge"
     },
     {
@@ -493,7 +494,7 @@
       "bookmaker_no_vig": 0.5132,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 55.0,
-      "observed_ask_size": 1024.0,
+      "observed_ask_size": 778.37,
       "decision": "insufficient_edge"
     }
   ],
