@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-22T21:59:01.627292+00:00",
-  "observations": 88,
+  "generated_utc": "2026-12-23T02:20:17.345501+00:00",
+  "observations": 110,
   "leagues": {
     "NFL": {
-      "unique_games": 17,
+      "unique_games": 18,
       "finalized_games": 13,
-      "pending_games": 4,
+      "pending_games": 5,
       "espn_brier": 0.30202,
       "book_brier": 0.29438,
       "espn_log_loss": 0.82253,
@@ -45,9 +45,9 @@
       ]
     },
     "NBA": {
-      "unique_games": 28,
+      "unique_games": 38,
       "finalized_games": 23,
-      "pending_games": 5,
+      "pending_games": 15,
       "espn_brier": 0.19485,
       "book_brier": 0.19575,
       "espn_log_loss": 0.56766,

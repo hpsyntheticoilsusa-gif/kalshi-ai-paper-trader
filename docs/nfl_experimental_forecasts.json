@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T21:58:53.225312+00:00",
+  "generated_utc": "2026-12-23T02:20:06.879339+00:00",
   "source_available": true,
   "source": "ESPN public NFL scoreboard and game summary; Kalshi public market API",
   "scoreboard_days_succeeded": 4,
@@ -12,7 +12,7 @@
   "fee_assumption_cents": 3.0,
   "rejected_reasons": {
     "insufficient_edge": 6,
-    "outside_pregame_window": 1
+    "model_book_disagree": 2
   },
   "signals": [],
   "audited": [
@@ -23,10 +23,10 @@
       "espn_game_id": "401873140",
       "event_start_utc": "2026-12-25T01:15:00+00:00",
       "ESPN_FPI": 0.255,
-      "bookmaker_no_vig": 0.2477,
-      "bookmaker_provider": "Draft Kings",
+      "bookmaker_no_vig": 0.2459,
+      "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 25.0,
-      "top_ask_depth": 1542568.73,
+      "top_ask_depth": 1641422.77,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -37,10 +37,10 @@
       "espn_game_id": "401873140",
       "event_start_utc": "2026-12-25T01:15:00+00:00",
       "ESPN_FPI": 0.743,
-      "bookmaker_no_vig": 0.7523,
-      "bookmaker_provider": "Draft Kings",
+      "bookmaker_no_vig": 0.7541,
+      "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 76.0,
-      "top_ask_depth": 1162640.95,
+      "top_ask_depth": 1279088.49,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -52,9 +52,9 @@
       "event_start_utc": "2026-12-25T18:00:00+00:00",
       "ESPN_FPI": 0.606,
       "bookmaker_no_vig": 0.622,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 65.0,
-      "top_ask_depth": 80815.94,
+      "bookmaker_provider": "DraftKings",
+      "kalshi_yes_ask_cents": 64.0,
+      "top_ask_depth": 1819067.47,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -66,9 +66,9 @@
       "event_start_utc": "2026-12-25T18:00:00+00:00",
       "ESPN_FPI": 0.391,
       "bookmaker_no_vig": 0.378,
-      "bookmaker_provider": "Draft Kings",
-      "kalshi_yes_ask_cents": 36.0,
-      "top_ask_depth": 647632.28,
+      "bookmaker_provider": "DraftKings",
+      "kalshi_yes_ask_cents": 37.0,
+      "top_ask_depth": 503087.03,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -79,10 +79,10 @@
       "espn_game_id": "401873142",
       "event_start_utc": "2026-12-25T21:30:00+00:00",
       "ESPN_FPI": 0.403,
-      "bookmaker_no_vig": 0.3798,
-      "bookmaker_provider": "Draft Kings",
+      "bookmaker_no_vig": 0.3817,
+      "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 39.0,
-      "top_ask_depth": 690299.18,
+      "top_ask_depth": 670695.64,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
     },
@@ -93,12 +93,40 @@
       "espn_game_id": "401873142",
       "event_start_utc": "2026-12-25T21:30:00+00:00",
       "ESPN_FPI": 0.594,
-      "bookmaker_no_vig": 0.6202,
-      "bookmaker_provider": "Draft Kings",
+      "bookmaker_no_vig": 0.6183,
+      "bookmaker_provider": "DraftKings",
       "kalshi_yes_ask_cents": 63.0,
-      "top_ask_depth": 680850.28,
+      "top_ask_depth": 718201.39,
       "classification": "EXPERIMENTAL_RESEARCH_ONLY",
       "decision": "insufficient_edge"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC25LARSEA-SEA",
+      "game": "Los Angeles Rams at Seattle Seahawks",
+      "side": "home",
+      "espn_game_id": "401873143",
+      "event_start_utc": "2026-12-26T01:15:00+00:00",
+      "ESPN_FPI": 0.545,
+      "bookmaker_no_vig": 0.6318,
+      "bookmaker_provider": "DraftKings",
+      "kalshi_yes_ask_cents": 64.0,
+      "top_ask_depth": 349952.84,
+      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
+      "decision": "model_book_disagree"
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC25LARSEA-LAR",
+      "game": "Los Angeles Rams at Seattle Seahawks",
+      "side": "away",
+      "espn_game_id": "401873143",
+      "event_start_utc": "2026-12-26T01:15:00+00:00",
+      "ESPN_FPI": 0.452,
+      "bookmaker_no_vig": 0.3682,
+      "bookmaker_provider": "DraftKings",
+      "kalshi_yes_ask_cents": 37.0,
+      "top_ask_depth": 586505.72,
+      "classification": "EXPERIMENTAL_RESEARCH_ONLY",
+      "decision": "model_book_disagree"
     }
   ]
 }
