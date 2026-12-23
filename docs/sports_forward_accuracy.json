@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T02:20:17.345501+00:00",
-  "observations": 110,
+  "generated_utc": "2026-12-23T09:58:56.186251+00:00",
+  "observations": 123,
   "leagues": {
     "NFL": {
       "unique_games": 18,
@@ -45,13 +45,13 @@
       ]
     },
     "NBA": {
-      "unique_games": 38,
-      "finalized_games": 23,
-      "pending_games": 15,
-      "espn_brier": 0.19485,
-      "book_brier": 0.19575,
-      "espn_log_loss": 0.56766,
-      "book_log_loss": 0.57481,
+      "unique_games": 45,
+      "finalized_games": 26,
+      "pending_games": 19,
+      "espn_brier": 0.20571,
+      "book_brier": 0.20697,
+      "espn_log_loss": 0.59122,
+      "book_log_loss": 0.59846,
       "minimum_30_game_preliminary_sample": false,
       "reliability_bins": [
         {
@@ -68,9 +68,9 @@
         },
         {
           "range": "40%\u201360%",
-          "count": 4,
-          "mean_model": 0.52075,
-          "observed_yes_rate": 0.5
+          "count": 7,
+          "mean_model": 0.49586,
+          "observed_yes_rate": 0.57143
         },
         {
           "range": "60%\u201380%",

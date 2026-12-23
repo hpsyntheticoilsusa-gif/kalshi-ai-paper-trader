@@ -1,7 +1,7 @@
 {
-  "last_scan_utc": "2026-12-23T02:19:04.850283+00:00",
+  "last_scan_utc": "2026-12-23T09:57:48.186290+00:00",
   "fetched": 120000,
-  "passing_filters": 5964,
+  "passing_filters": 4464,
   "pages_fetched": 120,
   "discovery_cap_markets": 120000,
   "more_pages_possible": true,
@@ -19,7 +19,7 @@
       "stop": "page_cap"
     }
   },
-  "saved_filtered_markets": 5964,
+  "saved_filtered_markets": 4464,
   "paper_trades": 1,
   "note": "EXPERIMENTAL hypothesis-led paper simulations only; NO calibrated or validated edge. Assumed 3c per contract; displayed depth is not a guaranteed fill; series fee exceptions unverified. No exchange orders.",
   "settled_trades": 1,
@@ -33,9 +33,9 @@
   "forecast_inputs": 0,
   "sports_contracts_audited": {
     "nfl": 8,
-    "nba": 26
+    "nba": 37
   },
-  "sports_forward_observations": 110,
+  "sports_forward_observations": 123,
   "manual_forecast_inputs": 0,
   "experimental_forecast_inputs": 0,
   "nba_experimental_forecast_inputs": 0,
@@ -49,14 +49,14 @@
       "book_brier": 0.29438
     },
     "NBA": {
-      "unique_games": 38,
-      "finalized_games": 23,
-      "espn_brier": 0.19485,
-      "book_brier": 0.19575
+      "unique_games": 45,
+      "finalized_games": 26,
+      "espn_brier": 0.20571,
+      "book_brier": 0.20697
     }
   },
   "weather_research_observations": 654,
-  "new_weather_observations": 12,
+  "new_weather_observations": 0,
   "verified_weather_signals": 0,
   "weather_paper_trades": 0,
   "forecast_calibration": "NOT MEASURED: no verified station settlement observations collected",
