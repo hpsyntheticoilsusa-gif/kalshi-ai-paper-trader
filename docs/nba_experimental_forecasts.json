@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T17:45:35.606270+00:00",
+  "generated_utc": "2026-12-24T22:55:18.707810+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 25,
@@ -8,8 +8,8 @@
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
     "insufficient_edge": 10,
-    "missing_independent_projection_or_book": 8,
-    "outside_pregame_window": 12
+    "missing_independent_projection_or_book": 9,
+    "outside_pregame_window": 11
   },
   "signals": [],
   "audited": [
@@ -20,10 +20,10 @@
       "side": "home",
       "event_start_utc": "2026-12-25T17:00:00+00:00",
       "ESPN_FPI": 0.395,
-      "bookmaker_no_vig": 0.3798,
+      "bookmaker_no_vig": 0.3432,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 37.0,
-      "observed_ask_size": 48595.42,
+      "yes_ask_cents": 35.0,
+      "observed_ask_size": 33287.6,
       "decision": "insufficient_edge"
     },
     {
@@ -33,10 +33,10 @@
       "side": "away",
       "event_start_utc": "2026-12-25T17:00:00+00:00",
       "ESPN_FPI": 0.605,
-      "bookmaker_no_vig": 0.6202,
+      "bookmaker_no_vig": 0.6568,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 65.0,
-      "observed_ask_size": 29319.69,
+      "yes_ask_cents": 66.0,
+      "observed_ask_size": 79565.99,
       "decision": "insufficient_edge"
     },
     {
@@ -46,10 +46,10 @@
       "side": "home",
       "event_start_utc": "2026-12-25T19:30:00+00:00",
       "ESPN_FPI": 0.735,
-      "bookmaker_no_vig": 0.6701,
+      "bookmaker_no_vig": 0.6687,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 68.0,
-      "observed_ask_size": 25681.56,
+      "observed_ask_size": 41935.02,
       "decision": "insufficient_edge"
     },
     {
@@ -59,10 +59,10 @@
       "side": "away",
       "event_start_utc": "2026-12-25T19:30:00+00:00",
       "ESPN_FPI": 0.265,
-      "bookmaker_no_vig": 0.3299,
+      "bookmaker_no_vig": 0.3313,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 34.0,
-      "observed_ask_size": 37098.52,
+      "yes_ask_cents": 33.0,
+      "observed_ask_size": 50218.46,
       "decision": "insufficient_edge"
     },
     {
@@ -72,10 +72,10 @@
       "side": "home",
       "event_start_utc": "2026-12-25T22:00:00+00:00",
       "ESPN_FPI": 0.619,
-      "bookmaker_no_vig": 0.5738,
+      "bookmaker_no_vig": 0.5749,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 60.0,
-      "observed_ask_size": 49.83,
+      "yes_ask_cents": 61.0,
+      "observed_ask_size": 30711.96,
       "decision": "insufficient_edge"
     },
     {
@@ -85,10 +85,10 @@
       "side": "away",
       "event_start_utc": "2026-12-25T22:00:00+00:00",
       "ESPN_FPI": 0.381,
-      "bookmaker_no_vig": 0.4262,
+      "bookmaker_no_vig": 0.4251,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 41.0,
-      "observed_ask_size": 408.88,
+      "yes_ask_cents": 40.0,
+      "observed_ask_size": 40.05,
       "decision": "insufficient_edge"
     },
     {
@@ -97,11 +97,11 @@
       "game": "Oklahoma City Thunder at Minnesota Timberwolves",
       "side": "home",
       "event_start_utc": "2026-12-26T01:00:00+00:00",
-      "ESPN_FPI": 0.658,
-      "bookmaker_no_vig": 0.6545,
+      "ESPN_FPI": 0.67,
+      "bookmaker_no_vig": 0.6652,
       "bookmaker_provider": "Draft Kings",
       "yes_ask_cents": 67.0,
-      "observed_ask_size": 531.09,
+      "observed_ask_size": 27997.8,
       "decision": "insufficient_edge"
     },
     {
@@ -110,11 +110,11 @@
       "game": "Oklahoma City Thunder at Minnesota Timberwolves",
       "side": "away",
       "event_start_utc": "2026-12-26T01:00:00+00:00",
-      "ESPN_FPI": 0.342,
-      "bookmaker_no_vig": 0.3455,
+      "ESPN_FPI": 0.33,
+      "bookmaker_no_vig": 0.3348,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 34.0,
-      "observed_ask_size": 2347.99,
+      "yes_ask_cents": 35.0,
+      "observed_ask_size": 9272.23,
       "decision": "insufficient_edge"
     },
     {
@@ -126,8 +126,8 @@
       "ESPN_FPI": 0.456,
       "bookmaker_no_vig": 0.4304,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 42.0,
-      "observed_ask_size": 7582.09,
+      "yes_ask_cents": 41.0,
+      "observed_ask_size": 14525.66,
       "decision": "insufficient_edge"
     },
     {
@@ -139,8 +139,8 @@
       "ESPN_FPI": 0.544,
       "bookmaker_no_vig": 0.5696,
       "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 60.0,
-      "observed_ask_size": 22665.46,
+      "yes_ask_cents": 61.0,
+      "observed_ask_size": 20603.7,
       "decision": "insufficient_edge"
     }
   ],
