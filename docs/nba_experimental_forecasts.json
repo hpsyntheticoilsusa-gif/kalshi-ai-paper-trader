@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T14:37:07.030547+00:00",
+  "generated_utc": "2026-12-27T19:46:53.919535+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 31,
@@ -7,41 +7,15 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "insufficient_edge": 17,
+    "outside_pregame_window": 7,
+    "insufficient_edge": 15,
     "missing_exact_contract": 2,
     "model_book_disagree": 4,
     "contract_title_or_status_mismatch": 1,
-    "missing_independent_projection_or_book": 13,
-    "outside_pregame_window": 6
+    "missing_independent_projection_or_book": 13
   },
   "signals": [],
   "audited": [
-    {
-      "ticker": "KXNBAGAME-26DEC27OKCHOU-HOU",
-      "espn_game_id": "401910195",
-      "game": "Oklahoma City Thunder at Houston Rockets",
-      "side": "home",
-      "event_start_utc": "2026-12-27T20:30:00+00:00",
-      "ESPN_FPI": 0.93,
-      "bookmaker_no_vig": 0.8856,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 91.0,
-      "observed_ask_size": 66054.72,
-      "decision": "insufficient_edge"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC27OKCHOU-OKC",
-      "espn_game_id": "401910195",
-      "game": "Oklahoma City Thunder at Houston Rockets",
-      "side": "away",
-      "event_start_utc": "2026-12-27T20:30:00+00:00",
-      "ESPN_FPI": 0.07,
-      "bookmaker_no_vig": 0.1144,
-      "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 10.0,
-      "observed_ask_size": 67610.4,
-      "decision": "insufficient_edge"
-    },
     {
       "ticker": "KXNBAGAME-26DEC27WASCLE-CLE",
       "espn_game_id": "401910196",
@@ -49,10 +23,10 @@
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.797,
-      "bookmaker_no_vig": 0.8035,
+      "bookmaker_no_vig": 0.7674,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 81.0,
-      "observed_ask_size": 6808.18,
+      "yes_ask_cents": 78.0,
+      "observed_ask_size": 276228.57,
       "decision": "insufficient_edge"
     },
     {
@@ -62,10 +36,10 @@
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.203,
-      "bookmaker_no_vig": 0.1965,
+      "bookmaker_no_vig": 0.2326,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 20.0,
-      "observed_ask_size": 36271.02,
+      "yes_ask_cents": 24.0,
+      "observed_ask_size": 473118.8,
       "decision": "insufficient_edge"
     },
     {
@@ -75,10 +49,10 @@
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.727,
-      "bookmaker_no_vig": 0.7657,
+      "bookmaker_no_vig": 0.7718,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 78.0,
-      "observed_ask_size": 33408.29,
+      "yes_ask_cents": 79.0,
+      "observed_ask_size": 291344.55,
       "decision": "insufficient_edge"
     },
     {
@@ -88,10 +62,10 @@
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.273,
-      "bookmaker_no_vig": 0.2343,
+      "bookmaker_no_vig": 0.2282,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 24.0,
-      "observed_ask_size": 52164.46,
+      "yes_ask_cents": 23.0,
+      "observed_ask_size": 268260.99,
       "decision": "insufficient_edge"
     },
     {
@@ -101,10 +75,10 @@
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.799,
-      "bookmaker_no_vig": 0.8063,
+      "bookmaker_no_vig": 0.7831,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 82.0,
-      "observed_ask_size": 35229.59,
+      "yes_ask_cents": 80.0,
+      "observed_ask_size": 227841.08,
       "decision": "insufficient_edge"
     },
     {
@@ -114,10 +88,10 @@
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.201,
-      "bookmaker_no_vig": 0.1937,
+      "bookmaker_no_vig": 0.2169,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 19.0,
-      "observed_ask_size": 34790.33,
+      "yes_ask_cents": 21.0,
+      "observed_ask_size": 7308.1,
       "decision": "insufficient_edge"
     },
     {
@@ -127,10 +101,10 @@
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.707,
-      "bookmaker_no_vig": 0.7256,
+      "bookmaker_no_vig": 0.7346,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 74.0,
-      "observed_ask_size": 43815.78,
+      "yes_ask_cents": 75.0,
+      "observed_ask_size": 427340.05,
       "decision": "insufficient_edge"
     },
     {
@@ -140,10 +114,10 @@
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
       "ESPN_FPI": 0.293,
-      "bookmaker_no_vig": 0.2744,
+      "bookmaker_no_vig": 0.2654,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 27.0,
-      "observed_ask_size": 251.0,
+      "yes_ask_cents": 26.0,
+      "observed_ask_size": 120.0,
       "decision": "insufficient_edge"
     },
     {
@@ -153,10 +127,10 @@
       "side": "home",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
       "ESPN_FPI": 0.602,
-      "bookmaker_no_vig": 0.5773,
+      "bookmaker_no_vig": 0.5316,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 59.0,
-      "observed_ask_size": 34083.33,
+      "yes_ask_cents": 53.0,
+      "observed_ask_size": 379125.76,
       "decision": "insufficient_edge"
     },
     {
@@ -166,10 +140,10 @@
       "side": "away",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
       "ESPN_FPI": 0.398,
-      "bookmaker_no_vig": 0.4227,
+      "bookmaker_no_vig": 0.4684,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 43.0,
-      "observed_ask_size": 44170.24,
+      "yes_ask_cents": 48.0,
+      "observed_ask_size": 300.0,
       "decision": "insufficient_edge"
     },
     {
@@ -179,10 +153,10 @@
       "side": "home",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
       "ESPN_FPI": 0.7,
-      "bookmaker_no_vig": 0.6666,
+      "bookmaker_no_vig": 0.6305,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 67.0,
-      "observed_ask_size": 43465.92,
+      "yes_ask_cents": 64.0,
+      "observed_ask_size": 86633.26,
       "decision": "insufficient_edge"
     },
     {
@@ -192,10 +166,10 @@
       "side": "away",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
       "ESPN_FPI": 0.3,
-      "bookmaker_no_vig": 0.3334,
+      "bookmaker_no_vig": 0.3695,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 35.0,
-      "observed_ask_size": 46534.12,
+      "yes_ask_cents": 37.0,
+      "observed_ask_size": 314440.84,
       "decision": "insufficient_edge"
     },
     {
@@ -205,10 +179,10 @@
       "side": "home",
       "event_start_utc": "2026-12-28T01:00:00+00:00",
       "ESPN_FPI": 0.69,
-      "bookmaker_no_vig": 0.7766,
+      "bookmaker_no_vig": 0.7827,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 79.0,
-      "observed_ask_size": 67846.55,
+      "observed_ask_size": 5254.03,
       "decision": "model_book_disagree"
     },
     {
@@ -218,10 +192,10 @@
       "side": "away",
       "event_start_utc": "2026-12-28T01:00:00+00:00",
       "ESPN_FPI": 0.31,
-      "bookmaker_no_vig": 0.2234,
+      "bookmaker_no_vig": 0.2173,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 22.0,
-      "observed_ask_size": 30342.45,
+      "observed_ask_size": 78646.03,
       "decision": "model_book_disagree"
     },
     {
@@ -231,10 +205,10 @@
       "side": "home",
       "event_start_utc": "2026-12-28T01:30:00+00:00",
       "ESPN_FPI": 0.322,
-      "bookmaker_no_vig": 0.4792,
+      "bookmaker_no_vig": 0.4989,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 49.0,
-      "observed_ask_size": 29163.99,
+      "yes_ask_cents": 50.0,
+      "observed_ask_size": 1177.28,
       "decision": "model_book_disagree"
     },
     {
@@ -244,10 +218,10 @@
       "side": "away",
       "event_start_utc": "2026-12-28T01:30:00+00:00",
       "ESPN_FPI": 0.678,
-      "bookmaker_no_vig": 0.5208,
+      "bookmaker_no_vig": 0.5011,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 52.0,
-      "observed_ask_size": 54412.03,
+      "yes_ask_cents": 51.0,
+      "observed_ask_size": 157471.75,
       "decision": "model_book_disagree"
     },
     {
@@ -257,10 +231,10 @@
       "side": "away",
       "event_start_utc": "2026-12-28T02:00:00+00:00",
       "ESPN_FPI": 0.722,
-      "bookmaker_no_vig": 0.7465,
+      "bookmaker_no_vig": 0.7662,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 76.0,
-      "observed_ask_size": 7492.1,
+      "yes_ask_cents": 78.0,
+      "observed_ask_size": 48217.53,
       "decision": "insufficient_edge"
     },
     {
@@ -273,7 +247,7 @@
       "bookmaker_no_vig": 0.5447,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 56.0,
-      "observed_ask_size": 30773.1,
+      "observed_ask_size": 51262.29,
       "decision": "insufficient_edge"
     },
     {
@@ -286,7 +260,7 @@
       "bookmaker_no_vig": 0.4553,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 46.0,
-      "observed_ask_size": 44611.28,
+      "observed_ask_size": 4258.2,
       "decision": "insufficient_edge"
     }
   ],
