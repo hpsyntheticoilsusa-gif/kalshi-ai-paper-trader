@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T07:15:02.330918+00:00",
+  "generated_utc": "2026-12-27T14:37:07.030547+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 31,
@@ -7,9 +7,9 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "insufficient_edge": 19,
+    "insufficient_edge": 17,
     "missing_exact_contract": 2,
-    "model_book_disagree": 2,
+    "model_book_disagree": 4,
     "contract_title_or_status_mismatch": 1,
     "missing_independent_projection_or_book": 13,
     "outside_pregame_window": 6
@@ -22,11 +22,11 @@
       "game": "Oklahoma City Thunder at Houston Rockets",
       "side": "home",
       "event_start_utc": "2026-12-27T20:30:00+00:00",
-      "ESPN_FPI": 0.933,
-      "bookmaker_no_vig": 0.8666,
+      "ESPN_FPI": 0.93,
+      "bookmaker_no_vig": 0.8856,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 90.0,
-      "observed_ask_size": 44398.21,
+      "yes_ask_cents": 91.0,
+      "observed_ask_size": 66054.72,
       "decision": "insufficient_edge"
     },
     {
@@ -35,11 +35,11 @@
       "game": "Oklahoma City Thunder at Houston Rockets",
       "side": "away",
       "event_start_utc": "2026-12-27T20:30:00+00:00",
-      "ESPN_FPI": 0.067,
-      "bookmaker_no_vig": 0.1334,
+      "ESPN_FPI": 0.07,
+      "bookmaker_no_vig": 0.1144,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 11.0,
-      "observed_ask_size": 60934.16,
+      "yes_ask_cents": 10.0,
+      "observed_ask_size": 67610.4,
       "decision": "insufficient_edge"
     },
     {
@@ -48,11 +48,11 @@
       "game": "Washington Wizards at Cleveland Cavaliers",
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.8,
+      "ESPN_FPI": 0.797,
       "bookmaker_no_vig": 0.8035,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 81.0,
-      "observed_ask_size": 5387.31,
+      "observed_ask_size": 6808.18,
       "decision": "insufficient_edge"
     },
     {
@@ -61,11 +61,11 @@
       "game": "Washington Wizards at Cleveland Cavaliers",
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.2,
+      "ESPN_FPI": 0.203,
       "bookmaker_no_vig": 0.1965,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 20.0,
-      "observed_ask_size": 53844.59,
+      "observed_ask_size": 36271.02,
       "decision": "insufficient_edge"
     },
     {
@@ -74,11 +74,11 @@
       "game": "Charlotte Hornets at Miami Heat",
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.729,
-      "bookmaker_no_vig": 0.7662,
+      "ESPN_FPI": 0.727,
+      "bookmaker_no_vig": 0.7657,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 78.0,
-      "observed_ask_size": 7596.38,
+      "observed_ask_size": 33408.29,
       "decision": "insufficient_edge"
     },
     {
@@ -87,11 +87,11 @@
       "game": "Charlotte Hornets at Miami Heat",
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.271,
-      "bookmaker_no_vig": 0.2338,
+      "ESPN_FPI": 0.273,
+      "bookmaker_no_vig": 0.2343,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 23.0,
-      "observed_ask_size": 98.39,
+      "yes_ask_cents": 24.0,
+      "observed_ask_size": 52164.46,
       "decision": "insufficient_edge"
     },
     {
@@ -100,11 +100,11 @@
       "game": "Brooklyn Nets at New York Knicks",
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.804,
+      "ESPN_FPI": 0.799,
       "bookmaker_no_vig": 0.8063,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 82.0,
-      "observed_ask_size": 31081.33,
+      "observed_ask_size": 35229.59,
       "decision": "insufficient_edge"
     },
     {
@@ -113,11 +113,11 @@
       "game": "Brooklyn Nets at New York Knicks",
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.196,
+      "ESPN_FPI": 0.201,
       "bookmaker_no_vig": 0.1937,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 19.0,
-      "observed_ask_size": 48422.1,
+      "observed_ask_size": 34790.33,
       "decision": "insufficient_edge"
     },
     {
@@ -126,11 +126,11 @@
       "game": "Milwaukee Bucks at Orlando Magic",
       "side": "home",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.709,
+      "ESPN_FPI": 0.707,
       "bookmaker_no_vig": 0.7256,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 74.0,
-      "observed_ask_size": 36684.95,
+      "observed_ask_size": 43815.78,
       "decision": "insufficient_edge"
     },
     {
@@ -139,11 +139,11 @@
       "game": "Milwaukee Bucks at Orlando Magic",
       "side": "away",
       "event_start_utc": "2026-12-27T23:00:00+00:00",
-      "ESPN_FPI": 0.291,
+      "ESPN_FPI": 0.293,
       "bookmaker_no_vig": 0.2744,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 27.0,
-      "observed_ask_size": 3630.0,
+      "observed_ask_size": 251.0,
       "decision": "insufficient_edge"
     },
     {
@@ -152,11 +152,11 @@
       "game": "Portland Trail Blazers at Detroit Pistons",
       "side": "home",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
-      "ESPN_FPI": 0.609,
+      "ESPN_FPI": 0.602,
       "bookmaker_no_vig": 0.5773,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 57.0,
-      "observed_ask_size": 354.58,
+      "yes_ask_cents": 59.0,
+      "observed_ask_size": 34083.33,
       "decision": "insufficient_edge"
     },
     {
@@ -165,11 +165,11 @@
       "game": "Portland Trail Blazers at Detroit Pistons",
       "side": "away",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
-      "ESPN_FPI": 0.391,
+      "ESPN_FPI": 0.398,
       "bookmaker_no_vig": 0.4227,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 44.0,
-      "observed_ask_size": 189.95,
+      "yes_ask_cents": 43.0,
+      "observed_ask_size": 44170.24,
       "decision": "insufficient_edge"
     },
     {
@@ -178,11 +178,11 @@
       "game": "Atlanta Hawks at San Antonio Spurs",
       "side": "home",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
-      "ESPN_FPI": 0.698,
-      "bookmaker_no_vig": 0.6755,
+      "ESPN_FPI": 0.7,
+      "bookmaker_no_vig": 0.6666,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 68.0,
-      "observed_ask_size": 43837.95,
+      "yes_ask_cents": 67.0,
+      "observed_ask_size": 43465.92,
       "decision": "insufficient_edge"
     },
     {
@@ -191,11 +191,11 @@
       "game": "Atlanta Hawks at San Antonio Spurs",
       "side": "away",
       "event_start_utc": "2026-12-28T00:00:00+00:00",
-      "ESPN_FPI": 0.302,
-      "bookmaker_no_vig": 0.3245,
+      "ESPN_FPI": 0.3,
+      "bookmaker_no_vig": 0.3334,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 34.0,
-      "observed_ask_size": 34035.35,
+      "yes_ask_cents": 35.0,
+      "observed_ask_size": 46534.12,
       "decision": "insufficient_edge"
     },
     {
@@ -204,12 +204,12 @@
       "game": "Indiana Pacers at Denver Nuggets",
       "side": "home",
       "event_start_utc": "2026-12-28T01:00:00+00:00",
-      "ESPN_FPI": 0.696,
-      "bookmaker_no_vig": 0.7701,
+      "ESPN_FPI": 0.69,
+      "bookmaker_no_vig": 0.7766,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 79.0,
-      "observed_ask_size": 71149.82,
-      "decision": "insufficient_edge"
+      "observed_ask_size": 67846.55,
+      "decision": "model_book_disagree"
     },
     {
       "ticker": "KXNBAGAME-26DEC27INDDEN-IND",
@@ -217,12 +217,12 @@
       "game": "Indiana Pacers at Denver Nuggets",
       "side": "away",
       "event_start_utc": "2026-12-28T01:00:00+00:00",
-      "ESPN_FPI": 0.304,
-      "bookmaker_no_vig": 0.2299,
+      "ESPN_FPI": 0.31,
+      "bookmaker_no_vig": 0.2234,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 23.0,
-      "observed_ask_size": 36014.5,
-      "decision": "insufficient_edge"
+      "yes_ask_cents": 22.0,
+      "observed_ask_size": 30342.45,
+      "decision": "model_book_disagree"
     },
     {
       "ticker": "KXNBAGAME-26DEC27MINGSW-GSW",
@@ -230,11 +230,11 @@
       "game": "Minnesota Timberwolves at Golden State Warriors",
       "side": "home",
       "event_start_utc": "2026-12-28T01:30:00+00:00",
-      "ESPN_FPI": 0.32,
-      "bookmaker_no_vig": 0.4705,
+      "ESPN_FPI": 0.322,
+      "bookmaker_no_vig": 0.4792,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 48.0,
-      "observed_ask_size": 1691.53,
+      "yes_ask_cents": 49.0,
+      "observed_ask_size": 29163.99,
       "decision": "model_book_disagree"
     },
     {
@@ -243,11 +243,11 @@
       "game": "Minnesota Timberwolves at Golden State Warriors",
       "side": "away",
       "event_start_utc": "2026-12-28T01:30:00+00:00",
-      "ESPN_FPI": 0.68,
-      "bookmaker_no_vig": 0.5295,
+      "ESPN_FPI": 0.678,
+      "bookmaker_no_vig": 0.5208,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 52.0,
-      "observed_ask_size": 46846.4,
+      "observed_ask_size": 54412.03,
       "decision": "model_book_disagree"
     },
     {
@@ -256,11 +256,11 @@
       "game": "Philadelphia 76ers at LA Clippers",
       "side": "away",
       "event_start_utc": "2026-12-28T02:00:00+00:00",
-      "ESPN_FPI": 0.709,
+      "ESPN_FPI": 0.722,
       "bookmaker_no_vig": 0.7465,
       "bookmaker_provider": "DraftKings",
-      "yes_ask_cents": 77.0,
-      "observed_ask_size": 2837.99,
+      "yes_ask_cents": 76.0,
+      "observed_ask_size": 7492.1,
       "decision": "insufficient_edge"
     },
     {
@@ -269,11 +269,11 @@
       "game": "Memphis Grizzlies at Los Angeles Lakers",
       "side": "home",
       "event_start_utc": "2026-12-28T02:00:00+00:00",
-      "ESPN_FPI": 0.564,
+      "ESPN_FPI": 0.549,
       "bookmaker_no_vig": 0.5447,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 56.0,
-      "observed_ask_size": 772.64,
+      "observed_ask_size": 30773.1,
       "decision": "insufficient_edge"
     },
     {
@@ -282,11 +282,11 @@
       "game": "Memphis Grizzlies at Los Angeles Lakers",
       "side": "away",
       "event_start_utc": "2026-12-28T02:00:00+00:00",
-      "ESPN_FPI": 0.436,
+      "ESPN_FPI": 0.451,
       "bookmaker_no_vig": 0.4553,
       "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 46.0,
-      "observed_ask_size": 1166.35,
+      "observed_ask_size": 44611.28,
       "decision": "insufficient_edge"
     }
   ],
