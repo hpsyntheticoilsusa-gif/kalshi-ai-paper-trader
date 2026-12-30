@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-29T23:38:12.373295+00:00",
-  "observations": 208,
+  "generated_utc": "2026-12-30T06:24:53.173793+00:00",
+  "observations": 218,
   "leagues": {
     "NFL": {
       "unique_games": 31,
@@ -45,38 +45,38 @@
       ]
     },
     "NBA": {
-      "unique_games": 76,
-      "finalized_games": 67,
-      "pending_games": 9,
-      "espn_brier": 0.21696,
-      "book_brier": 0.21477,
-      "espn_log_loss": 0.62404,
-      "book_log_loss": 0.61987,
+      "unique_games": 81,
+      "finalized_games": 75,
+      "pending_games": 6,
+      "espn_brier": 0.20665,
+      "book_brier": 0.20613,
+      "espn_log_loss": 0.60139,
+      "book_log_loss": 0.60115,
       "minimum_30_game_preliminary_sample": true,
       "reliability_bins": [
         {
           "range": "0%\u201320%",
-          "count": 5,
-          "mean_model": 0.1358,
+          "count": 6,
+          "mean_model": 0.13617,
           "observed_yes_rate": 0.0
         },
         {
           "range": "20%\u201340%",
-          "count": 19,
-          "mean_model": 0.32537,
-          "observed_yes_rate": 0.42105
+          "count": 21,
+          "mean_model": 0.3251,
+          "observed_yes_rate": 0.38095
         },
         {
           "range": "40%\u201360%",
-          "count": 15,
-          "mean_model": 0.52493,
-          "observed_yes_rate": 0.66667
+          "count": 17,
+          "mean_model": 0.52353,
+          "observed_yes_rate": 0.70588
         },
         {
           "range": "60%\u201380%",
-          "count": 25,
-          "mean_model": 0.69608,
-          "observed_yes_rate": 0.72
+          "count": 28,
+          "mean_model": 0.69786,
+          "observed_yes_rate": 0.75
         },
         {
           "range": "80%\u2013100%",
