@@ -1,0 +1,59 @@
+{
+  "generated_utc": "2026-12-31T16:52:20.608771+00:00",
+  "classification": "SHADOW_RESEARCH_ONLY",
+  "one_contract_per_game_per_independent_arm": true,
+  "assumed_fee_cents": 3.0,
+  "validated_edge": false,
+  "primary_ledger_affected": false,
+  "arms": {
+    "BOOK_FAVORITE_CONTROL": {
+      "events_observed": 11,
+      "simulated_tickets": 11,
+      "passed": 0,
+      "open": 11,
+      "settled": 0,
+      "wins": 0,
+      "pnl_cents": 0,
+      "settled_cost_cents": 0,
+      "roi": null
+    },
+    "MODEL_NET_0": {
+      "events_observed": 11,
+      "simulated_tickets": 5,
+      "passed": 6,
+      "open": 5,
+      "settled": 0,
+      "wins": 0,
+      "pnl_cents": 0,
+      "settled_cost_cents": 0,
+      "roi": null
+    },
+    "MODEL_NET_2": {
+      "events_observed": 11,
+      "simulated_tickets": 3,
+      "passed": 8,
+      "open": 3,
+      "settled": 0,
+      "wins": 0,
+      "pnl_cents": 0,
+      "settled_cost_cents": 0,
+      "roi": null
+    },
+    "STRICT_NET_8": {
+      "events_observed": 11,
+      "simulated_tickets": 0,
+      "passed": 11,
+      "open": 0,
+      "settled": 0,
+      "wins": 0,
+      "pnl_cents": 0,
+      "settled_cost_cents": 0,
+      "roi": null
+    }
+  },
+  "warnings": [
+    "The same event may appear in several comparison arms; arms are not additive and samples are correlated.",
+    "Actual executable fills, exchange fee exceptions, exact contract settlement rules and calibration remain unverified.",
+    "Only finalized exact ticker outcomes count. No real exchange orders; no primary virtual balance changes."
+  ]
+}
