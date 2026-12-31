@@ -1,25 +1,25 @@
 {
-  "generated_utc": "2026-12-30T23:43:47.225827+00:00",
+  "generated_utc": "2026-12-31T02:42:40.059748+00:00",
   "source": "ESPN public scoreboard; not Kalshi settlement source",
-  "historical_dates_checked": 455,
-  "historical_dates_target": 455,
-  "dates_requested_this_run": 3,
+  "historical_dates_checked": 456,
+  "historical_dates_target": 456,
+  "dates_requested_this_run": 1,
   "failed_daily_fetches": 0,
-  "completed_games": 1955,
+  "completed_games": 1956,
   "by_phase": {
     "preseason": 138,
-    "regular": 1726,
+    "regular": 1727,
     "postseason": 85,
     "unknown": 6
   },
-  "backtest_games": 1643,
-  "model_brier": 0.229,
+  "backtest_games": 1644,
+  "model_brier": 0.2289,
   "neutral_50_50_brier": 0.25,
-  "paired_backtest_games": 1567,
+  "paired_backtest_games": 1568,
   "chronological_holdout": {
     "games": 314,
-    "form_brier": 0.2372,
-    "elo_brier": 0.2417,
+    "form_brier": 0.2353,
+    "elo_brier": 0.2402,
     "neutral_brier": 0.25,
     "first_game_date": "2026-11-14T01:00Z"
   },
@@ -32,9 +32,9 @@
     },
     {
       "bin": "0.2-0.4",
-      "games": 65,
-      "mean_predicted": 0.305,
-      "actual_home_win_rate": 0.277
+      "games": 64,
+      "mean_predicted": 0.304,
+      "actual_home_win_rate": 0.266
     },
     {
       "bin": "0.4-0.6",
@@ -50,43 +50,36 @@
     },
     {
       "bin": "0.8-1.0",
-      "games": 53,
-      "mean_predicted": 0.857,
-      "actual_home_win_rate": 0.717
+      "games": 54,
+      "mean_predicted": 0.858,
+      "actual_home_win_rate": 0.722
     }
   ],
   "calibration_experiment": {
     "status": "RETROSPECTIVE_RESEARCH_ONLY",
     "training_games": 940,
-    "validation_games": 313,
+    "validation_games": 314,
     "evaluation_games": 314,
     "selected_log_odds_slope": 1.4,
     "selected_log_odds_offset": -0.25,
-    "evaluation_raw_elo_brier": 0.2417,
-    "evaluation_calibrated_brier": 0.2504,
+    "evaluation_raw_elo_brier": 0.2402,
+    "evaluation_calibrated_brier": 0.2484,
     "note": "Parameters selected using middle 20% only; final 20% used for evaluation. Both historical periods were previously examined during development. Not untouched prospective validation and not live probabilities."
   },
   "calibration_diagnostics": {
     "minimum_bin_games": 20,
-    "weighted_absolute_gap": 0.0875,
+    "weighted_absolute_gap": 0.0892,
     "largest_bin_gap": 0.15,
     "validation": "DESCRIPTIVE_ONLY_NO_RECALIBRATION"
   },
-  "paired_form_brier": 0.2287,
-  "paired_elo_brier": 0.2166,
+  "paired_form_brier": 0.2286,
+  "paired_elo_brier": 0.2164,
   "historical_backfill_complete": true,
-  "elo_backtest_games": 1567,
-  "elo_brier": 0.2166,
+  "elo_backtest_games": 1568,
+  "elo_brier": 0.2164,
   "status": "EXPLORATORY_NOT_VALIDATED",
   "warning": "Regular-season-only strictly chronological simple form model, with backfill potentially incomplete. No market odds, injuries, opponent adjustments, game matching or validated profitability.",
   "examples": [
-    {
-      "game_id": "401910200",
-      "date": "2026-12-27T23:00Z",
-      "predicted_home_win": 0.5,
-      "actual_home_win": 0,
-      "brier": 0.25
-    },
     {
       "game_id": "401910201",
       "date": "2026-12-28T00:00Z",
@@ -219,16 +212,16 @@
       "predicted_home_win": 0.5,
       "actual_home_win": 1,
       "brier": 0.25
+    },
+    {
+      "game_id": "401910220",
+      "date": "2026-12-31T00:00Z",
+      "predicted_home_win": 0.7357,
+      "actual_home_win": 1,
+      "brier": 0.06985
     }
   ],
   "elo_examples": [
-    {
-      "game_id": "401910200",
-      "date": "2026-12-27T23:00Z",
-      "predicted_home_win": 0.5572,
-      "actual_home_win": 0,
-      "brier": 0.31044
-    },
     {
       "game_id": "401910201",
       "date": "2026-12-28T00:00Z",
@@ -361,6 +354,13 @@
       "predicted_home_win": 0.6284,
       "actual_home_win": 1,
       "brier": 0.13807
+    },
+    {
+      "game_id": "401910220",
+      "date": "2026-12-31T00:00Z",
+      "predicted_home_win": 0.8813,
+      "actual_home_win": 1,
+      "brier": 0.0141
     }
   ]
 }
