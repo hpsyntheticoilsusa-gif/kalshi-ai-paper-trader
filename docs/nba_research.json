@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-31T02:42:39.610089+00:00",
+  "generated_utc": "2026-12-31T10:54:07.522673+00:00",
   "independent_feed_available": true,
   "independent_source": "ESPN public NBA scoreboard (not a settlement authority)",
-  "qualifying_nba_markets": 1721,
+  "qualifying_nba_markets": 415,
   "scoreboard_games": [
     {
       "event_id": "401910220",
@@ -31,7 +31,7 @@
       "event_id": "401910221",
       "date": "2026-12-31T00:30Z",
       "name": "Washington Wizards at Toronto Raptors",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -39,14 +39,14 @@
           "team": "Toronto Raptors",
           "abbreviation": "TOR",
           "home_away": "home",
-          "score": "97"
+          "score": "113"
         },
         {
           "team_id": "27",
           "team": "Washington Wizards",
           "abbreviation": "WSH",
           "home_away": "away",
-          "score": "85"
+          "score": "100"
         }
       ]
     },
@@ -54,7 +54,7 @@
       "event_id": "401910222",
       "date": "2026-12-31T01:00Z",
       "name": "Boston Celtics at Chicago Bulls",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -62,14 +62,14 @@
           "team": "Chicago Bulls",
           "abbreviation": "CHI",
           "home_away": "home",
-          "score": "76"
+          "score": "100"
         },
         {
           "team_id": "2",
           "team": "Boston Celtics",
           "abbreviation": "BOS",
           "home_away": "away",
-          "score": "80"
+          "score": "115"
         }
       ]
     },
@@ -77,7 +77,7 @@
       "event_id": "401910223",
       "date": "2026-12-31T02:00Z",
       "name": "Philadelphia 76ers at Phoenix Suns",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -85,14 +85,14 @@
           "team": "Phoenix Suns",
           "abbreviation": "PHX",
           "home_away": "home",
-          "score": "31"
+          "score": "123"
         },
         {
           "team_id": "20",
           "team": "Philadelphia 76ers",
           "abbreviation": "PHI",
           "home_away": "away",
-          "score": "40"
+          "score": "117"
         }
       ]
     },
@@ -100,7 +100,7 @@
       "event_id": "401910224",
       "date": "2026-12-31T02:00Z",
       "name": "New York Knicks at Utah Jazz",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -108,14 +108,14 @@
           "team": "Utah Jazz",
           "abbreviation": "UTAH",
           "home_away": "home",
-          "score": "29"
+          "score": "111"
         },
         {
           "team_id": "18",
           "team": "New York Knicks",
           "abbreviation": "NY",
           "home_away": "away",
-          "score": "44"
+          "score": "115"
         }
       ]
     },
@@ -123,7 +123,7 @@
       "event_id": "401910225",
       "date": "2026-12-31T03:00Z",
       "name": "Houston Rockets at Golden State Warriors",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -131,248 +131,28 @@
           "team": "Golden State Warriors",
           "abbreviation": "GS",
           "home_away": "home",
-          "score": "0"
+          "score": "106"
         },
         {
           "team_id": "10",
           "team": "Houston Rockets",
           "abbreviation": "HOU",
           "home_away": "away",
-          "score": "0"
+          "score": "105"
         }
       ]
     }
   ],
   "market_samples": [
     {
-      "ticker": "KXNBAGAME-26DEC30BOSCHI-CHI",
-      "title": "Chicago wins",
-      "event_ticker": "KXNBAGAME-26DEC30BOSCHI",
-      "yes_ask_cents": "16.0",
-      "no_ask_cents": "86.0",
-      "spread_cents": "2.0",
-      "volume_24h": "3019065.8",
-      "close_time": "2027-01-02T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30WASTOR-WAS",
-      "title": "Washington wins",
-      "event_ticker": "KXNBAGAME-26DEC30WASTOR",
-      "yes_ask_cents": "3.0",
-      "no_ask_cents": "98.0",
-      "spread_cents": "1.0",
-      "volume_24h": "1981002.36",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30PHIPHX-PHI",
-      "title": "Philadelphia wins",
-      "event_ticker": "KXNBAGAME-26DEC30PHIPHX",
-      "yes_ask_cents": "61.0",
-      "no_ask_cents": "40.0",
-      "spread_cents": "1.0",
-      "volume_24h": "1535512.38",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
-      "title": "Toronto wins",
-      "event_ticker": "KXNBAGAME-26DEC30WASTOR",
-      "yes_ask_cents": "98.0",
-      "no_ask_cents": "3.0",
-      "spread_cents": "1.0",
-      "volume_24h": "982806.61",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30BOSCHI-BOS",
-      "title": "Boston wins",
-      "event_ticker": "KXNBAGAME-26DEC30BOSCHI",
-      "yes_ask_cents": "85.0",
-      "no_ask_cents": "16.0",
-      "spread_cents": "1.0",
-      "volume_24h": "889267.21",
-      "close_time": "2027-01-02T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30PHIPHX-PHX",
-      "title": "Phoenix wins",
-      "event_ticker": "KXNBAGAME-26DEC30PHIPHX",
-      "yes_ask_cents": "40.0",
-      "no_ask_cents": "61.0",
-      "spread_cents": "1.0",
-      "volume_24h": "648742.48",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30NYKUTA-NYK",
-      "title": "New York wins",
-      "event_ticker": "KXNBAGAME-26DEC30NYKUTA",
-      "yes_ask_cents": "88.0",
-      "no_ask_cents": "13.0",
-      "spread_cents": "1.0",
-      "volume_24h": "413617.13",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30HOUGSW-HOU",
-      "title": "Houston wins",
-      "event_ticker": "KXNBAGAME-26DEC30HOUGSW",
-      "yes_ask_cents": "66.0",
-      "no_ask_cents": "35.0",
-      "spread_cents": "1.0",
-      "volume_24h": "407951.02",
-      "close_time": "2027-01-02T03:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30HOUGSW-GSW",
-      "title": "Golden State wins",
-      "event_ticker": "KXNBAGAME-26DEC30HOUGSW",
-      "yes_ask_cents": "34.0",
-      "no_ask_cents": "67.0",
-      "spread_cents": "1.0",
-      "volume_24h": "356058.88",
-      "close_time": "2027-01-02T03:00:00Z"
-    },
-    {
       "ticker": "KXNBANEXTTEAM-27DGREEN23-PHI",
       "title": "Draymond Green's next team before Feb 12, 2027: Philadelphia",
       "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
-      "yes_ask_cents": "8.0",
-      "no_ask_cents": "95.0",
-      "spread_cents": "3.0",
-      "volume_24h": "315429.02",
+      "yes_ask_cents": "5.0",
+      "no_ask_cents": "96.0",
+      "spread_cents": "1.0",
+      "volume_24h": "549499.26",
       "close_time": "2027-02-12T04:59:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC30NYKUTA-UTA",
-      "title": "Utah wins",
-      "event_ticker": "KXNBAGAME-26DEC30NYKUTA",
-      "yes_ask_cents": "13.0",
-      "no_ask_cents": "88.0",
-      "spread_cents": "1.0",
-      "volume_24h": "225401.11",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-221",
-      "title": "Full Game: Over 220.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "39.0",
-      "no_ask_cents": "63.0",
-      "spread_cents": "2.0",
-      "volume_24h": "167899.51",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30PHIPHX-PHX4",
-      "title": "Phoenix wins by over 3.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30PHIPHX",
-      "yes_ask_cents": "34.0",
-      "no_ask_cents": "67.0",
-      "spread_cents": "1.0",
-      "volume_24h": "150667.91",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-219",
-      "title": "Full Game: Over 218.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "52.0",
-      "no_ask_cents": "53.0",
-      "spread_cents": "5.0",
-      "volume_24h": "123335.84",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30WASTOR-TOR8",
-      "title": "Toronto wins by over 7.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30WASTOR",
-      "yes_ask_cents": "72.0",
-      "no_ask_cents": "29.0",
-      "spread_cents": "1.0",
-      "volume_24h": "112241.29",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30BOSCHI-BOS13",
-      "title": "Boston wins by over 12.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30BOSCHI",
-      "yes_ask_cents": "27.0",
-      "no_ask_cents": "74.0",
-      "spread_cents": "1.0",
-      "volume_24h": "110375.95",
-      "close_time": "2027-01-02T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30PHIPHX-PHX5",
-      "title": "Phoenix wins by over 4.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30PHIPHX",
-      "yes_ask_cents": "31.0",
-      "no_ask_cents": "70.0",
-      "spread_cents": "1.0",
-      "volume_24h": "109034.02",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-217",
-      "title": "Full Game: Over 216.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "60.0",
-      "no_ask_cents": "41.0",
-      "spread_cents": "1.0",
-      "volume_24h": "107850.3",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30HOUGSW-HOU8",
-      "title": "Houston wins by over 7.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30HOUGSW",
-      "yes_ask_cents": "44.0",
-      "no_ask_cents": "57.0",
-      "spread_cents": "1.0",
-      "volume_24h": "103136.99",
-      "close_time": "2027-01-02T03:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30HOUGSW-HOU5",
-      "title": "Houston wins by over 4.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30HOUGSW",
-      "yes_ask_cents": "54.0",
-      "no_ask_cents": "47.0",
-      "spread_cents": "1.0",
-      "volume_24h": "91674.39",
-      "close_time": "2027-01-02T03:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30HOUGSW-HOU9",
-      "title": "Houston wins by over 8.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30HOUGSW",
-      "yes_ask_cents": "40.0",
-      "no_ask_cents": "61.0",
-      "spread_cents": "1.0",
-      "volume_24h": "90544.96",
-      "close_time": "2027-01-02T03:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30WASTOR-TOR9",
-      "title": "Toronto wins by over 8.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30WASTOR",
-      "yes_ask_cents": "68.0",
-      "no_ask_cents": "33.0",
-      "spread_cents": "1.0",
-      "volume_24h": "87772.5",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30NYKUTA-NYK6",
-      "title": "New York wins by over 5.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30NYKUTA",
-      "yes_ask_cents": "75.0",
-      "no_ask_cents": "26.0",
-      "spread_cents": "1.0",
-      "volume_24h": "87489.96",
-      "close_time": "2027-01-02T02:00:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC31SASCHA-SAS",
@@ -381,168 +161,388 @@
       "yes_ask_cents": "78.0",
       "no_ask_cents": "23.0",
       "spread_cents": "1.0",
-      "volume_24h": "78759.0",
+      "volume_24h": "194606.84",
       "close_time": "2027-01-02T18:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-229",
-      "title": "Full Game: Over 228.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "10.0",
-      "no_ask_cents": "91.0",
+      "ticker": "KXNBAGAME-26DEC31SASCHA-CHA",
+      "title": "Charlotte wins",
+      "event_ticker": "KXNBAGAME-26DEC31SASCHA",
+      "yes_ask_cents": "23.0",
+      "no_ask_cents": "78.0",
       "spread_cents": "1.0",
-      "volume_24h": "65122.37",
-      "close_time": "2027-01-02T00:30:00Z"
+      "volume_24h": "83103.37",
+      "close_time": "2027-01-02T18:00:00Z"
     },
     {
-      "ticker": "KXNBASPREAD-26DEC30BOSCHI-BOS12",
-      "title": "Boston wins by over 11.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30BOSCHI",
-      "yes_ask_cents": "32.0",
-      "no_ask_cents": "69.0",
+      "ticker": "KXNBAGAME-26DEC31DENMIN-MIN",
+      "title": "Minnesota wins",
+      "event_ticker": "KXNBAGAME-26DEC31DENMIN",
+      "yes_ask_cents": "46.0",
+      "no_ask_cents": "55.0",
       "spread_cents": "1.0",
-      "volume_24h": "58829.99",
-      "close_time": "2027-01-02T01:00:00Z"
+      "volume_24h": "46979.45",
+      "close_time": "2027-01-02T21:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-227",
-      "title": "Full Game: Over 226.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "16.0",
-      "no_ask_cents": "86.0",
-      "spread_cents": "2.0",
-      "volume_24h": "57798.82",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-223",
-      "title": "Full Game: Over 222.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "28.0",
-      "no_ask_cents": "73.0",
+      "ticker": "KXNBAGAME-26DEC31MILATL-ATL",
+      "title": "Atlanta wins",
+      "event_ticker": "KXNBAGAME-26DEC31MILATL",
+      "yes_ask_cents": "81.0",
+      "no_ask_cents": "20.0",
       "spread_cents": "1.0",
-      "volume_24h": "53817.23",
-      "close_time": "2027-01-02T00:30:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30NYKUTA-NYK7",
-      "title": "New York wins by over 6.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30NYKUTA",
-      "yes_ask_cents": "72.0",
-      "no_ask_cents": "29.0",
-      "spread_cents": "1.0",
-      "volume_24h": "53790.72",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC30BOSCHI-227",
-      "title": "Full Game: Over 226.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30BOSCHI",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "51.0",
-      "spread_cents": "1.0",
-      "volume_24h": "52504.28",
-      "close_time": "2027-01-02T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHXDBOOKER15-30",
-      "title": "Devin Booker: 30+ points",
-      "event_ticker": "KXNBAPTS-26DEC30PHIPHX",
-      "yes_ask_cents": "96.0",
-      "no_ask_cents": "6.0",
-      "spread_cents": "2.0",
-      "volume_24h": "51683.2",
-      "close_time": "2027-01-02T02:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC30HOUGSW-221",
-      "title": "Full Game: Over 220.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30HOUGSW",
-      "yes_ask_cents": "53.0",
-      "no_ask_cents": "48.0",
-      "spread_cents": "1.0",
-      "volume_24h": "50103.68",
-      "close_time": "2027-01-02T03:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC30NYKUTA-NYK5",
-      "title": "New York wins by over 4.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30NYKUTA",
-      "yes_ask_cents": "79.0",
-      "no_ask_cents": "22.0",
-      "spread_cents": "1.0",
-      "volume_24h": "49346.64",
-      "close_time": "2027-01-02T02:00:00Z"
+      "volume_24h": "36966.71",
+      "close_time": "2027-01-02T20:00:00Z"
     },
     {
       "ticker": "KXNBANEXTTEAM-27DGREEN23-WAS",
       "title": "Draymond Green's next team before Feb 12, 2027: Washington",
       "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
-      "yes_ask_cents": "77.0",
-      "no_ask_cents": "25.0",
-      "spread_cents": "2.0",
-      "volume_24h": "47340.89",
+      "yes_ask_cents": "72.0",
+      "no_ask_cents": "32.0",
+      "spread_cents": "4.0",
+      "volume_24h": "32689.75",
       "close_time": "2027-02-12T04:59:00Z"
     },
     {
-      "ticker": "KXNBASPREAD-26DEC30BOSCHI-BOS14",
-      "title": "Boston wins by over 13.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30BOSCHI",
-      "yes_ask_cents": "23.0",
-      "no_ask_cents": "78.0",
-      "spread_cents": "1.0",
-      "volume_24h": "42725.46",
-      "close_time": "2027-01-02T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-231",
-      "title": "Full Game: Over 230.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "8.0",
-      "no_ask_cents": "94.0",
+      "ticker": "KXNBAGAME-26DEC31ORLIND-IND",
+      "title": "Indiana wins",
+      "event_ticker": "KXNBAGAME-26DEC31ORLIND",
+      "yes_ask_cents": "58.0",
+      "no_ask_cents": "44.0",
       "spread_cents": "2.0",
-      "volume_24h": "42160.1",
-      "close_time": "2027-01-02T00:30:00Z"
+      "volume_24h": "28737.54",
+      "close_time": "2027-01-02T20:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC30PHIPHX-221",
-      "title": "Full Game: Over 220.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30PHIPHX",
-      "yes_ask_cents": "66.0",
-      "no_ask_cents": "35.0",
+      "ticker": "KXNBAGAME-26DEC31DENMIN-DEN",
+      "title": "Denver wins",
+      "event_ticker": "KXNBAGAME-26DEC31DENMIN",
+      "yes_ask_cents": "55.0",
+      "no_ask_cents": "46.0",
       "spread_cents": "1.0",
-      "volume_24h": "41982.83",
-      "close_time": "2027-01-02T02:00:00Z"
+      "volume_24h": "25924.67",
+      "close_time": "2027-01-02T21:00:00Z"
     },
     {
-      "ticker": "KXNBASPREAD-26DEC30HOUGSW-HOU7",
-      "title": "Houston wins by over 6.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC30HOUGSW",
-      "yes_ask_cents": "46.0",
-      "no_ask_cents": "55.0",
+      "ticker": "KXNBAGAME-26DEC31LACCLE-LAC",
+      "title": "Los Angeles C wins",
+      "event_ticker": "KXNBAGAME-26DEC31LACCLE",
+      "yes_ask_cents": "18.0",
+      "no_ask_cents": "83.0",
       "spread_cents": "1.0",
-      "volume_24h": "41956.26",
-      "close_time": "2027-01-02T03:00:00Z"
+      "volume_24h": "21852.71",
+      "close_time": "2027-01-02T20:00:00Z"
     },
     {
-      "ticker": "KXNBAPTS-26DEC30WASTOR-WASTYOUNG3-20",
-      "title": "Trae Young: 20+ points",
-      "event_ticker": "KXNBAPTS-26DEC30WASTOR",
-      "yes_ask_cents": "57.0",
-      "no_ask_cents": "48.0",
+      "ticker": "KXNBAGAME-27JAN01DALHOU-DAL",
+      "title": "Dallas wins",
+      "event_ticker": "KXNBAGAME-27JAN01DALHOU",
+      "yes_ask_cents": "32.0",
+      "no_ask_cents": "69.0",
+      "spread_cents": "1.0",
+      "volume_24h": "17511.72",
+      "close_time": "2027-01-04T01:30:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS10",
+      "title": "San Antonio wins by over 9.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
+      "yes_ask_cents": "49.0",
+      "no_ask_cents": "52.0",
+      "spread_cents": "1.0",
+      "volume_24h": "15790.38",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31MILATL-MIL",
+      "title": "Milwaukee wins",
+      "event_ticker": "KXNBAGAME-26DEC31MILATL",
+      "yes_ask_cents": "20.0",
+      "no_ask_cents": "81.0",
+      "spread_cents": "1.0",
+      "volume_24h": "15686.76",
+      "close_time": "2027-01-02T20:00:00Z"
+    },
+    {
+      "ticker": "KXNBANEXTTEAM-27DGREEN23-BOS",
+      "title": "Draymond Green's next team before Feb 12, 2027: Boston",
+      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "yes_ask_cents": "2.0",
+      "no_ask_cents": "99.0",
+      "spread_cents": "1.0",
+      "volume_24h": "15361.18",
+      "close_time": "2027-02-12T04:59:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31SASCHA-204",
+      "title": "Full Game: Over 203.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
+      "yes_ask_cents": "61.0",
+      "no_ask_cents": "41.0",
+      "spread_cents": "2.0",
+      "volume_24h": "13967.01",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBANEXTTEAM-27DGREEN23-LAL",
+      "title": "Draymond Green's next team before Feb 12, 2027: Los Angeles L",
+      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "yes_ask_cents": "6.0",
+      "no_ask_cents": "96.0",
+      "spread_cents": "2.0",
+      "volume_24h": "11870.18",
+      "close_time": "2027-02-12T04:59:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31SASCHA-210",
+      "title": "Full Game: Over 209.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
+      "yes_ask_cents": "45.0",
+      "no_ask_cents": "56.0",
+      "spread_cents": "1.0",
+      "volume_24h": "11739.08",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31MIAOKC-MIA",
+      "title": "Miami wins",
+      "event_ticker": "KXNBAGAME-26DEC31MIAOKC",
+      "yes_ask_cents": "45.0",
+      "no_ask_cents": "56.0",
+      "spread_cents": "1.0",
+      "volume_24h": "11021.63",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31BKNSAC-BKN",
+      "title": "Brooklyn wins",
+      "event_ticker": "KXNBAGAME-26DEC31BKNSAC",
+      "yes_ask_cents": "65.0",
+      "no_ask_cents": "36.0",
+      "spread_cents": "1.0",
+      "volume_24h": "10987.24",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31ORLIND-ORL",
+      "title": "Orlando wins",
+      "event_ticker": "KXNBAGAME-26DEC31ORLIND",
+      "yes_ask_cents": "44.0",
+      "no_ask_cents": "58.0",
+      "spread_cents": "2.0",
+      "volume_24h": "10810.35",
+      "close_time": "2027-01-02T20:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31MIAOKC-OKC",
+      "title": "Oklahoma City wins",
+      "event_ticker": "KXNBAGAME-26DEC31MIAOKC",
+      "yes_ask_cents": "56.0",
+      "no_ask_cents": "46.0",
+      "spread_cents": "2.0",
+      "volume_24h": "10693.27",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31LALNOP-LAL",
+      "title": "Los Angeles L wins",
+      "event_ticker": "KXNBAGAME-26DEC31LALNOP",
+      "yes_ask_cents": "86.0",
+      "no_ask_cents": "15.0",
+      "spread_cents": "1.0",
+      "volume_24h": "10272.61",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS5",
+      "title": "San Antonio wins by over 4.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
+      "yes_ask_cents": "68.0",
+      "no_ask_cents": "33.0",
+      "spread_cents": "1.0",
+      "volume_24h": "10270.8",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31LACCLE-CLE",
+      "title": "Cleveland wins",
+      "event_ticker": "KXNBAGAME-26DEC31LACCLE",
+      "yes_ask_cents": "84.0",
+      "no_ask_cents": "17.0",
+      "spread_cents": "1.0",
+      "volume_24h": "10028.94",
+      "close_time": "2027-01-02T20:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31SASCHA-208",
+      "title": "Full Game: Over 207.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
+      "yes_ask_cents": "51.0",
+      "no_ask_cents": "51.0",
+      "spread_cents": "2.0",
+      "volume_24h": "9852.2",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBANEXTTEAM-27DGREEN23-SAS",
+      "title": "Draymond Green's next team before Feb 12, 2027: San Antonio",
+      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "yes_ask_cents": "5.0",
+      "no_ask_cents": "99.0",
+      "spread_cents": "4.0",
+      "volume_24h": "9642.98",
+      "close_time": "2027-02-12T04:59:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31NYKPHX-PHX",
+      "title": "Phoenix wins",
+      "event_ticker": "KXNBAGAME-26DEC31NYKPHX",
+      "yes_ask_cents": "47.0",
+      "no_ask_cents": "54.0",
+      "spread_cents": "1.0",
+      "volume_24h": "8583.0",
+      "close_time": "2027-01-03T02:00:00Z"
+    },
+    {
+      "ticker": "KXNBANEXTTEAM-27DGREEN23-DET",
+      "title": "Draymond Green's next team before Feb 12, 2027: Detroit",
+      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "yes_ask_cents": "3.0",
+      "no_ask_cents": "98.0",
+      "spread_cents": "1.0",
+      "volume_24h": "8554.51",
+      "close_time": "2027-02-12T04:59:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS7",
+      "title": "San Antonio wins by over 6.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
+      "yes_ask_cents": "61.0",
+      "no_ask_cents": "40.0",
+      "spread_cents": "1.0",
+      "volume_24h": "8517.43",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBAWINMARGIN-26DEC31SASCHA-CHA1TO5",
+      "title": "Charlotte wins by 1 to 5 points",
+      "event_ticker": "KXNBAWINMARGIN-26DEC31SASCHA",
+      "yes_ask_cents": "11.0",
+      "no_ask_cents": "90.0",
+      "spread_cents": "1.0",
+      "volume_24h": "8316.99",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31ORLIND-IND3",
+      "title": "Indiana wins by over 2.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31ORLIND",
+      "yes_ask_cents": "52.0",
+      "no_ask_cents": "49.0",
+      "spread_cents": "1.0",
+      "volume_24h": "7931.9",
+      "close_time": "2027-01-02T20:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31BKNSAC-SAC",
+      "title": "Sacramento wins",
+      "event_ticker": "KXNBAGAME-26DEC31BKNSAC",
+      "yes_ask_cents": "36.0",
+      "no_ask_cents": "65.0",
+      "spread_cents": "1.0",
+      "volume_24h": "7848.62",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31LALNOP-NOP",
+      "title": "New Orleans wins",
+      "event_ticker": "KXNBAGAME-26DEC31LALNOP",
+      "yes_ask_cents": "15.0",
+      "no_ask_cents": "86.0",
+      "spread_cents": "1.0",
+      "volume_24h": "7582.0",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBANEXTTEAM-27DGREEN23-HOU",
+      "title": "Draymond Green's next team before Feb 12, 2027: Houston",
+      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "yes_ask_cents": "2.0",
+      "no_ask_cents": "99.0",
+      "spread_cents": "1.0",
+      "volume_24h": "7204.54",
+      "close_time": "2027-02-12T04:59:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31DENMIN-DEN3",
+      "title": "Denver wins by over 2.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31DENMIN",
+      "yes_ask_cents": "50.0",
+      "no_ask_cents": "52.0",
+      "spread_cents": "2.0",
+      "volume_24h": "6994.46",
+      "close_time": "2027-01-02T21:00:00Z"
+    },
+    {
+      "ticker": "KXNBANEXTTEAM-27DGREEN23-SAC",
+      "title": "Draymond Green's next team before Feb 12, 2027: Sacramento",
+      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "yes_ask_cents": "3.0",
+      "no_ask_cents": "99.0",
+      "spread_cents": "2.0",
+      "volume_24h": "6579.33",
+      "close_time": "2027-02-12T04:59:00Z"
+    },
+    {
+      "ticker": "KXNBAMIMP-27-CFLAGG32",
+      "title": "Pro Basketball Most Improved Player: Cooper Flagg",
+      "event_ticker": "KXNBAMIMP-27",
+      "yes_ask_cents": "18.0",
+      "no_ask_cents": "87.0",
       "spread_cents": "5.0",
-      "volume_24h": "40532.17",
-      "close_time": "2027-01-02T00:30:00Z"
+      "volume_24h": "6464.68",
+      "close_time": "2027-07-08T14:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC30WASTOR-225",
-      "title": "Full Game: Over 224.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC30WASTOR",
-      "yes_ask_cents": "22.0",
-      "no_ask_cents": "80.0",
-      "spread_cents": "2.0",
-      "volume_24h": "39561.42",
-      "close_time": "2027-01-02T00:30:00Z"
+      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS9",
+      "title": "San Antonio wins by over 8.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
+      "yes_ask_cents": "53.0",
+      "no_ask_cents": "48.0",
+      "spread_cents": "1.0",
+      "volume_24h": "6432.33",
+      "close_time": "2027-01-02T18:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31NYKPHX-NYK",
+      "title": "New York wins",
+      "event_ticker": "KXNBAGAME-26DEC31NYKPHX",
+      "yes_ask_cents": "54.0",
+      "no_ask_cents": "47.0",
+      "spread_cents": "1.0",
+      "volume_24h": "6376.32",
+      "close_time": "2027-01-03T02:00:00Z"
+    },
+    {
+      "ticker": "KXNBANEXTTEAM-27DGREEN23-ATL",
+      "title": "Draymond Green's next team before Feb 12, 2027: Atlanta",
+      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "yes_ask_cents": "4.0",
+      "no_ask_cents": "99.0",
+      "spread_cents": "3.0",
+      "volume_24h": "5776.0",
+      "close_time": "2027-02-12T04:59:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-27JAN02CLECHA-CHA",
+      "title": "Charlotte wins",
+      "event_ticker": "KXNBAGAME-27JAN02CLECHA",
+      "yes_ask_cents": "47.0",
+      "no_ask_cents": "54.0",
+      "spread_cents": "1.0",
+      "volume_24h": "5567.44",
+      "close_time": "2027-01-04T18:00:00Z"
     }
   ],
   "validation_status": "RESEARCH_ONLY_NO_PROBABILITIES",
