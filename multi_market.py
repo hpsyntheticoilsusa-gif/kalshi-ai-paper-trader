@@ -16,16 +16,23 @@ def category(ticker,title):
     return "Other"
 def main():
     with (DATA/"latest_markets.csv").open(newline="",encoding="utf-8") as f:rows=list(csv.DictReader(f))
+    try:
+        breadth=json.loads((DOCS/"market_breadth.json").read_text(encoding="utf-8"))
+        series_categories=breadth.get("series_categories",{}) if breadth.get("catalog_status")=="OK" else {}
+    except (OSError,ValueError):
+        series_categories={}
     grouped=collections.Counter()
     out=[]
     for r in rows:
-        cat=category(r.get("ticker"),r.get("title"))
+        key=(r.get("event_ticker") or "").split("-",1)[0]
+        official=series_categories.get(key)
+        cat=official or category(r.get("ticker"),r.get("title"))
         grouped[cat]+=1
-        out.append({**r,"category":cat})
+        out.append({**r,"category":cat,"category_source":"EXCHANGE_SERIES_METADATA" if official else "HEURISTIC"})
     (DOCS/"market_categories.json").write_text(json.dumps({"generated_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"scope":"Only saved markets passing liquidity/spread filters; all qualifying saved from standalone and published combo discovery lanes; see status.json for coverage limits","categories":dict(grouped),"markets":out},indent=2),encoding="utf-8")
     # Publish full filtered dataset. The phone renders a limited page at a time.
     section='''<section id="all-markets" style="margin:20px 0;background:#1c2c42;padding:18px;border-radius:14px">
-<h2>All-market explorer (Step 11)</h2><p>Search all saved qualifying markets from the latest scan. These are filtered snapshots, NOT every Kalshi market, live quotes, or validated trading signals. Categories use conservative ticker-prefix heuristics.</p>
+<h2>All-market explorer (Step 11)</h2><p>Search all saved qualifying markets from the latest scan. These are filtered snapshots, NOT every Kalshi market, live quotes, or validated trading signals. Categories use exchange series metadata where available; other rows use fallback ticker-prefix heuristics.</p>
 <label for="marketSearch">Search market name or ticker</label>
 <input id="marketSearch" type="search" placeholder="Search sports, weather, ticker…" style="display:block;width:100%;box-sizing:border-box;background:#122035;color:white;padding:13px;border:1px solid #66819b;border-radius:9px;font-size:16px;margin:8px 0 12px">
 <label for="marketSort">Sort results</label><select id="marketSort" style="display:block;width:100%;background:#122035;color:white;padding:12px;border:1px solid #66819b;border-radius:9px;font-size:16px;margin:8px 0 12px"><option value="volume">Highest 24h volume</option><option value="spread">Tightest YES spread</option><option value="closing">Earliest closing</option></select>
@@ -35,7 +42,7 @@ def main():
 <p><a href="./market_categories.json">Download complete filtered dataset (JSON)</a></p>
 </section><style>.catbutton{padding:10px 12px;border-radius:10px;border:1px solid #53677c;background:#2d445e;color:#f1f5fd;font-size:14px;cursor:pointer}.catbutton[aria-pressed="true"]{background:#35d576;color:#091b13;font-weight:700}</style>
 <script>(function(){
-const cats=['All','Sports','Weather','Economics','Politics','Finance','Technology','Science','Other'];
+let cats=['All'];
 const filters=document.getElementById('catfilters'),listing=document.getElementById('categoryCards'),counter=document.getElementById('categoryCount'),search=document.getElementById('marketSearch'),sort=document.getElementById('marketSort'),more=document.getElementById('moreMarkets');
 let all=[],selected='All',limit=30;
 function node(tag,klass,content){const el=document.createElement(tag);if(klass)el.className=klass;if(content!==undefined)el.textContent=content;return el;}
@@ -59,7 +66,7 @@ filters.replaceChildren();
 for(const cat of cats){const count=cat==='All'?all.length:all.filter(x=>x.category===cat).length;const btn=node('button','catbutton',cat+' ('+count+')');btn.type='button';btn.dataset.category=cat;btn.addEventListener('click',()=>{selected=cat;limit=30;redraw();});filters.append(btn);}
 }
 search.addEventListener('input',()=>{limit=30;redraw();});sort.addEventListener('change',()=>{limit=30;redraw();});more.addEventListener('click',()=>{limit+=30;redraw();});
-fetch('./market_categories.json?refresh='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json();}).then(data=>{if(!Array.isArray(data.markets))throw Error('Bad market data');all=data.markets;filterButtons();redraw();}).catch(()=>{counter.textContent='Category data unavailable. Try refreshing after the next GitHub scan.';});
+fetch('./market_categories.json?refresh='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json();}).then(data=>{if(!Array.isArray(data.markets))throw Error('Bad market data');all=data.markets;cats=['All',...new Set(all.map(m=>m.category).sort())];filterButtons();redraw();}).catch(()=>{counter.textContent='Category data unavailable. Try refreshing after the next GitHub scan.';});
 })();</script>'''
     p=DOCS/"index.html"
     if not p.exists():raise RuntimeError("Scanner dashboard missing")
