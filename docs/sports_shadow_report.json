@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T17:13:24.785529+00:00",
+  "generated_utc": "2026-12-31T18:46:32.343279+00:00",
   "classification": "SHADOW_RESEARCH_ONLY",
   "one_contract_per_game_per_independent_arm": true,
   "assumed_fee_cents": 3.0,
@@ -7,10 +7,10 @@
   "primary_ledger_affected": false,
   "arms": {
     "BOOK_FAVORITE_CONTROL": {
-      "events_observed": 11,
-      "simulated_tickets": 11,
+      "events_observed": 19,
+      "simulated_tickets": 19,
       "passed": 0,
-      "open": 11,
+      "open": 19,
       "settled": 0,
       "wins": 0,
       "pnl_cents": 0,
@@ -18,10 +18,10 @@
       "roi": null
     },
     "MODEL_NET_0": {
-      "events_observed": 11,
-      "simulated_tickets": 5,
-      "passed": 6,
-      "open": 5,
+      "events_observed": 19,
+      "simulated_tickets": 10,
+      "passed": 9,
+      "open": 10,
       "settled": 0,
       "wins": 0,
       "pnl_cents": 0,
@@ -29,10 +29,10 @@
       "roi": null
     },
     "MODEL_NET_2": {
-      "events_observed": 11,
-      "simulated_tickets": 3,
-      "passed": 8,
-      "open": 3,
+      "events_observed": 19,
+      "simulated_tickets": 7,
+      "passed": 12,
+      "open": 7,
       "settled": 0,
       "wins": 0,
       "pnl_cents": 0,
@@ -40,9 +40,9 @@
       "roi": null
     },
     "STRICT_NET_8": {
-      "events_observed": 11,
+      "events_observed": 19,
       "simulated_tickets": 0,
-      "passed": 11,
+      "passed": 19,
       "open": 0,
       "settled": 0,
       "wins": 0,
