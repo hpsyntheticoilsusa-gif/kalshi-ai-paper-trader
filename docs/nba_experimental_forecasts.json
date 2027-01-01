@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T20:18:15.343133+00:00",
+  "generated_utc": "2027-01-01T23:37:34.728151+00:00",
   "scope": "NBA outright game-winner only; no spread, total or prop predictions",
   "scoreboard_days_succeeded": 4,
   "scheduled_games_seen": 30,
@@ -7,80 +7,14 @@
   "confirmed_journal_entries": 0,
   "status": "EXPERIMENTAL_RESEARCH_NOT_VALIDATED",
   "rejected_reasons": {
-    "insufficient_edge": 8,
-    "model_book_disagree": 1,
-    "contract_title_or_status_mismatch": 1,
+    "not_scheduled": 1,
+    "outside_pregame_window": 8,
+    "insufficient_edge": 4,
     "missing_exact_contract": 2,
-    "missing_independent_projection_or_book": 18,
-    "outside_pregame_window": 6
+    "missing_independent_projection_or_book": 18
   },
   "signals": [],
   "audited": [
-    {
-      "ticker": "KXNBAGAME-27JAN01SASWAS-WAS",
-      "espn_game_id": "401910235",
-      "game": "San Antonio Spurs at Washington Wizards",
-      "side": "home",
-      "event_start_utc": "2027-01-01T22:00:00+00:00",
-      "ESPN_FPI": 0.125,
-      "bookmaker_no_vig": 0.1907,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 18.0,
-      "observed_ask_size": 1138.48,
-      "decision": "insufficient_edge"
-    },
-    {
-      "ticker": "KXNBAGAME-27JAN01SASWAS-SAS",
-      "espn_game_id": "401910235",
-      "game": "San Antonio Spurs at Washington Wizards",
-      "side": "away",
-      "event_start_utc": "2027-01-01T22:00:00+00:00",
-      "ESPN_FPI": 0.875,
-      "bookmaker_no_vig": 0.8093,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 83.0,
-      "observed_ask_size": 390480.05,
-      "decision": "insufficient_edge"
-    },
-    {
-      "ticker": "KXNBAGAME-27JAN01ORLDET-DET",
-      "espn_game_id": "401910236",
-      "game": "Orlando Magic at Detroit Pistons",
-      "side": "home",
-      "event_start_utc": "2027-01-02T00:30:00+00:00",
-      "ESPN_FPI": 0.767,
-      "bookmaker_no_vig": 0.6924,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 70.0,
-      "observed_ask_size": 484659.45,
-      "decision": "insufficient_edge"
-    },
-    {
-      "ticker": "KXNBAGAME-27JAN01ORLDET-ORL",
-      "espn_game_id": "401910236",
-      "game": "Orlando Magic at Detroit Pistons",
-      "side": "away",
-      "event_start_utc": "2027-01-02T00:30:00+00:00",
-      "ESPN_FPI": 0.233,
-      "bookmaker_no_vig": 0.3076,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 31.0,
-      "observed_ask_size": 146972.48,
-      "decision": "insufficient_edge"
-    },
-    {
-      "ticker": "KXNBAGAME-27JAN01LACTOR-TOR",
-      "espn_game_id": "401910237",
-      "game": "LA Clippers at Toronto Raptors",
-      "side": "home",
-      "event_start_utc": "2027-01-02T00:30:00+00:00",
-      "ESPN_FPI": 0.662,
-      "bookmaker_no_vig": 0.7611,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 78.0,
-      "observed_ask_size": 8520.89,
-      "decision": "model_book_disagree"
-    },
     {
       "ticker": "KXNBAGAME-27JAN01PHIMIL-MIL",
       "espn_game_id": "401910238",
@@ -88,10 +22,10 @@
       "side": "home",
       "event_start_utc": "2027-01-02T01:00:00+00:00",
       "ESPN_FPI": 0.171,
-      "bookmaker_no_vig": 0.188,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 17.0,
-      "observed_ask_size": 7779.18,
+      "bookmaker_no_vig": 0.1914,
+      "bookmaker_provider": "DraftKings",
+      "yes_ask_cents": 18.0,
+      "observed_ask_size": 131352.3,
       "decision": "insufficient_edge"
     },
     {
@@ -101,10 +35,10 @@
       "side": "away",
       "event_start_utc": "2027-01-02T01:00:00+00:00",
       "ESPN_FPI": 0.829,
-      "bookmaker_no_vig": 0.812,
-      "bookmaker_provider": "Draft Kings",
-      "yes_ask_cents": 84.0,
-      "observed_ask_size": 64958.84,
+      "bookmaker_no_vig": 0.8086,
+      "bookmaker_provider": "DraftKings",
+      "yes_ask_cents": 83.0,
+      "observed_ask_size": 115401.33,
       "decision": "insufficient_edge"
     },
     {
@@ -114,10 +48,10 @@
       "side": "home",
       "event_start_utc": "2027-01-02T01:30:00+00:00",
       "ESPN_FPI": 0.781,
-      "bookmaker_no_vig": 0.8424,
-      "bookmaker_provider": "Draft Kings",
+      "bookmaker_no_vig": 0.8479,
+      "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 85.0,
-      "observed_ask_size": 7410.77,
+      "observed_ask_size": 7.21,
       "decision": "insufficient_edge"
     },
     {
@@ -127,10 +61,10 @@
       "side": "away",
       "event_start_utc": "2027-01-02T01:30:00+00:00",
       "ESPN_FPI": 0.219,
-      "bookmaker_no_vig": 0.1576,
-      "bookmaker_provider": "Draft Kings",
+      "bookmaker_no_vig": 0.1521,
+      "bookmaker_provider": "DraftKings",
       "yes_ask_cents": 16.0,
-      "observed_ask_size": 67492.57,
+      "observed_ask_size": 79490.22,
       "decision": "insufficient_edge"
     }
   ],
