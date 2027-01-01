@@ -38,6 +38,25 @@ def metrics(journal):
 def quantity_for(price,depth,cash,risk):
     if not all(math.isfinite(x) for x in (price,depth,cash,risk)):return 0
     return max(0,min(math.floor(depth),math.floor(min(MAX_POSITION_CENTS,cash,MAX_OPEN_CENTS-risk)/(price+3))))
+def ask_depth(m,side,price):
+    """Return displayed ask depth, or matching complementary bid depth if omitted.
+
+    Kalshi binary markets express a NO ask as a YES bid at 100 minus
+    the ask price, with identical quantity. Never infer depth if the
+    paired price does not match, or override an explicit zero.
+    """
+    direct=m.get(side+"_ask_size_fp")
+    if direct is None:
+        if m.get("market_type")!="binary":return 0.0
+        other="no" if side=="yes" else "yes"
+        bid=numeric(m,other+"_bid")
+        if bid is None or not math.isfinite(bid) or not math.isclose(bid+price,100,abs_tol=0.000001):return 0.0
+        direct=m.get(other+"_bid_size_fp")
+    try:
+        depth=float(direct)
+    except (TypeError,ValueError,OverflowError):
+        return 0.0
+    return depth if math.isfinite(depth) and depth>0 else 0.0
 def sport_key(ticker):
     """One exposure per outright sports event, including opposite team tickers."""
     if ticker.startswith(("KXNFLGAME-","KXNBAGAME-")):
@@ -146,7 +165,7 @@ def run():
             if not eligible:continue
             side,prob,price,ev=max(eligible,key=lambda x:x[3])
             if ev<8:continue
-            depth=float(m.get(side+"_ask_size_fp") or 0)
+            depth=ask_depth(m,side,price)
             state=metrics(journal)
             qty=quantity_for(price,depth,state["available_cash_cents"],state["open_risk_cents"])
             if qty<1:continue

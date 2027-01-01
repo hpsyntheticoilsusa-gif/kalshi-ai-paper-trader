@@ -39,6 +39,20 @@ class RepositoryPaperEngineTests(unittest.TestCase):
         self.assertEqual(p.quantity_for(47,2,100000,0),2)
         self.assertEqual(p.quantity_for(47,100,49,0),0)
         self.assertEqual(p.quantity_for(47,100,100000,9999),0)
+    def test_missing_no_ask_depth_uses_matching_yes_bid(self):
+        import paper_engine as p
+        m=dict(market_type="binary",no_ask_dollars="0.1800",yes_bid_dollars="0.8200",yes_bid_size_fp="18.42")
+        self.assertEqual(p.ask_depth(m,"no",18),18.42)
+        self.assertEqual(p.quantity_for(18,p.ask_depth(m,"no",18),100084,0),18)
+        self.assertEqual(p.ask_depth(m,"no",19),0)
+        self.assertEqual(p.ask_depth({**m,"no_ask_size_fp":"0.00"},"no",18),0)
+        self.assertEqual(p.ask_depth({**m,"market_type":"other"},"no",18),0)
+        self.assertEqual(p.ask_depth({**m,"yes_bid_size_fp":"nan"},"no",18),0)
+    def test_explicit_ask_depth_is_preserved(self):
+        import paper_engine as p
+        self.assertEqual(p.ask_depth({"yes_ask_size_fp":"5.75"},"yes",42),5.75)
+        self.assertEqual(p.ask_depth({"no_ask_size_fp":"3.20"},"no",42),3.2)
+        self.assertEqual(p.ask_depth({},"no",42),0)
     def test_multi_contract_accounting(self):
         import paper_engine as p
         x=dict(ask_cents=47,quantity=10,estimated_fees_cents=30,side="yes",status="SETTLED",result="yes",forecast_probability=.7,net_pnl_cents=500)
