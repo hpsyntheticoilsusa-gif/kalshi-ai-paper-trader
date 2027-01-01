@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2027-01-01T17:24:35.564702+00:00",
-  "submitted_forecasts": 1,
-  "illustrative_comparisons": 0,
+  "generated_utc": "2027-01-01T20:18:13.457338+00:00",
+  "submitted_forecasts": 2,
+  "illustrative_comparisons": 1,
   "verified_signals": 0,
   "enabled_for_paper_entries": false,
   "fee_assumption": "Illustrative 3 cents per contract, NOT a verified series fee or guaranteed fill",
@@ -16,6 +16,16 @@
       "gross_no_edge_cents": null,
       "illustrative_net_yes_edge_cents": null,
       "illustrative_net_no_edge_cents": null
+    },
+    {
+      "ticker": "KXTSAW-27JAN03-A2.55",
+      "source": "EXPERIMENTAL TSA holiday and weekend analog ensemble; independent TSA published counts via Arrivalist, Passenger Index and agency holiday projection",
+      "classification": "BLOCKED_RESEARCH_ONLY",
+      "reason": "Quote comparison only. Forecast calibration, exact settlement rules, fee exceptions, depth and executable price unverified.",
+      "gross_yes_edge_cents": -41.6,
+      "gross_no_edge_cents": 37.6,
+      "illustrative_net_yes_edge_cents": -44.6,
+      "illustrative_net_no_edge_cents": 34.6
     }
   ]
 }
