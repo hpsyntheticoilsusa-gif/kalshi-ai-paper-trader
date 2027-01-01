@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-31T18:46:23.434535+00:00",
+  "generated_utc": "2027-01-01T00:35:20.174351+00:00",
   "independent_feed_available": true,
   "independent_source": "ESPN public NBA scoreboard (not a settlement authority)",
-  "qualifying_nba_markets": 1503,
+  "qualifying_nba_markets": 1290,
   "scoreboard_games": [
     {
       "event_id": "401910226",
       "date": "2026-12-31T18:00Z",
       "name": "San Antonio Spurs at Charlotte Hornets",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -16,14 +16,14 @@
           "team": "Charlotte Hornets",
           "abbreviation": "CHA",
           "home_away": "home",
-          "score": "37"
+          "score": "93"
         },
         {
           "team_id": "24",
           "team": "San Antonio Spurs",
           "abbreviation": "SA",
           "home_away": "away",
-          "score": "27"
+          "score": "115"
         }
       ]
     },
@@ -31,7 +31,7 @@
       "event_id": "401910227",
       "date": "2026-12-31T20:00Z",
       "name": "Milwaukee Bucks at Atlanta Hawks",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -39,14 +39,14 @@
           "team": "Atlanta Hawks",
           "abbreviation": "ATL",
           "home_away": "home",
-          "score": "0"
+          "score": "128"
         },
         {
           "team_id": "15",
           "team": "Milwaukee Bucks",
           "abbreviation": "MIL",
           "home_away": "away",
-          "score": "0"
+          "score": "111"
         }
       ]
     },
@@ -54,7 +54,7 @@
       "event_id": "401910228",
       "date": "2026-12-31T20:00Z",
       "name": "LA Clippers at Cleveland Cavaliers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -62,14 +62,14 @@
           "team": "Cleveland Cavaliers",
           "abbreviation": "CLE",
           "home_away": "home",
-          "score": "0"
+          "score": "135"
         },
         {
           "team_id": "12",
           "team": "LA Clippers",
           "abbreviation": "LAC",
           "home_away": "away",
-          "score": "0"
+          "score": "123"
         }
       ]
     },
@@ -77,7 +77,7 @@
       "event_id": "401910229",
       "date": "2026-12-31T20:00Z",
       "name": "Orlando Magic at Indiana Pacers",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -85,14 +85,14 @@
           "team": "Indiana Pacers",
           "abbreviation": "IND",
           "home_away": "home",
-          "score": "0"
+          "score": "110"
         },
         {
           "team_id": "19",
           "team": "Orlando Magic",
           "abbreviation": "ORL",
           "home_away": "away",
-          "score": "0"
+          "score": "135"
         }
       ]
     },
@@ -100,7 +100,7 @@
       "event_id": "401910230",
       "date": "2026-12-31T21:00Z",
       "name": "Denver Nuggets at Minnesota Timberwolves",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_FINAL",
       "season_type": 2,
       "teams": [
         {
@@ -108,14 +108,14 @@
           "team": "Minnesota Timberwolves",
           "abbreviation": "MIN",
           "home_away": "home",
-          "score": "0"
+          "score": "114"
         },
         {
           "team_id": "7",
           "team": "Denver Nuggets",
           "abbreviation": "DEN",
           "home_away": "away",
-          "score": "0"
+          "score": "123"
         }
       ]
     },
@@ -123,7 +123,7 @@
       "event_id": "401910231",
       "date": "2026-12-31T23:00Z",
       "name": "Brooklyn Nets at Sacramento Kings",
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "season_type": 2,
       "teams": [
         {
@@ -131,14 +131,14 @@
           "team": "Sacramento Kings",
           "abbreviation": "SAC",
           "home_away": "home",
-          "score": "0"
+          "score": "59"
         },
         {
           "team_id": "17",
           "team": "Brooklyn Nets",
           "abbreviation": "BKN",
           "home_away": "away",
-          "score": "0"
+          "score": "78"
         }
       ]
     },
@@ -214,404 +214,404 @@
   ],
   "market_samples": [
     {
-      "ticker": "KXNBAGAME-26DEC31SASCHA-SAS",
-      "title": "San Antonio wins",
-      "event_ticker": "KXNBAGAME-26DEC31SASCHA",
-      "yes_ask_cents": "60.0",
-      "no_ask_cents": "41.0",
-      "spread_cents": "1.0",
-      "volume_24h": "1072250.92",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31SASCHA-CHA",
-      "title": "Charlotte wins",
-      "event_ticker": "KXNBAGAME-26DEC31SASCHA",
-      "yes_ask_cents": "41.0",
-      "no_ask_cents": "60.0",
-      "spread_cents": "1.0",
-      "volume_24h": "965811.05",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBANEXTTEAM-27DGREEN23-PHI",
-      "title": "Draymond Green's next team before Feb 12, 2027: Philadelphia",
-      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
+      "ticker": "KXNBAGAME-26DEC31BKNSAC-SAC",
+      "title": "Sacramento wins",
+      "event_ticker": "KXNBAGAME-26DEC31BKNSAC",
       "yes_ask_cents": "5.0",
-      "no_ask_cents": "97.0",
-      "spread_cents": "2.0",
-      "volume_24h": "553286.12",
-      "close_time": "2027-02-12T04:59:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS10",
-      "title": "San Antonio wins by over 9.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "26.0",
-      "no_ask_cents": "75.0",
+      "no_ask_cents": "96.0",
       "spread_cents": "1.0",
-      "volume_24h": "172832.22",
-      "close_time": "2027-01-02T18:00:00Z"
+      "volume_24h": "1508265.47",
+      "close_time": "2027-01-02T23:00:00Z"
     },
     {
-      "ticker": "KXNBA1HSPREAD-26DEC31SASCHA-SAS5",
-      "title": "San Antonio wins the 1st half by over 4.5 points",
-      "event_ticker": "KXNBA1HSPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "11.0",
-      "no_ask_cents": "90.0",
+      "ticker": "KXNBAGAME-26DEC31BKNSAC-BKN",
+      "title": "Brooklyn wins",
+      "event_ticker": "KXNBAGAME-26DEC31BKNSAC",
+      "yes_ask_cents": "96.0",
+      "no_ask_cents": "5.0",
       "spread_cents": "1.0",
-      "volume_24h": "160039.7",
-      "close_time": "2027-01-02T18:00:00Z"
+      "volume_24h": "1476680.73",
+      "close_time": "2027-01-02T23:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC31SASCHA-206",
-      "title": "Full Game: Over 205.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "51.0",
-      "spread_cents": "1.0",
-      "volume_24h": "144716.59",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS9",
-      "title": "San Antonio wins by over 8.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "30.0",
-      "no_ask_cents": "71.0",
-      "spread_cents": "1.0",
-      "volume_24h": "114144.69",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31DENMIN-MIN",
-      "title": "Minnesota wins",
-      "event_ticker": "KXNBAGAME-26DEC31DENMIN",
+      "ticker": "KXNBAGAME-26DEC31NYKPHX-PHX",
+      "title": "Phoenix wins",
+      "event_ticker": "KXNBAGAME-26DEC31NYKPHX",
       "yes_ask_cents": "48.0",
       "no_ask_cents": "53.0",
       "spread_cents": "1.0",
-      "volume_24h": "99875.17",
-      "close_time": "2027-01-02T21:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC31SASCHA-208",
-      "title": "Full Game: Over 207.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
-      "yes_ask_cents": "44.0",
-      "no_ask_cents": "57.0",
-      "spread_cents": "1.0",
-      "volume_24h": "96481.91",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS6",
-      "title": "San Antonio wins by over 5.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "43.0",
-      "no_ask_cents": "58.0",
-      "spread_cents": "1.0",
-      "volume_24h": "95145.64",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBA1H-26DEC31SASCHA-SAS",
-      "title": "San Antonio wins the 1st half",
-      "event_ticker": "KXNBA1H-26DEC31SASCHA",
-      "yes_ask_cents": "23.0",
-      "no_ask_cents": "78.0",
-      "spread_cents": "1.0",
-      "volume_24h": "79241.41",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31ORLIND-IND",
-      "title": "Indiana wins",
-      "event_ticker": "KXNBAGAME-26DEC31ORLIND",
-      "yes_ask_cents": "54.0",
-      "no_ask_cents": "48.0",
-      "spread_cents": "2.0",
-      "volume_24h": "68683.59",
-      "close_time": "2027-01-02T20:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31LACCLE-LAC",
-      "title": "Los Angeles C wins",
-      "event_ticker": "KXNBAGAME-26DEC31LACCLE",
-      "yes_ask_cents": "19.0",
-      "no_ask_cents": "82.0",
-      "spread_cents": "1.0",
-      "volume_24h": "67660.49",
-      "close_time": "2027-01-02T20:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31DENMIN-DEN",
-      "title": "Denver wins",
-      "event_ticker": "KXNBAGAME-26DEC31DENMIN",
-      "yes_ask_cents": "53.0",
-      "no_ask_cents": "48.0",
-      "spread_cents": "1.0",
-      "volume_24h": "59208.43",
-      "close_time": "2027-01-02T21:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31MILATL-ATL",
-      "title": "Atlanta wins",
-      "event_ticker": "KXNBAGAME-26DEC31MILATL",
-      "yes_ask_cents": "81.0",
-      "no_ask_cents": "20.0",
-      "spread_cents": "1.0",
-      "volume_24h": "56133.98",
-      "close_time": "2027-01-02T20:00:00Z"
-    },
-    {
-      "ticker": "KXNBA1HSPREAD-26DEC31SASCHA-SAS2",
-      "title": "San Antonio wins the 1st half by over 1.5 points",
-      "event_ticker": "KXNBA1HSPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "21.0",
-      "no_ask_cents": "81.0",
-      "spread_cents": "2.0",
-      "volume_24h": "51394.91",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31ORLIND-ORL",
-      "title": "Orlando wins",
-      "event_ticker": "KXNBAGAME-26DEC31ORLIND",
-      "yes_ask_cents": "48.0",
-      "no_ask_cents": "53.0",
-      "spread_cents": "1.0",
-      "volume_24h": "51229.07",
-      "close_time": "2027-01-02T20:00:00Z"
-    },
-    {
-      "ticker": "KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-30",
-      "title": "Victor Wembanyama: 30+ points",
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "yes_ask_cents": "62.0",
-      "no_ask_cents": "39.0",
-      "spread_cents": "1.0",
-      "volume_24h": "51228.31",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBA1HTOTAL-26DEC31SASCHA-106",
-      "title": "1st Half: Over 105.5 points scored",
-      "event_ticker": "KXNBA1HTOTAL-26DEC31SASCHA",
-      "yes_ask_cents": "53.0",
-      "no_ask_cents": "48.0",
-      "spread_cents": "1.0",
-      "volume_24h": "39349.74",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31LACCLE-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNBAGAME-26DEC31LACCLE",
-      "yes_ask_cents": "83.0",
-      "no_ask_cents": "19.0",
-      "spread_cents": "2.0",
-      "volume_24h": "39225.29",
-      "close_time": "2027-01-02T20:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC31SASCHA-204",
-      "title": "Full Game: Over 203.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
-      "yes_ask_cents": "55.0",
-      "no_ask_cents": "46.0",
-      "spread_cents": "1.0",
-      "volume_24h": "38276.09",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31MIAOKC-OKC",
-      "title": "Oklahoma City wins",
-      "event_ticker": "KXNBAGAME-26DEC31MIAOKC",
-      "yes_ask_cents": "55.0",
-      "no_ask_cents": "46.0",
-      "spread_cents": "1.0",
-      "volume_24h": "37512.93",
-      "close_time": "2027-01-03T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC31SASCHA-210",
-      "title": "Full Game: Over 209.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
-      "yes_ask_cents": "38.0",
-      "no_ask_cents": "63.0",
-      "spread_cents": "1.0",
-      "volume_24h": "36851.31",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-25",
-      "title": "Victor Wembanyama: 25+ points",
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "yes_ask_cents": "85.0",
-      "no_ask_cents": "17.0",
-      "spread_cents": "2.0",
-      "volume_24h": "33826.62",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS11",
-      "title": "San Antonio wins by over 10.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "24.0",
-      "no_ask_cents": "77.0",
-      "spread_cents": "1.0",
-      "volume_24h": "33231.23",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31MIAOKC-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNBAGAME-26DEC31MIAOKC",
-      "yes_ask_cents": "46.0",
-      "no_ask_cents": "56.0",
-      "spread_cents": "2.0",
-      "volume_24h": "31391.18",
-      "close_time": "2027-01-03T01:00:00Z"
-    },
-    {
-      "ticker": "KXNBANEXTTEAM-27DGREEN23-WAS",
-      "title": "Draymond Green's next team before Feb 12, 2027: Washington",
-      "event_ticker": "KXNBANEXTTEAM-27DGREEN23",
-      "yes_ask_cents": "76.0",
-      "no_ask_cents": "27.0",
-      "spread_cents": "3.0",
-      "volume_24h": "30787.95",
-      "close_time": "2027-02-12T04:59:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS3",
-      "title": "San Antonio wins by over 2.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "54.0",
-      "no_ask_cents": "47.0",
-      "spread_cents": "1.0",
-      "volume_24h": "30772.42",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-35",
-      "title": "Victor Wembanyama: 35+ points",
-      "event_ticker": "KXNBAPTS-26DEC31SASCHA",
-      "yes_ask_cents": "36.0",
-      "no_ask_cents": "65.0",
-      "spread_cents": "1.0",
-      "volume_24h": "30671.61",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBA2QSPREAD-26DEC31SASCHA-SAS4",
-      "title": "San Antonio wins 2Q by over 3.5 points",
-      "event_ticker": "KXNBA2QSPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "31.0",
-      "no_ask_cents": "70.0",
-      "spread_cents": "1.0",
-      "volume_24h": "30457.04",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS5",
-      "title": "San Antonio wins by over 4.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "47.0",
-      "no_ask_cents": "54.0",
-      "spread_cents": "1.0",
-      "volume_24h": "29415.23",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31MILATL-MIL",
-      "title": "Milwaukee wins",
-      "event_ticker": "KXNBAGAME-26DEC31MILATL",
-      "yes_ask_cents": "20.0",
-      "no_ask_cents": "81.0",
-      "spread_cents": "1.0",
-      "volume_24h": "29094.01",
-      "close_time": "2027-01-02T20:00:00Z"
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC31SASCHA-SAS14",
-      "title": "San Antonio wins by over 13.5 points",
-      "event_ticker": "KXNBASPREAD-26DEC31SASCHA",
-      "yes_ask_cents": "17.0",
-      "no_ask_cents": "84.0",
-      "spread_cents": "1.0",
-      "volume_24h": "27658.73",
-      "close_time": "2027-01-02T18:00:00Z"
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC31LALNOP-LAL",
-      "title": "Los Angeles L wins",
-      "event_ticker": "KXNBAGAME-26DEC31LALNOP",
-      "yes_ask_cents": "83.0",
-      "no_ask_cents": "18.0",
-      "spread_cents": "1.0",
-      "volume_24h": "27141.72",
-      "close_time": "2027-01-03T01:00:00Z"
+      "volume_24h": "576647.85",
+      "close_time": "2027-01-03T02:00:00Z"
     },
     {
       "ticker": "KXNBAGAME-26DEC31NYKPHX-NYK",
       "title": "New York wins",
       "event_ticker": "KXNBAGAME-26DEC31NYKPHX",
-      "yes_ask_cents": "56.0",
-      "no_ask_cents": "45.0",
+      "yes_ask_cents": "53.0",
+      "no_ask_cents": "48.0",
       "spread_cents": "1.0",
-      "volume_24h": "25856.04",
+      "volume_24h": "538617.51",
       "close_time": "2027-01-03T02:00:00Z"
     },
     {
-      "ticker": "KXNBAPTSPROT-26DEC31SASCHA-SASVWEMBANYAMA1-25",
-      "title": "Victor Wembanyama: 25+ points",
-      "event_ticker": "KXNBAPTSPROT-26DEC31SASCHA",
-      "yes_ask_cents": "86.0",
-      "no_ask_cents": "15.0",
+      "ticker": "KXNBAGAME-26DEC31LALNOP-LAL",
+      "title": "Los Angeles L wins",
+      "event_ticker": "KXNBAGAME-26DEC31LALNOP",
+      "yes_ask_cents": "84.0",
+      "no_ask_cents": "17.0",
       "spread_cents": "1.0",
-      "volume_24h": "25441.86",
-      "close_time": "2027-01-02T18:00:00Z"
+      "volume_24h": "455091.39",
+      "close_time": "2027-01-03T01:00:00Z"
     },
     {
-      "ticker": "KXNBAPTS-26DEC31MILATL-ATLDDANIELS5-15",
-      "title": "Dyson Daniels: 15+ points",
-      "event_ticker": "KXNBAPTS-26DEC31MILATL",
-      "yes_ask_cents": "35.0",
-      "no_ask_cents": "67.0",
+      "ticker": "KXNBAGAME-26DEC31MIAOKC-MIA",
+      "title": "Miami wins",
+      "event_ticker": "KXNBAGAME-26DEC31MIAOKC",
+      "yes_ask_cents": "44.0",
+      "no_ask_cents": "57.0",
+      "spread_cents": "1.0",
+      "volume_24h": "199126.81",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31MIAOKC-OKC",
+      "title": "Oklahoma City wins",
+      "event_ticker": "KXNBAGAME-26DEC31MIAOKC",
+      "yes_ask_cents": "56.0",
+      "no_ask_cents": "45.0",
+      "spread_cents": "1.0",
+      "volume_24h": "179473.35",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC31LALNOP-NOP",
+      "title": "New Orleans wins",
+      "event_ticker": "KXNBAGAME-26DEC31LALNOP",
+      "yes_ask_cents": "17.0",
+      "no_ask_cents": "85.0",
       "spread_cents": "2.0",
-      "volume_24h": "25051.05",
-      "close_time": "2027-01-02T20:00:00Z"
+      "volume_24h": "156975.63",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN6",
+      "title": "Brooklyn wins by over 5.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "89.0",
+      "no_ask_cents": "12.0",
+      "spread_cents": "1.0",
+      "volume_24h": "117613.73",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31LALNOP-LAL11",
+      "title": "Los Angeles L wins by over 10.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31LALNOP",
+      "yes_ask_cents": "54.0",
+      "no_ask_cents": "47.0",
+      "spread_cents": "1.0",
+      "volume_24h": "115446.53",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN5",
+      "title": "Brooklyn wins by over 4.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "91.0",
+      "no_ask_cents": "10.0",
+      "spread_cents": "1.0",
+      "volume_24h": "109270.48",
+      "close_time": "2027-01-02T23:00:00Z"
     },
     {
       "ticker": "KXNBASPREAD-26DEC31MIAOKC-OKC3",
       "title": "Oklahoma City wins by over 2.5 points",
       "event_ticker": "KXNBASPREAD-26DEC31MIAOKC",
-      "yes_ask_cents": "50.0",
-      "no_ask_cents": "51.0",
-      "spread_cents": "1.0",
-      "volume_24h": "24805.89",
+      "yes_ask_cents": "51.0",
+      "no_ask_cents": "52.0",
+      "spread_cents": "3.0",
+      "volume_24h": "97186.21",
       "close_time": "2027-01-03T01:00:00Z"
     },
     {
-      "ticker": "KXNBATOTAL-26DEC31SASCHA-202",
-      "title": "Full Game: Over 201.5 points scored",
-      "event_ticker": "KXNBATOTAL-26DEC31SASCHA",
-      "yes_ask_cents": "62.0",
-      "no_ask_cents": "39.0",
+      "ticker": "KXNBATOTAL-26DEC31BKNSAC-225",
+      "title": "Full Game: Over 224.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31BKNSAC",
+      "yes_ask_cents": "51.0",
+      "no_ask_cents": "50.0",
       "spread_cents": "1.0",
-      "volume_24h": "24283.26",
-      "close_time": "2027-01-02T18:00:00Z"
+      "volume_24h": "80181.44",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31MIAOKC-OKC6",
+      "title": "Oklahoma City wins by over 5.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31MIAOKC",
+      "yes_ask_cents": "40.0",
+      "no_ask_cents": "61.0",
+      "spread_cents": "1.0",
+      "volume_24h": "66842.21",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31NYKPHX-NYK3",
+      "title": "New York wins by over 2.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31NYKPHX",
+      "yes_ask_cents": "47.0",
+      "no_ask_cents": "55.0",
+      "spread_cents": "2.0",
+      "volume_24h": "62481.39",
+      "close_time": "2027-01-03T02:00:00Z"
     },
     {
       "ticker": "KXNBAGAME-27JAN01DALHOU-DAL",
       "title": "Dallas wins",
       "event_ticker": "KXNBAGAME-27JAN01DALHOU",
+      "yes_ask_cents": "13.0",
+      "no_ask_cents": "88.0",
+      "spread_cents": "1.0",
+      "volume_24h": "58089.65",
+      "close_time": "2027-01-04T01:30:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31MIAOKC-227",
+      "title": "Full Game: Over 226.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31MIAOKC",
+      "yes_ask_cents": "48.0",
+      "no_ask_cents": "53.0",
+      "spread_cents": "1.0",
+      "volume_24h": "46164.17",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBAPTS-26DEC31BKNSAC-SACDACUFF5-25",
+      "title": "Darius Acuff Jr.: 25+ points",
+      "event_ticker": "KXNBAPTS-26DEC31BKNSAC",
+      "yes_ask_cents": "67.0",
+      "no_ask_cents": "35.0",
+      "spread_cents": "2.0",
+      "volume_24h": "43278.97",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31BKNSAC-223",
+      "title": "Full Game: Over 222.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31BKNSAC",
+      "yes_ask_cents": "58.0",
+      "no_ask_cents": "43.0",
+      "spread_cents": "1.0",
+      "volume_24h": "43171.27",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBA3QSPREAD-26DEC31BKNSAC-BKN2",
+      "title": "Brooklyn wins 3Q by over 1.5 points",
+      "event_ticker": "KXNBA3QSPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "65.0",
+      "no_ask_cents": "36.0",
+      "spread_cents": "1.0",
+      "volume_24h": "37941.45",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN12",
+      "title": "Brooklyn wins by over 11.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "71.0",
+      "no_ask_cents": "30.0",
+      "spread_cents": "1.0",
+      "volume_24h": "37824.54",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN7",
+      "title": "Brooklyn wins by over 6.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "87.0",
+      "no_ask_cents": "14.0",
+      "spread_cents": "1.0",
+      "volume_24h": "37805.38",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN2",
+      "title": "Brooklyn wins by over 1.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "95.0",
+      "no_ask_cents": "6.0",
+      "spread_cents": "1.0",
+      "volume_24h": "33082.22",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN14",
+      "title": "Brooklyn wins by over 13.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "63.0",
+      "no_ask_cents": "38.0",
+      "spread_cents": "1.0",
+      "volume_24h": "32895.03",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN16",
+      "title": "Brooklyn wins by over 15.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "55.0",
+      "no_ask_cents": "46.0",
+      "spread_cents": "1.0",
+      "volume_24h": "32381.77",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31NYKPHX-215",
+      "title": "Full Game: Over 214.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31NYKPHX",
+      "yes_ask_cents": "50.0",
+      "no_ask_cents": "51.0",
+      "spread_cents": "1.0",
+      "volume_24h": "31677.74",
+      "close_time": "2027-01-03T02:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31BKNSAC-227",
+      "title": "Full Game: Over 226.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31BKNSAC",
+      "yes_ask_cents": "44.0",
+      "no_ask_cents": "57.0",
+      "spread_cents": "1.0",
+      "volume_24h": "31499.26",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31LALNOP-227",
+      "title": "Full Game: Over 226.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31LALNOP",
+      "yes_ask_cents": "49.0",
+      "no_ask_cents": "52.0",
+      "spread_cents": "1.0",
+      "volume_24h": "30535.32",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31LALNOP-LAL13",
+      "title": "Los Angeles L wins by over 12.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31LALNOP",
+      "yes_ask_cents": "47.0",
+      "no_ask_cents": "55.0",
+      "spread_cents": "2.0",
+      "volume_24h": "29854.75",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31BKNSAC-229",
+      "title": "Full Game: Over 228.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31BKNSAC",
+      "yes_ask_cents": "36.0",
+      "no_ask_cents": "65.0",
+      "spread_cents": "1.0",
+      "volume_24h": "29239.06",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31LALNOP-LAL12",
+      "title": "Los Angeles L wins by over 11.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31LALNOP",
+      "yes_ask_cents": "50.0",
+      "no_ask_cents": "51.0",
+      "spread_cents": "1.0",
+      "volume_24h": "28927.48",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31BKNSAC-231",
+      "title": "Full Game: Over 230.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31BKNSAC",
+      "yes_ask_cents": "30.0",
+      "no_ask_cents": "71.0",
+      "spread_cents": "1.0",
+      "volume_24h": "28280.95",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBA1H-26DEC31NYKPHX-PHX",
+      "title": "Phoenix wins the 1st half",
+      "event_ticker": "KXNBA1H-26DEC31NYKPHX",
+      "yes_ask_cents": "47.0",
+      "no_ask_cents": "54.0",
+      "spread_cents": "1.0",
+      "volume_24h": "27818.47",
+      "close_time": "2027-01-03T02:00:00Z"
+    },
+    {
+      "ticker": "KXNBA3QSPREAD-26DEC31BKNSAC-SAC2",
+      "title": "Sacramento wins 3Q by over 1.5 points",
+      "event_ticker": "KXNBA3QSPREAD-26DEC31BKNSAC",
       "yes_ask_cents": "21.0",
       "no_ask_cents": "80.0",
       "spread_cents": "1.0",
-      "volume_24h": "23773.92",
-      "close_time": "2027-01-04T01:30:00Z"
+      "volume_24h": "27545.21",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-10",
+      "title": "Karl-Anthony Towns: 10+ rebounds",
+      "event_ticker": "KXNBAREB-26DEC31NYKPHX",
+      "yes_ask_cents": "84.0",
+      "no_ask_cents": "17.0",
+      "spread_cents": "1.0",
+      "volume_24h": "25854.41",
+      "close_time": "2027-01-03T02:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31NYKPHX-NYK2",
+      "title": "New York wins by over 1.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31NYKPHX",
+      "yes_ask_cents": "51.0",
+      "no_ask_cents": "51.0",
+      "spread_cents": "2.0",
+      "volume_24h": "24335.76",
+      "close_time": "2027-01-03T02:00:00Z"
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC31BKNSAC-BKN3",
+      "title": "Brooklyn wins by over 2.5 points",
+      "event_ticker": "KXNBASPREAD-26DEC31BKNSAC",
+      "yes_ask_cents": "94.0",
+      "no_ask_cents": "7.0",
+      "spread_cents": "1.0",
+      "volume_24h": "24081.51",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBA3QTOTAL-26DEC31BKNSAC-51",
+      "title": "3rd Quarter: Over 50.5 points scored",
+      "event_ticker": "KXNBA3QTOTAL-26DEC31BKNSAC",
+      "yes_ask_cents": "66.0",
+      "no_ask_cents": "35.0",
+      "spread_cents": "1.0",
+      "volume_24h": "24021.59",
+      "close_time": "2027-01-02T23:00:00Z"
+    },
+    {
+      "ticker": "KXNBA3PT-26DEC31MIAOKC-MIADMITCHELL2-2",
+      "title": "Davion Mitchell: 2+ threes",
+      "event_ticker": "KXNBA3PT-26DEC31MIAOKC",
+      "yes_ask_cents": "55.0",
+      "no_ask_cents": "46.0",
+      "spread_cents": "1.0",
+      "volume_24h": "23993.68",
+      "close_time": "2027-01-03T01:00:00Z"
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC31NYKPHX-213",
+      "title": "Full Game: Over 212.5 points scored",
+      "event_ticker": "KXNBATOTAL-26DEC31NYKPHX",
+      "yes_ask_cents": "57.0",
+      "no_ask_cents": "45.0",
+      "spread_cents": "2.0",
+      "volume_24h": "23715.17",
+      "close_time": "2027-01-03T02:00:00Z"
     }
   ],
   "validation_status": "RESEARCH_ONLY_NO_PROBABILITIES",

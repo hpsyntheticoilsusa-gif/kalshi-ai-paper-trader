@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-31T18:46:23.336573+00:00",
+  "generated_utc": "2027-01-01T00:35:20.091561+00:00",
   "submitted_forecasts": 1,
-  "illustrative_comparisons": 1,
+  "illustrative_comparisons": 0,
   "verified_signals": 0,
   "enabled_for_paper_entries": false,
   "fee_assumption": "Illustrative 3 cents per contract, NOT a verified series fee or guaranteed fill",
@@ -11,11 +11,11 @@
       "ticker": "KXTSAW-27JAN03-A2.55",
       "source": "EXPERIMENTAL TSA holiday-throughput scenario ensemble; TSA counts via Arrivalist and Passenger Index; ABC News reported TSA projection",
       "classification": "BLOCKED_RESEARCH_ONLY",
-      "reason": "Quote comparison only. Forecast calibration, exact settlement rules, fee exceptions, depth and executable price unverified.",
-      "gross_yes_edge_cents": -33.65,
-      "gross_no_edge_cents": 32.65,
-      "illustrative_net_yes_edge_cents": -36.65,
-      "illustrative_net_no_edge_cents": 29.65
+      "reason": "Forecast outside 2-hour contemporaneous window",
+      "gross_yes_edge_cents": null,
+      "gross_no_edge_cents": null,
+      "illustrative_net_yes_edge_cents": null,
+      "illustrative_net_no_edge_cents": null
     }
   ]
 }
