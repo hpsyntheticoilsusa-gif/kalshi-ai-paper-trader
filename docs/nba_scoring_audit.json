@@ -1,56 +1,16 @@
 {
-  "generated_utc": "2027-01-01T00:35:21.443885+00:00",
-  "regular_season_games": 1737,
-  "chronological_scoring_tests": 1654,
+  "generated_utc": "2027-01-01T08:18:52.992072+00:00",
+  "regular_season_games": 1741,
+  "chronological_scoring_tests": 1658,
   "margin_mean_absolute_error_points": 12.11,
-  "total_mean_absolute_error_points": 15.33,
+  "total_mean_absolute_error_points": 15.31,
   "margin_zero_baseline_mae": 13.09,
-  "paired_total_games": 1654,
-  "paired_model_total_mae": 15.33,
-  "paired_baseline_total_mae": 15.78,
+  "paired_total_games": 1658,
+  "paired_model_total_mae": 15.31,
+  "paired_baseline_total_mae": 15.75,
   "test_gate": "RESEARCH_ONLY",
   "limitations": "Prior five regular-season games per team. No injuries, opponent adjustment, rest, pace, market lines, fees, or verified Kalshi game matching. Errors describe score projections only, NOT profitable spread/total trades.",
   "examples": [
-    {
-      "baseline_margin": 0.0,
-      "baseline_total": 229.08,
-      "game_id": "401910219",
-      "date": "2026-12-30T03:30Z",
-      "projected_margin": -6.9,
-      "actual_margin": 18,
-      "projected_total": 224.1,
-      "actual_total": 244
-    },
-    {
-      "baseline_margin": 0.0,
-      "baseline_total": 229.05,
-      "game_id": "401910220",
-      "date": "2026-12-31T00:00Z",
-      "projected_margin": 4.7,
-      "actual_margin": 18,
-      "projected_total": 215.9,
-      "actual_total": 212
-    },
-    {
-      "baseline_margin": 0.0,
-      "baseline_total": 229.05,
-      "game_id": "401910221",
-      "date": "2026-12-31T00:30Z",
-      "projected_margin": -2.1,
-      "actual_margin": 13,
-      "projected_total": 216.9,
-      "actual_total": 213
-    },
-    {
-      "baseline_margin": 0.0,
-      "baseline_total": 229.05,
-      "game_id": "401910222",
-      "date": "2026-12-31T01:00Z",
-      "projected_margin": -8.5,
-      "actual_margin": -15,
-      "projected_total": 236.9,
-      "actual_total": 215
-    },
     {
       "baseline_margin": 0.0,
       "baseline_total": 229.05,
@@ -130,6 +90,46 @@
       "actual_margin": -9,
       "projected_total": 219.7,
       "actual_total": 237
+    },
+    {
+      "baseline_margin": 0.0,
+      "baseline_total": 229.05,
+      "game_id": "401910231",
+      "date": "2026-12-31T23:00Z",
+      "projected_margin": -9.2,
+      "actual_margin": -24,
+      "projected_total": 223.0,
+      "actual_total": 234
+    },
+    {
+      "baseline_margin": 0.0,
+      "baseline_total": 229.04,
+      "game_id": "401910232",
+      "date": "2027-01-01T01:00Z",
+      "projected_margin": -4.3,
+      "actual_margin": -5,
+      "projected_total": 217.7,
+      "actual_total": 227
+    },
+    {
+      "baseline_margin": 0.0,
+      "baseline_total": 229.04,
+      "game_id": "401910233",
+      "date": "2027-01-01T01:00Z",
+      "projected_margin": 13.1,
+      "actual_margin": 5,
+      "projected_total": 229.7,
+      "actual_total": 223
+    },
+    {
+      "baseline_margin": 0.0,
+      "baseline_total": 229.04,
+      "game_id": "401910234",
+      "date": "2027-01-01T02:00Z",
+      "projected_margin": -1.3,
+      "actual_margin": 19,
+      "projected_total": 218.7,
+      "actual_total": 223
     }
   ]
 }

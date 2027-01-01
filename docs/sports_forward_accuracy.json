@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2027-01-01T00:35:27.090121+00:00",
-  "observations": 263,
+  "generated_utc": "2027-01-01T08:18:59.414723+00:00",
+  "observations": 272,
   "leagues": {
     "NFL": {
-      "unique_games": 44,
-      "finalized_games": 29,
+      "unique_games": 45,
+      "finalized_games": 30,
       "pending_games": 15,
-      "espn_brier": 0.24024,
-      "book_brier": 0.22753,
-      "espn_log_loss": 0.68143,
-      "book_log_loss": 0.65115,
-      "minimum_30_game_preliminary_sample": false,
+      "espn_brier": 0.23398,
+      "book_brier": 0.22161,
+      "espn_log_loss": 0.66738,
+      "book_log_loss": 0.63788,
+      "minimum_30_game_preliminary_sample": true,
       "reliability_bins": [
         {
           "range": "0%\u201320%",
@@ -20,9 +20,9 @@
         },
         {
           "range": "20%\u201340%",
-          "count": 9,
-          "mean_model": 0.30733,
-          "observed_yes_rate": 0.44444
+          "count": 10,
+          "mean_model": 0.2995,
+          "observed_yes_rate": 0.4
         },
         {
           "range": "40%\u201360%",
@@ -45,13 +45,13 @@
       ]
     },
     "NBA": {
-      "unique_games": 91,
-      "finalized_games": 86,
+      "unique_games": 95,
+      "finalized_games": 90,
       "pending_games": 5,
-      "espn_brier": 0.20552,
-      "book_brier": 0.20118,
-      "espn_log_loss": 0.59732,
-      "book_log_loss": 0.58946,
+      "espn_brier": 0.20348,
+      "book_brier": 0.19967,
+      "espn_log_loss": 0.59277,
+      "book_log_loss": 0.58598,
       "minimum_30_game_preliminary_sample": true,
       "reliability_bins": [
         {
@@ -62,27 +62,27 @@
         },
         {
           "range": "20%\u201340%",
-          "count": 24,
-          "mean_model": 0.31871,
-          "observed_yes_rate": 0.41667
+          "count": 25,
+          "mean_model": 0.32,
+          "observed_yes_rate": 0.4
         },
         {
           "range": "40%\u201360%",
-          "count": 19,
-          "mean_model": 0.52016,
-          "observed_yes_rate": 0.63158
+          "count": 20,
+          "mean_model": 0.5238,
+          "observed_yes_rate": 0.6
         },
         {
           "range": "60%\u201380%",
-          "count": 30,
-          "mean_model": 0.69173,
-          "observed_yes_rate": 0.73333
+          "count": 31,
+          "mean_model": 0.68997,
+          "observed_yes_rate": 0.74194
         },
         {
           "range": "80%\u2013100%",
-          "count": 7,
-          "mean_model": 0.83814,
-          "observed_yes_rate": 0.85714
+          "count": 8,
+          "mean_model": 0.836,
+          "observed_yes_rate": 0.875
         }
       ]
     }
