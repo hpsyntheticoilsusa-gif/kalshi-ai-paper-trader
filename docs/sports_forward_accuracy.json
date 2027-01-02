@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2027-01-01T23:37:37.363009+00:00",
-  "observations": 272,
+  "generated_utc": "2027-01-02T06:13:11.156127+00:00",
+  "observations": 292,
   "leagues": {
     "NFL": {
-      "unique_games": 45,
+      "unique_games": 46,
       "finalized_games": 30,
-      "pending_games": 15,
+      "pending_games": 16,
       "espn_brier": 0.23398,
       "book_brier": 0.22161,
       "espn_log_loss": 0.66738,
@@ -45,26 +45,26 @@
       ]
     },
     "NBA": {
-      "unique_games": 95,
-      "finalized_games": 90,
-      "pending_games": 5,
-      "espn_brier": 0.20348,
-      "book_brier": 0.19967,
-      "espn_log_loss": 0.59277,
-      "book_log_loss": 0.58598,
+      "unique_games": 104,
+      "finalized_games": 95,
+      "pending_games": 9,
+      "espn_brier": 0.20168,
+      "book_brier": 0.19981,
+      "espn_log_loss": 0.58855,
+      "book_log_loss": 0.58899,
       "minimum_30_game_preliminary_sample": true,
       "reliability_bins": [
         {
           "range": "0%\u201320%",
-          "count": 6,
-          "mean_model": 0.13617,
+          "count": 7,
+          "mean_model": 0.14129,
           "observed_yes_rate": 0.0
         },
         {
           "range": "20%\u201340%",
-          "count": 25,
-          "mean_model": 0.32,
-          "observed_yes_rate": 0.4
+          "count": 26,
+          "mean_model": 0.31615,
+          "observed_yes_rate": 0.42308
         },
         {
           "range": "40%\u201360%",
@@ -74,15 +74,15 @@
         },
         {
           "range": "60%\u201380%",
-          "count": 31,
-          "mean_model": 0.68997,
-          "observed_yes_rate": 0.74194
+          "count": 33,
+          "mean_model": 0.69042,
+          "observed_yes_rate": 0.75758
         },
         {
           "range": "80%\u2013100%",
-          "count": 8,
-          "mean_model": 0.836,
-          "observed_yes_rate": 0.875
+          "count": 9,
+          "mean_model": 0.84078,
+          "observed_yes_rate": 0.88889
         }
       ]
     }
